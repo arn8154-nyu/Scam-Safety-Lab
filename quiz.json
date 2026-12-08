@@ -1,0 +1,422 @@
+{
+ "version": 1,
+ "note": "Quiz messages for tester sessions (opened with the ?test link). 'pre' is the quiz before practice and 'post' the quiz after. Each set has 5 scams and 5 safe messages (4 texts, 3 emails, 3 calls); items with the same 'pair' number are the same type, so both quizzes are equally hard. None appear in the practice library. Messages stay in English; Spanish and Bengali translations are only shown when the tester taps Translate, and need review by a native speaker.",
+ "pre": [
+  {
+   "id": "q-a1",
+   "pair": 1,
+   "channel": "text",
+   "isScam": true,
+   "category": "Fake streaming bill",
+   "sender": "(555) 318-4402",
+   "time": "Today, 8:05 AM",
+   "message": "StreamFlix: Your payment didn't go through and your account will be closed today. Update your card to keep watching: streamflix-billing-help.com",
+   "translations": {
+    "es": {
+     "message": "StreamFlix: Su pago no se procesó y su cuenta se cerrará hoy. Actualice su tarjeta para seguir viendo: streamflix-billing-help.com"
+    },
+    "bn": {
+     "message": "StreamFlix: আপনার পেমেন্ট সম্পন্ন হয়নি, তাই আজই আপনার অ্যাকাউন্ট বন্ধ হয়ে যাবে। দেখা চালিয়ে যেতে আপনার কার্ডের তথ্য আপডেট করুন: streamflix-billing-help.com"
+    }
+   }
+  },
+  {
+   "id": "q-a2",
+   "pair": 2,
+   "channel": "text",
+   "isScam": true,
+   "category": "Fake Medicare card",
+   "sender": "(555) 764-1193",
+   "time": "Yesterday, 2:47 PM",
+   "message": "Medicare: Your new plastic Medicare card is ready. To have it mailed, reply with your Medicare number and date of birth. Cards not claimed in 48 hours will be canceled.",
+   "translations": {
+    "es": {
+     "message": "Medicare: Su nueva tarjeta plástica de Medicare está lista. Para que se la enviemos por correo, responda con su número de Medicare y su fecha de nacimiento. Las tarjetas que no se reclamen en 48 horas serán canceladas."
+    },
+    "bn": {
+     "message": "Medicare: আপনার নতুন প্লাস্টিকের Medicare কার্ড তৈরি। ডাকে পেতে আপনার Medicare নম্বর আর জন্মতারিখ লিখে উত্তর দিন। ৪৮ ঘণ্টার মধ্যে দাবি না করলে কার্ড বাতিল হয়ে যাবে।"
+    }
+   }
+  },
+  {
+   "id": "q-a3",
+   "pair": 3,
+   "channel": "email",
+   "isScam": true,
+   "category": "Fake purchase invoice",
+   "sender": "QuickPay Billing",
+   "senderAddress": "quickpay.service.notice@outlook.com",
+   "subject": "Payment receipt: Apple iPhone 16 Pro ($689.00)",
+   "time": "Today, 7:21 AM",
+   "message": "Hello,\n\nYour QuickPay account was charged $689.00 for an Apple iPhone 16 Pro.\n\nIf you did not make this purchase, call our dispute team at 1-555-208-6617 right away. Refunds can only be made within 24 hours.\n\nQuickPay Billing",
+   "translations": {
+    "es": {
+     "subject": "Recibo de pago: Apple iPhone 16 Pro ($689.00)",
+     "message": "Hola:\n\nSe cobraron $689.00 a su cuenta de QuickPay por un Apple iPhone 16 Pro.\n\nSi usted no hizo esta compra, llame de inmediato a nuestro equipo de disputas al 1-555-208-6617. Los reembolsos solo se pueden hacer dentro de las 24 horas.\n\nFacturación de QuickPay"
+    },
+    "bn": {
+     "subject": "পেমেন্টের রসিদ: Apple iPhone 16 Pro ($689.00)",
+     "message": "হ্যালো,\n\nএকটি Apple iPhone 16 Pro-এর জন্য আপনার QuickPay অ্যাকাউন্ট থেকে $689.00 কাটা হয়েছে।\n\nআপনি এই কেনাকাটা না করে থাকলে, এখনই আমাদের অভিযোগ বিভাগে 1-555-208-6617 নম্বরে ফোন করুন। টাকা ফেরত শুধু ২৪ ঘণ্টার মধ্যেই দেওয়া যায়।\n\nQuickPay বিলিং"
+    }
+   }
+  },
+  {
+   "id": "q-a4",
+   "pair": 4,
+   "channel": "email",
+   "isScam": true,
+   "category": "Fake bank warning",
+   "sender": "Wells Fargo",
+   "senderAddress": "alerts@secure-wf-verify.com",
+   "subject": "Unusual sign-in: Verify your account within 12 hours",
+   "time": "Today, 5:58 AM",
+   "message": "Dear Customer,\n\nWe noticed a sign-in to your account from a new device in another state. For your safety, your online access has been limited.\n\nVerify your identity within 12 hours to restore access: secure-wf-verify.com/restore\n\nWells Fargo Online Security",
+   "translations": {
+    "es": {
+     "subject": "Inicio de sesión inusual: Verifique su cuenta en las próximas 12 horas",
+     "message": "Estimado cliente:\n\nNotamos un inicio de sesión en su cuenta desde un dispositivo nuevo en otro estado. Por su seguridad, su acceso en línea ha sido limitado.\n\nVerifique su identidad en las próximas 12 horas para recuperar el acceso: secure-wf-verify.com/restore\n\nSeguridad en Línea de Wells Fargo"
+    },
+    "bn": {
+     "subject": "অস্বাভাবিক সাইন-ইন: ১২ ঘণ্টার মধ্যে আপনার অ্যাকাউন্ট যাচাই করুন",
+     "message": "প্রিয় গ্রাহক,\n\nআমরা দেখেছি, অন্য একটি রাজ্যের নতুন একটি ডিভাইস থেকে আপনার অ্যাকাউন্টে সাইন-ইন করা হয়েছে। আপনার নিরাপত্তার জন্য আপনার অনলাইন ব্যবহার সীমিত করা হয়েছে।\n\nআবার ব্যবহার করতে ১২ ঘণ্টার মধ্যে আপনার পরিচয় যাচাই করুন: secure-wf-verify.com/restore\n\nWells Fargo অনলাইন নিরাপত্তা"
+    }
+   }
+  },
+  {
+   "id": "q-a5",
+   "pair": 5,
+   "channel": "call",
+   "isScam": true,
+   "category": "Fake utility shutoff call",
+   "sender": "Con Edison",
+   "time": "Today, 11:15 AM",
+   "message": "Caller: Hello, this is the Con Edison disconnection department. Your account is two months past due, and a crew is on the way to shut off your power in 30 minutes.\n\nYou: But I paid my bill.\n\nCaller: Our records don't show it. To stop the shutoff, you need to pay $412 right now. Go to the nearest store, buy prepaid gift cards, and read me the numbers on the back.",
+   "translations": {
+    "es": {
+     "message": "Persona que llama: Hola, le habla el departamento de desconexiones de Con Edison. Su cuenta tiene dos meses de atraso, y un equipo va en camino para cortarle la luz en 30 minutos.\n\nUsted: Pero yo pagué mi factura.\n\nPersona que llama: Nuestros registros no lo muestran. Para detener el corte, tiene que pagar $412 ahora mismo. Vaya a la tienda más cercana, compre tarjetas de regalo prepagadas y léame los números de atrás."
+    },
+    "bn": {
+     "message": "ফোনকারী: হ্যালো, Con Edison-এর সংযোগ বিচ্ছিন্ন বিভাগ থেকে বলছি। আপনার অ্যাকাউন্টে দুই মাসের বিল বাকি, আর ৩০ মিনিটের মধ্যে আপনার বিদ্যুৎ কেটে দিতে একটি দল রওনা হয়েছে।\n\nআপনি: কিন্তু আমি তো বিল দিয়েছি।\n\nফোনকারী: আমাদের রেকর্ডে তা দেখা যাচ্ছে না। লাইন কাটা থামাতে এখনই $412 দিতে হবে। কাছের দোকানে গিয়ে প্রিপেইড গিফট কার্ড কিনুন, আর পেছনের নম্বরগুলো আমাকে পড়ে শোনান।"
+    }
+   }
+  },
+  {
+   "id": "q-a6",
+   "pair": 6,
+   "channel": "text",
+   "isScam": false,
+   "category": "Appointment reminder",
+   "sender": "Bright Smile Dental (39020)",
+   "time": "Today, 10:00 AM",
+   "context": "You go to Bright Smile Dental and booked a cleaning there last month.",
+   "message": "Bright Smile Dental: Reminder of your cleaning on Mon, Dec 14 at 9:00 AM. Reply C to confirm or call our office to reschedule.",
+   "translations": {
+    "es": {
+     "context": "Usted se atiende en Bright Smile Dental y reservó una limpieza allí el mes pasado.",
+     "message": "Bright Smile Dental: Le recordamos su limpieza el lunes 14 de diciembre a las 9:00 a. m. Responda C para confirmar o llame a nuestra oficina para cambiar la cita."
+    },
+    "bn": {
+     "context": "আপনি Bright Smile Dental-এ যান, আর গত মাসে সেখানে দাঁত পরিষ্কারের অ্যাপয়েন্টমেন্ট নিয়েছেন।",
+     "message": "Bright Smile Dental: মনে করিয়ে দিচ্ছি, সোমবার, ১৪ ডিসেম্বর সকাল ৯:০০টায় আপনার দাঁত পরিষ্কারের অ্যাপয়েন্টমেন্ট আছে। নিশ্চিত করতে C লিখে উত্তর দিন, অথবা সময় বদলাতে আমাদের অফিসে ফোন করুন।"
+    }
+   }
+  },
+  {
+   "id": "q-a7",
+   "pair": 7,
+   "channel": "text",
+   "isScam": false,
+   "category": "Code you asked for",
+   "sender": "Google",
+   "time": "Just now",
+   "context": "You forgot your email password and just clicked \"Forgot password\" on the Gmail sign-in page.",
+   "message": "G-482913 is your Google verification code. Don't share it with anyone.",
+   "translations": {
+    "es": {
+     "context": "Olvidó la contraseña de su correo y acaba de hacer clic en \"¿Olvidaste la contraseña?\" en la página para entrar a Gmail.",
+     "message": "G-482913 es su código de verificación de Google. No lo comparta con nadie."
+    },
+    "bn": {
+     "context": "আপনি ইমেইলের পাসওয়ার্ড ভুলে গেছেন, আর এইমাত্র Gmail-এর সাইন-ইন পাতায় \"পাসওয়ার্ড ভুলে গেছেন\" চেপেছেন।",
+     "message": "G-482913 আপনার Google যাচাইকরণ কোড। এটি কাউকে জানাবেন না।"
+    }
+   }
+  },
+  {
+   "id": "q-a8",
+   "pair": 8,
+   "channel": "email",
+   "isScam": false,
+   "category": "Booking you made",
+   "sender": "SkyWays Airlines",
+   "senderAddress": "confirmations@skywaysair.com",
+   "subject": "Your trip confirmation: New York to Orlando, Jan 8",
+   "time": "Yesterday, 6:40 PM",
+   "context": "Last night you booked a flight to Orlando on the SkyWays Airlines website.",
+   "message": "Thank you for booking with SkyWays Airlines.\n\nConfirmation code: KX7P2M\nDeparts: Fri, Jan 8, 8:15 AM, New York (LGA)\nArrives: 11:20 AM, Orlando (MCO)\n\nYou can view or change your trip anytime in the SkyWays app or at skywaysair.com. Check-in opens 24 hours before your flight.",
+   "translations": {
+    "es": {
+     "context": "Anoche reservó un vuelo a Orlando en el sitio web de SkyWays Airlines.",
+     "subject": "Confirmación de su viaje: Nueva York a Orlando, 8 de enero",
+     "message": "Gracias por reservar con SkyWays Airlines.\n\nCódigo de confirmación: KX7P2M\nSalida: viernes 8 de enero, 8:15 a. m., Nueva York (LGA)\nLlegada: 11:20 a. m., Orlando (MCO)\n\nPuede ver o cambiar su viaje en cualquier momento en la aplicación de SkyWays o en skywaysair.com. El registro (check-in) abre 24 horas antes de su vuelo."
+    },
+    "bn": {
+     "context": "গত রাতে আপনি SkyWays Airlines-এর ওয়েবসাইটে অরল্যান্ডো যাওয়ার একটি ফ্লাইট বুক করেছেন।",
+     "subject": "আপনার ভ্রমণের নিশ্চিতকরণ: নিউ ইয়র্ক থেকে অরল্যান্ডো, ৮ জানুয়ারি",
+     "message": "SkyWays Airlines-এ বুক করার জন্য ধন্যবাদ।\n\nনিশ্চিতকরণ কোড: KX7P2M\nছাড়বে: শুক্রবার, ৮ জানুয়ারি, সকাল ৮:১৫, নিউ ইয়র্ক (LGA)\nপৌঁছাবে: সকাল ১১:২০, অরল্যান্ডো (MCO)\n\nযেকোনো সময় SkyWays অ্যাপে বা skywaysair.com-এ আপনার ভ্রমণ দেখতে বা বদলাতে পারবেন। ফ্লাইটের ২৪ ঘণ্টা আগে চেক-ইন শুরু হবে।"
+    }
+   }
+  },
+  {
+   "id": "q-a9",
+   "pair": 9,
+   "channel": "call",
+   "isScam": false,
+   "category": "Library notice",
+   "sender": "Eastside Public Library",
+   "time": "Today, 3:30 PM",
+   "context": "You put a book on hold at your local library last week.",
+   "message": "Recorded message: Hello, this is the Eastside Public Library. The item you placed on hold is ready for pickup at the front desk. It will be held for seven days. You don't need to do anything on this call. Thank you, and goodbye.",
+   "translations": {
+    "es": {
+     "context": "La semana pasada usted apartó un libro en su biblioteca local.",
+     "message": "Mensaje grabado: Hola, le habla la Biblioteca Pública de Eastside. El artículo que usted apartó está listo para recoger en el mostrador principal. Se lo guardaremos por siete días. No necesita hacer nada en esta llamada. Gracias, y adiós."
+    },
+    "bn": {
+     "context": "গত সপ্তাহে আপনি আপনার এলাকার লাইব্রেরিতে একটি বই রিজার্ভ করেছেন।",
+     "message": "রেকর্ড করা বার্তা: হ্যালো, Eastside পাবলিক লাইব্রেরি থেকে বলছি। আপনি যে জিনিসটি রিজার্ভ করেছিলেন, সেটি সামনের ডেস্ক থেকে নেওয়ার জন্য তৈরি। এটি সাত দিন রাখা হবে। এই কলে আপনাকে কিছু করতে হবে না। ধন্যবাদ, বিদায়।"
+    }
+   }
+  },
+  {
+   "id": "q-a10",
+   "pair": 10,
+   "channel": "call",
+   "isScam": false,
+   "category": "Service visit you booked",
+   "sender": "Reliable Plumbing",
+   "time": "Today, 1:42 PM",
+   "context": "You booked Reliable Plumbing to fix a leaky sink today at 2 PM.",
+   "message": "Caller: Hi, this is Tony from Reliable Plumbing. I'm running about 15 minutes late for your 2 o'clock appointment. Sorry about that.\n\nYou: That's fine, thanks for letting me know.\n\nCaller: No problem. See you soon.",
+   "translations": {
+    "es": {
+     "context": "Usted contrató a Reliable Plumbing para arreglar un lavamanos que gotea, hoy a las 2 p. m.",
+     "message": "Persona que llama: Hola, soy Tony, de Reliable Plumbing. Voy a llegar unos 15 minutos tarde a su cita de las 2. Disculpe.\n\nUsted: No hay problema, gracias por avisar.\n\nPersona que llama: De nada. Nos vemos pronto."
+    },
+    "bn": {
+     "context": "আজ দুপুর ২টায় একটি লিক হওয়া সিংক ঠিক করতে আপনি Reliable Plumbing-কে ডেকেছেন।",
+     "message": "ফোনকারী: হ্যালো, আমি Reliable Plumbing থেকে টনি বলছি। আপনার ২টার অ্যাপয়েন্টমেন্টে আমার প্রায় ১৫ মিনিট দেরি হবে। দুঃখিত।\n\nআপনি: ঠিক আছে, জানানোর জন্য ধন্যবাদ।\n\nফোনকারী: কোনো সমস্যা নেই। একটু পরেই দেখা হবে।"
+    }
+   }
+  }
+ ],
+ "post": [
+  {
+   "id": "q-b1",
+   "pair": 1,
+   "channel": "text",
+   "isScam": true,
+   "category": "Fake rewards offer",
+   "sender": "(555) 247-9035",
+   "time": "Today, 7:48 AM",
+   "message": "MetroWave Wireless: Your 5,000 reward points expire at midnight! Redeem them now for a free tablet before they're gone: metrowave-rewards.club",
+   "translations": {
+    "es": {
+     "message": "MetroWave Wireless: ¡Sus 5,000 puntos de recompensa vencen a medianoche! Cámbielos ahora por una tableta gratis antes de que se acaben: metrowave-rewards.club"
+    },
+    "bn": {
+     "message": "MetroWave Wireless: আপনার ৫,০০০ রিওয়ার্ড পয়েন্টের মেয়াদ আজ মাঝরাতে শেষ! শেষ হওয়ার আগে এখনই পয়েন্ট দিয়ে একটি ফ্রি ট্যাবলেট নিন: metrowave-rewards.club"
+    }
+   }
+  },
+  {
+   "id": "q-b2",
+   "pair": 2,
+   "channel": "text",
+   "isScam": true,
+   "category": "Fake Social Security notice",
+   "sender": "(555) 830-5521",
+   "time": "Yesterday, 1:12 PM",
+   "message": "Social Security Administration: Your benefits have been paused because of a records error. Reply with your Social Security number and date of birth within 24 hours to keep your payments.",
+   "translations": {
+    "es": {
+     "message": "Administración del Seguro Social: Sus beneficios han sido suspendidos por un error en los registros. Responda con su número de Seguro Social y su fecha de nacimiento en las próximas 24 horas para seguir recibiendo sus pagos."
+    },
+    "bn": {
+     "message": "সোশ্যাল সিকিউরিটি অ্যাডমিনিস্ট্রেশন: রেকর্ডে একটি ভুলের কারণে আপনার সুবিধা বন্ধ রাখা হয়েছে। পেমেন্ট চালু রাখতে ২৪ ঘণ্টার মধ্যে আপনার সোশ্যাল সিকিউরিটি নম্বর আর জন্মতারিখ লিখে উত্তর দিন।"
+    }
+   }
+  },
+  {
+   "id": "q-b3",
+   "pair": 3,
+   "channel": "email",
+   "isScam": true,
+   "category": "Fake order confirmation",
+   "sender": "Best Buy Orders",
+   "senderAddress": "bestbuy.orders.dept@gmail.com",
+   "subject": "Order confirmed: HP laptop ($1,249.99)",
+   "time": "Today, 6:33 AM",
+   "message": "Hi,\n\nThank you for your order. Your HP Envy laptop ($1,249.99) will ship today.\n\nIf you did not place this order, call our cancellation line at 1-555-419-3086 within 24 hours, or the charge cannot be reversed.\n\nBest Buy Order Team",
+   "translations": {
+    "es": {
+     "subject": "Pedido confirmado: laptop HP ($1,249.99)",
+     "message": "Hola:\n\nGracias por su pedido. Su laptop HP Envy ($1,249.99) se enviará hoy.\n\nSi usted no hizo este pedido, llame a nuestra línea de cancelaciones al 1-555-419-3086 en las próximas 24 horas, o el cobro no se podrá revertir.\n\nEquipo de Pedidos de Best Buy"
+    },
+    "bn": {
+     "subject": "অর্ডার নিশ্চিত: HP ল্যাপটপ ($1,249.99)",
+     "message": "হাই,\n\nআপনার অর্ডারের জন্য ধন্যবাদ। আপনার HP Envy ল্যাপটপ ($1,249.99) আজ পাঠানো হবে।\n\nআপনি এই অর্ডার না দিয়ে থাকলে, ২৪ ঘণ্টার মধ্যে আমাদের বাতিল বিভাগে 1-555-419-3086 নম্বরে ফোন করুন, নইলে টাকা আর ফেরত দেওয়া যাবে না।\n\nBest Buy অর্ডার টিম"
+    }
+   }
+  },
+  {
+   "id": "q-b4",
+   "pair": 4,
+   "channel": "email",
+   "isScam": true,
+   "category": "Fake bank warning",
+   "sender": "Chase",
+   "senderAddress": "security@chase-securemail.co",
+   "subject": "Your account has been locked",
+   "time": "Today, 5:41 AM",
+   "message": "Dear Valued Customer,\n\nWe detected suspicious activity, so your Chase account has been locked.\n\nTo unlock it, confirm your details within 12 hours: chase-securemail.co/unlock\n\nIf you do not confirm, your account will be permanently closed.\n\nChase Security Team",
+   "translations": {
+    "es": {
+     "subject": "Su cuenta ha sido bloqueada",
+     "message": "Estimado cliente:\n\nDetectamos actividad sospechosa, así que su cuenta de Chase ha sido bloqueada.\n\nPara desbloquearla, confirme sus datos en las próximas 12 horas: chase-securemail.co/unlock\n\nSi no los confirma, su cuenta se cerrará para siempre.\n\nEquipo de Seguridad de Chase"
+    },
+    "bn": {
+     "subject": "আপনার অ্যাকাউন্ট লক করা হয়েছে",
+     "message": "প্রিয় গ্রাহক,\n\nসন্দেহজনক কার্যকলাপ ধরা পড়ায় আপনার Chase অ্যাকাউন্ট লক করা হয়েছে।\n\nআনলক করতে ১২ ঘণ্টার মধ্যে আপনার তথ্য নিশ্চিত করুন: chase-securemail.co/unlock\n\nনিশ্চিত না করলে আপনার অ্যাকাউন্ট চিরতরে বন্ধ হয়ে যাবে।\n\nChase নিরাপত্তা টিম"
+    }
+   }
+  },
+  {
+   "id": "q-b5",
+   "pair": 5,
+   "channel": "call",
+   "isScam": true,
+   "category": "Fake prize call",
+   "sender": "(555) 612-0478",
+   "time": "Today, 10:52 AM",
+   "message": "Caller: Congratulations! This is the National Sweepstakes Center. You've won $2.5 million and a new car!\n\nYou: Really? I don't remember entering.\n\nCaller: Your name was entered automatically. To release your prize today, you just need to cover a $500 processing fee. You can pay with gift cards from any store. Please don't tell anyone until the money arrives.",
+   "translations": {
+    "es": {
+     "message": "Persona que llama: ¡Felicidades! Le habla el Centro Nacional de Sorteos. ¡Usted ganó $2.5 millones y un auto nuevo!\n\nUsted: ¿De verdad? No recuerdo haber participado.\n\nPersona que llama: Su nombre se inscribió automáticamente. Para liberar su premio hoy, solo tiene que cubrir un cargo de trámite de $500. Puede pagar con tarjetas de regalo de cualquier tienda. Por favor, no se lo diga a nadie hasta que llegue el dinero."
+    },
+    "bn": {
+     "message": "ফোনকারী: অভিনন্দন! ন্যাশনাল সুইপস্টেকস সেন্টার থেকে বলছি। আপনি ২৫ লাখ ডলার আর একটি নতুন গাড়ি জিতেছেন!\n\nআপনি: সত্যি? আমার তো মনে পড়ছে না আমি নাম দিয়েছিলাম।\n\nফোনকারী: আপনার নাম নিজে থেকেই যোগ হয়েছে। আজই পুরস্কার পেতে শুধু $500 প্রসেসিং ফি দিতে হবে। যেকোনো দোকানের গিফট কার্ড দিয়ে দিতে পারেন। টাকা না আসা পর্যন্ত দয়া করে কাউকে বলবেন না।"
+    }
+   }
+  },
+  {
+   "id": "q-b6",
+   "pair": 6,
+   "channel": "text",
+   "isScam": false,
+   "category": "Appointment reminder",
+   "sender": "Main Street Barbers (52714)",
+   "time": "Today, 9:30 AM",
+   "context": "You get your hair cut at Main Street Barbers and booked an appointment there last week.",
+   "message": "Main Street Barbers: Reminder of your haircut on Sat, Dec 12 at 11:00 AM. Reply C to confirm or call the shop to change it.",
+   "translations": {
+    "es": {
+     "context": "Usted se corta el pelo en Main Street Barbers y reservó una cita allí la semana pasada.",
+     "message": "Main Street Barbers: Le recordamos su corte de pelo el sábado 12 de diciembre a las 11:00 a. m. Responda C para confirmar o llame a la barbería para cambiarlo."
+    },
+    "bn": {
+     "context": "আপনি Main Street Barbers-এ চুল কাটান, আর গত সপ্তাহে সেখানে একটি অ্যাপয়েন্টমেন্ট নিয়েছেন।",
+     "message": "Main Street Barbers: মনে করিয়ে দিচ্ছি, শনিবার, ১২ ডিসেম্বর সকাল ১১:০০টায় আপনার চুল কাটার সময়। নিশ্চিত করতে C লিখে উত্তর দিন, অথবা সময় বদলাতে দোকানে ফোন করুন।"
+    }
+   }
+  },
+  {
+   "id": "q-b7",
+   "pair": 7,
+   "channel": "text",
+   "isScam": false,
+   "category": "Code you asked for",
+   "sender": "Capital One",
+   "time": "Just now",
+   "context": "You just opened the Capital One app and are signing in.",
+   "message": "Capital One: Your verification code is 739205. We will never call or text you asking for this code.",
+   "translations": {
+    "es": {
+     "context": "Acaba de abrir la aplicación de Capital One y está iniciando sesión.",
+     "message": "Capital One: Su código de verificación es 739205. Nunca le llamaremos ni le enviaremos mensajes para pedirle este código."
+    },
+    "bn": {
+     "context": "আপনি এইমাত্র Capital One অ্যাপ খুলে সাইন ইন করছেন।",
+     "message": "Capital One: আপনার যাচাইকরণ কোড 739205। আমরা কখনো ফোন বা মেসেজ করে এই কোড চাইব না।"
+    }
+   }
+  },
+  {
+   "id": "q-b8",
+   "pair": 8,
+   "channel": "email",
+   "isScam": false,
+   "category": "Tickets you bought",
+   "sender": "Riverside Theater",
+   "senderAddress": "tickets@riversidetheater.org",
+   "subject": "Your tickets for Saturday's show",
+   "time": "Yesterday, 5:15 PM",
+   "context": "Yesterday you bought two tickets to a show on the Riverside Theater website.",
+   "message": "Thank you for your purchase.\n\nShow: The Winter Concert\nDate: Sat, Dec 19, 7:30 PM\nSeats: Row F, seats 12 and 13\n\nYour tickets are attached and also saved in your account at riversidetheater.org. Please arrive 20 minutes early.",
+   "translations": {
+    "es": {
+     "context": "Ayer compró dos entradas para un espectáculo en el sitio web de Riverside Theater.",
+     "subject": "Sus entradas para el espectáculo del sábado",
+     "message": "Gracias por su compra.\n\nEspectáculo: The Winter Concert\nFecha: sábado 19 de diciembre, 7:30 p. m.\nAsientos: fila F, asientos 12 y 13\n\nSus entradas van adjuntas y también están guardadas en su cuenta en riversidetheater.org. Por favor, llegue 20 minutos antes."
+    },
+    "bn": {
+     "context": "গতকাল আপনি Riverside Theater-এর ওয়েবসাইট থেকে একটি অনুষ্ঠানের দুটি টিকিট কিনেছেন।",
+     "subject": "শনিবারের অনুষ্ঠানের জন্য আপনার টিকিট",
+     "message": "কেনার জন্য ধন্যবাদ।\n\nঅনুষ্ঠান: The Winter Concert\nতারিখ: শনিবার, ১৯ ডিসেম্বর, সন্ধ্যা ৭:৩০\nআসন: সারি F, আসন ১২ ও ১৩\n\nআপনার টিকিট সঙ্গে দেওয়া আছে, আর riversidetheater.org-এ আপনার অ্যাকাউন্টেও রাখা আছে। দয়া করে ২০ মিনিট আগে আসুন।"
+    }
+   }
+  },
+  {
+   "id": "q-b9",
+   "pair": 9,
+   "channel": "call",
+   "isScam": false,
+   "category": "Community center notice",
+   "sender": "Eastside Community Center",
+   "time": "Today, 4:05 PM",
+   "context": "You signed up for the Eastside Community Center's bus trip to the botanical garden.",
+   "message": "Recorded message: Hello, this is the Eastside Community Center with a reminder about Thursday's trip to the botanical garden. The bus leaves the center at 9 AM. Please wear comfortable shoes. You don't need to do anything on this call. See you Thursday!",
+   "translations": {
+    "es": {
+     "context": "Usted se inscribió en el paseo en autobús al jardín botánico del Centro Comunitario de Eastside.",
+     "message": "Mensaje grabado: Hola, le habla el Centro Comunitario de Eastside con un recordatorio sobre el paseo del jueves al jardín botánico. El autobús sale del centro a las 9 a. m. Por favor, use zapatos cómodos. No necesita hacer nada en esta llamada. ¡Nos vemos el jueves!"
+    },
+    "bn": {
+     "context": "আপনি Eastside কমিউনিটি সেন্টারের বোটানিক্যাল গার্ডেনে বাস ভ্রমণে নাম লিখিয়েছেন।",
+     "message": "রেকর্ড করা বার্তা: হ্যালো, Eastside কমিউনিটি সেন্টার থেকে বৃহস্পতিবারের বোটানিক্যাল গার্ডেন ভ্রমণের কথা মনে করিয়ে দিচ্ছি। বাস সেন্টার থেকে সকাল ৯টায় ছাড়বে। আরামদায়ক জুতা পরে আসুন। এই কলে আপনাকে কিছু করতে হবে না। বৃহস্পতিবার দেখা হবে!"
+    }
+   }
+  },
+  {
+   "id": "q-b10",
+   "pair": 10,
+   "channel": "call",
+   "isScam": false,
+   "category": "Delivery you scheduled",
+   "sender": "HomeStyle Furniture",
+   "time": "Today, 12:20 PM",
+   "context": "You bought a new chair from HomeStyle Furniture and scheduled delivery for today.",
+   "message": "Caller: Hi, this is Carlos from HomeStyle Furniture delivery. We have your chair on the truck, and we're about 20 minutes away.\n\nYou: Great, I'll be home.\n\nCaller: Perfect. See you soon.",
+   "translations": {
+    "es": {
+     "context": "Compró una silla nueva en HomeStyle Furniture y programó la entrega para hoy.",
+     "message": "Persona que llama: Hola, soy Carlos, de entregas de HomeStyle Furniture. Tenemos su silla en el camión y estamos a unos 20 minutos.\n\nUsted: Perfecto, voy a estar en casa.\n\nPersona que llama: Excelente. Nos vemos pronto."
+    },
+    "bn": {
+     "context": "আপনি HomeStyle Furniture থেকে একটি নতুন চেয়ার কিনেছেন, আর আজকের জন্য ডেলিভারি ঠিক করেছেন।",
+     "message": "ফোনকারী: হ্যালো, আমি HomeStyle Furniture-এর ডেলিভারি থেকে কার্লোস বলছি। আপনার চেয়ার ট্রাকে আছে, আমরা প্রায় ২০ মিনিট দূরে।\n\nআপনি: খুব ভালো, আমি বাসায় থাকব।\n\nফোনকারী: চমৎকার। একটু পরেই দেখা হবে।"
+    }
+   }
+  }
+ ]
+}

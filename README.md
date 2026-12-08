@@ -4,7 +4,19 @@ A free web app where older adults practice spotting scam text messages, emails, 
 
 Senior Project, NYU School of Professional Studies, Fall 2026.
 
-## Sprint 2, part 2: emails, phone calls, and a full accessibility check (this version)
+## Sprint 3: tester sessions with a pre/post quiz (this version)
+
+Usability testing runs inside the app through a separate link: **https://arn8154-nyu.github.io/Scam-Safety-Lab/?test**. Regular visitors never see it.
+
+- **Session order:** confidence rating (1 to 5) → first quiz (10 messages) → the 4 warning signs → practice (a mix of 12 texts, emails, and calls, with feedback) → final quiz (10 different messages) → confidence rating again → 10 ease-of-use questions (the System Usability Scale, reworded in plain language for "this app") → summary.
+- **Quizzes** (`quiz.json`): two sets of 10, each with 5 scams and 5 safe messages (4 texts, 3 emails, 3 calls). Items with the same `pair` number are the same type, so both quizzes are equally hard. None appear in the practice library. No right or wrong feedback is shown during a quiz; the Translate and Listen buttons work the same as in practice. Question order is shuffled for each tester.
+- **Scores:** each quiz is scored separately for scams caught and safe messages recognized, so the results show whether people got better at telling them apart and not just more suspicious. SUS is scored the standard way (odd items: answer − 1; even items: 5 − answer; total × 2.5, out of 100).
+- **Summary:** the tester sees both quiz scores in their language. Below that, a facilitator section in English lists the tester number, date, language, both scores, the change, confidence before and after, SUS score, practice score, minutes per part, and which messages were missed. "Copy these results" copies them as text.
+- **Saved results:** each finished session is kept in that browser only, under a tester number (never a name). The tester start page has a "Saved results on this device" section to copy every session as a table (paste into a spreadsheet) or delete them.
+- "Home" links are hidden during a session, so testers can't leave it by accident.
+- Ratings and answer buttons only change color on hover with a mouse, so on a phone a tapped answer doesn't look already chosen on the next question.
+
+## Sprint 2, part 2: emails, phone calls, and a full accessibility check
 
 - The home page now asks what to practice: **Text messages** (12, then 12 new ones on retry), **Emails** (8), **Phone calls** (8), or **A mix of all three** (12: 4 texts, 4 emails, and 4 calls, always 6 scams and 6 safe, freshly picked each time)
 - 8 practice emails (4 scams, 4 safe): a fake antivirus renewal charge, a lookalike store website, a gift-card favor from someone pretending to be a person you know, and a fake tax refund; plus a real order notice, bank statement, newsletter, and patient-portal notice
@@ -69,7 +81,7 @@ Add an entry to a set's `scenarios` list in `scenarios.json` with `id`, `channel
 ## Privacy and security
 
 - No accounts, and no personal information is collected.
-- Answers are not saved or sent anywhere. The only things stored in the browser are the text-size and language settings.
+- Answers are not saved or sent anywhere. The only things stored in the browser are the text-size and language settings, and, in tester sessions only (the `?test` link), each finished session's results under a tester number, kept on that device and never sent anywhere.
 - Read-aloud uses the browser's built-in speech, so call text never leaves the device.
 - Fonts are hosted with the app, so the page makes no requests to other websites.
 - A Content Security Policy only allows the app's own files to load.

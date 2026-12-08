@@ -14,7 +14,9 @@
    Security note: every piece of text from the data files is placed on the
    page with textContent, never innerHTML, so nothing in them can run as code.
    Nothing the user chooses is stored or sent anywhere. The only things saved
-   in the browser are the text-size and language settings. Read-aloud uses
+   in the browser are the text-size and language settings, plus, in a tester
+   session opened with the ?test link, each tester's quiz results under a
+   tester number (never a name), kept on that device only. Read-aloud uses
    the browser's own speech, so the call text never leaves the device. */
 
 (function () {
@@ -42,7 +44,7 @@
   var current = 0;
   var answers = [];        // one entry per message: { isScam, correct }
   var lastChoice = null;   // the choice on the feedback screen, so it can be redrawn
-  var translationOpen = { practice: false, feedback: false };
+  var translationOpen = { practice: false, feedback: false, quiz: false };
   var screenNow = "home";
   var loadFailed = false;
 
@@ -88,14 +90,24 @@
     lesson: $("screen-lesson"),
     practice: $("screen-practice"),
     feedback: $("screen-feedback"),
-    done: $("screen-done")
+    done: $("screen-done"),
+    studyStart: $("screen-study-start"),
+    rate: $("screen-study-rate"),
+    quiz: $("screen-study-quiz"),
+    pause: $("screen-study-break"),
+    summary: $("screen-study-summary")
   };
   var headings = {
     home: "home-title",
     lesson: "lesson-title",
     practice: "practice-title",
     feedback: "feedback-title",
-    done: "done-title"
+    done: "done-title",
+    studyStart: "study-start-title",
+    rate: "rate-title",
+    quiz: "quiz-title",
+    pause: "break-title",
+    summary: "summary-title"
   };
 
   function show(name, keepFocus) {
@@ -173,6 +185,10 @@
     if (screenNow === "practice") { drawPractice(); }
     if (screenNow === "feedback") { drawFeedback(); }
     if (screenNow === "done") { drawDone(); }
+    if (screenNow === "rate") { drawRate(); }
+    if (screenNow === "quiz") { drawQuiz(); }
+    if (screenNow === "pause") { drawBreak(); }
+    if (screenNow === "summary") { drawSummary(); }
   }
 
   // How many practice items each choice on the home page has.
@@ -329,8 +345,8 @@
 
   /* ---------- Situation note (some safe messages depend on what you know) ---------- */
 
-  function drawContext(scenario) {
-    var box = $("practice-context");
+  function drawContext(scenario, boxId) {
+    var box = $(boxId || "practice-context");
     var tr = scenario.translations && scenario.translations[lang];
     var text = (lang !== "en" && tr && tr.context) ? tr.context : scenario.context;
     box.textContent = "";
@@ -667,11 +683,451 @@
       again.textContent = t("retrySame");
     }
 
+    // In a tester session, the results page leads on to the final quiz instead.
+    var inStudy = study.active && study.step === "practice";
+    again.hidden = inStudy;
+    $("study-continue-btn").hidden = !inStudy;
+    Array.prototype.forEach.call(screens.done.querySelectorAll("[data-go]"), function (b) { b.hidden = inStudy; });
+
     $("score-total").textContent = t("scoreTotal", { right: num(right), total: num(total) });
     $("score-scam").textContent = t("ofN", { a: num(scamRight), b: num(scamTotal) });
     $("score-safe").textContent = t("ofN", { a: num(safeRight), b: num(safeTotal) });
     $("bar-scam").style.width = (scamTotal ? scamRight / scamTotal * 100 : 0) + "%";
     $("bar-safe").style.width = (safeTotal ? safeRight / safeTotal * 100 : 0) + "%";
+  }
+
+  /* ---------- Tester session (pre/post quiz, only through the ?test link) ---------- */
+
+  // A tester session runs: confidence rating, quiz A (10 messages, no
+  // feedback), the warning-signs lesson, a practice round with the mix of
+  // all three kinds, quiz B (10 different messages), confidence again, and
+  // the 10 ease-of-use questions (System Usability Scale). The results are
+  // shown at the end for the facilitator and kept only in this browser,
+  // under a tester number, never a name. Nothing is sent anywhere.
+  var QUIZ_URL = "quiz.json";
+  var RESULTS_KEY = "ssl-study-results";
+  var studyMode = /(^|[?&])test(=|&|$)/.test(window.location.search.slice(1));
+  var quizSets = { pre: [], post: [] };
+  var study = { active: false };
+  var quizItems = [];
+  var quizIndex = 0;
+  var rateIndex = 0;
+  var pauseKind = "";
+  var lastResult = null;
+
+  function minutesBetween(a, b) {
+    if (!a || !b) { return ""; }
+    return String(Math.max(1, Math.round((b - a) / 60000)));
+  }
+
+  function newStudy() {
+    var code = String($("study-code").value || "").trim().slice(0, 12);
+    return {
+      active: true,
+      code: code || "(none)",
+      startLang: lang,
+      step: "confPre",
+      times: { start: Date.now() },
+      confPre: null, confPost: null,
+      pre: [], post: [], practice: null, sus: []
+    };
+  }
+
+  function setStudyChrome(on) {
+    // While a tester session is running, hide the "Home" links so a tester
+    // can't leave the session by accident.
+    Array.prototype.forEach.call(document.querySelectorAll(".progress-row [data-go='home']"), function (b) {
+      b.hidden = on;
+    });
+  }
+
+  /* Ratings: confidence (before and after) and the 10 ease-of-use questions */
+
+  function rateConfig() {
+    if (study.step === "confPre" || study.step === "confPost") {
+      return {
+        count: t(study.step === "confPre" ? "confBeforeCount" : "confAfterCount"),
+        title: t("confQuestion"),
+        note: t("confNote"),
+        labels: [t("conf1"), t("conf2"), t("conf3"), t("conf4"), t("conf5")]
+      };
+    }
+    return {
+      count: t("susCount", { i: num(rateIndex + 1), n: num(10) }),
+      title: t("sus" + (rateIndex + 1)),
+      note: t("susNote"),
+      labels: [t("agree1"), t("agree2"), t("agree3"), t("agree4"), t("agree5")]
+    };
+  }
+
+  function drawRate() {
+    var cfg = rateConfig();
+    $("rate-count").textContent = cfg.count;
+    $("rate-title").textContent = cfg.title;
+    $("rate-note").textContent = cfg.note;
+    var box = $("rate-options");
+    box.textContent = "";
+    cfg.labels.forEach(function (label, i) {
+      var btn = el("button", "rate-btn");
+      btn.type = "button";
+      // The number and the words are both read out ("1 Not sure at all").
+      btn.appendChild(el("span", "rate-num", num(i + 1)));
+      btn.appendChild(document.createTextNode(" "));
+      btn.appendChild(el("span", "", label));
+      btn.addEventListener("click", function () { rate(i + 1); });
+      box.appendChild(btn);
+    });
+  }
+
+  function showRate() { drawRate(); show("rate"); }
+
+  function rate(value) {
+    if (study.step === "confPre") {
+      study.confPre = value;
+      startQuiz("pre");
+    } else if (study.step === "confPost") {
+      study.confPost = value;
+      study.times.confPostEnd = Date.now();
+      showPause("sus");
+    } else if (study.step === "sus") {
+      study.sus[rateIndex] = value;
+      if (rateIndex < 9) {
+        rateIndex += 1;
+        showRate();
+      } else {
+        study.times.end = Date.now();
+        finishStudy();
+      }
+    }
+  }
+
+  /* Quiz: like practice, but no feedback until the end */
+
+  function startQuiz(which) {
+    study.step = which;
+    study.times[which + "Start"] = Date.now();
+    quizItems = shuffle(quizSets[which]);
+    quizIndex = 0;
+    showQuiz();
+  }
+
+  function drawQuiz() {
+    var scenario = quizItems[quizIndex];
+    $("quiz-count").textContent = t(study.step === "pre" ? "quizCountPre" : "quizCountPost",
+      { i: num(quizIndex + 1), n: num(quizItems.length) });
+    $("quiz-fill").style.width = ((quizIndex + 1) / quizItems.length * 100) + "%";
+    var cw = channelWords(scenario);
+    $("quiz-chip").textContent = t(cw.chip);
+    $("quiz-title").textContent = t(cw.question);
+    drawContext(scenario, "quiz-context");
+    fillMessage($("quiz-message"), scenario);
+    drawListen("quiz-listen", scenario);
+    drawTranslation("quiz-translate", "quiz", scenario);
+  }
+
+  function showQuiz() {
+    translationOpen.quiz = false;
+    drawQuiz();
+    show("quiz");
+  }
+
+  function quizAnswer(choice) {
+    stopSpeaking();
+    var scenario = quizItems[quizIndex];
+    var saidScam = choice === "suspicious";
+    study[study.step].push({
+      id: scenario.id, category: scenario.category, isScam: scenario.isScam,
+      choice: choice, correct: saidScam === scenario.isScam
+    });
+    if (quizIndex < quizItems.length - 1) {
+      quizIndex += 1;
+      showQuiz();
+      return;
+    }
+    study.times[study.step + "End"] = Date.now();
+    if (study.step === "pre") {
+      showPause("practice");
+    } else {
+      study.step = "confPost";
+      showRate();
+    }
+  }
+
+  /* Short pauses between the parts */
+
+  function drawBreak() {
+    if (pauseKind === "practice") {
+      $("break-title").textContent = t("breakPracticeTitle");
+      $("break-text").textContent = t("breakPracticeText");
+      $("break-btn").textContent = t("breakPracticeBtn");
+    } else if (pauseKind === "post") {
+      $("break-title").textContent = t("breakPostTitle");
+      $("break-text").textContent = t("breakPostText");
+      $("break-btn").textContent = t("breakPostBtn");
+    } else {
+      $("break-title").textContent = t("breakSusTitle");
+      $("break-text").textContent = t("breakSusText");
+      $("break-btn").textContent = t("breakSusBtn");
+    }
+  }
+
+  function showPause(which) {
+    pauseKind = which;
+    drawBreak();
+    show("pause");
+  }
+
+  function pauseNext() {
+    if (pauseKind === "practice") {
+      study.step = "practice";
+      kind = "mix";
+      show("lesson");
+    } else if (pauseKind === "post") {
+      startQuiz("post");
+    } else {
+      study.step = "sus";
+      rateIndex = 0;
+      showRate();
+    }
+  }
+
+  // Called from the lesson's start button and the results page.
+  function studyPracticeStart() {
+    study.times.practiceStart = Date.now();
+    mode = "";
+    startRound("mix");
+  }
+
+  function studyPracticeDone() {
+    var right = answers.filter(function (a) { return a.correct; }).length;
+    study.practice = { right: right, total: answers.length };
+    study.times.practiceEnd = Date.now();
+    showPause("post");
+  }
+
+  /* Scores and the summary */
+
+  function scoreOf(list) {
+    var r = { right: 0, total: list.length, scam: 0, scamTotal: 0, safe: 0, safeTotal: 0 };
+    list.forEach(function (a) {
+      if (a.correct) { r.right += 1; }
+      if (a.isScam) { r.scamTotal += 1; if (a.correct) { r.scam += 1; } }
+      else { r.safeTotal += 1; if (a.correct) { r.safe += 1; } }
+    });
+    return r;
+  }
+
+  // System Usability Scale: odd items count (answer - 1), even items count
+  // (5 - answer); the total times 2.5 gives a score out of 100.
+  function susScore(list) {
+    if (list.length !== 10) { return null; }
+    var sum = 0;
+    list.forEach(function (v, i) { sum += (i % 2 === 0) ? v - 1 : 5 - v; });
+    return sum * 2.5;
+  }
+
+  function missed(list) {
+    return list.filter(function (a) { return !a.correct; }).map(function (a) {
+      return a.category + " (" + (a.isScam ? "scam" : "safe") + ", answered " +
+        (a.choice === "safe" ? "Looks safe" : "Seems suspicious") + ")";
+    });
+  }
+
+  function buildResult() {
+    var pre = scoreOf(study.pre), post = scoreOf(study.post);
+    var d = new Date(study.times.start);
+    return {
+      code: study.code,
+      date: d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2),
+      language: study.startLang + (lang !== study.startLang ? " then " + lang : ""),
+      pre: pre, post: post,
+      change: post.right - pre.right,
+      confPre: study.confPre, confPost: study.confPost,
+      sus: susScore(study.sus), susAnswers: study.sus.slice(),
+      practice: study.practice,
+      minutes: {
+        quiz1: minutesBetween(study.times.preStart, study.times.preEnd),
+        practice: minutesBetween(study.times.practiceStart, study.times.practiceEnd),
+        quiz2: minutesBetween(study.times.postStart, study.times.postEnd),
+        total: minutesBetween(study.times.start, study.times.end)
+      },
+      missedPre: missed(study.pre),
+      missedPost: missed(study.post)
+    };
+  }
+
+  var LANG_NAMES = { en: "English", es: "Spanish", bn: "Bengali" };
+  function langLabel(code) {
+    return String(code).split(" then ").map(function (c) { return LANG_NAMES[c] || c; }).join(", then ");
+  }
+
+  function resultRows(r) {
+    return [
+      ["Tester", r.code],
+      ["Date", r.date],
+      ["Language", langLabel(r.language)],
+      ["Quiz before practice", r.pre.right + " of " + r.pre.total + " (scams caught " + r.pre.scam + " of " + r.pre.scamTotal +
+        ", safe recognized " + r.pre.safe + " of " + r.pre.safeTotal + ")"],
+      ["Quiz after practice", r.post.right + " of " + r.post.total + " (scams caught " + r.post.scam + " of " + r.post.scamTotal +
+        ", safe recognized " + r.post.safe + " of " + r.post.safeTotal + ")"],
+      ["Change", (r.change > 0 ? "+" : "") + r.change],
+      ["Confidence (1 to 5)", "before " + r.confPre + ", after " + r.confPost],
+      ["Ease of use (SUS, out of 100)", r.sus === null ? "not finished" : String(r.sus)],
+      ["Practice round", r.practice ? r.practice.right + " of " + r.practice.total : ""],
+      ["Minutes", "quiz 1: " + r.minutes.quiz1 + ", practice: " + r.minutes.practice + ", quiz 2: " + r.minutes.quiz2 +
+        ", total: " + r.minutes.total],
+      ["Missed in quiz 1", r.missedPre.length ? r.missedPre.join("; ") : "none"],
+      ["Missed in quiz 2", r.missedPost.length ? r.missedPost.join("; ") : "none"]
+    ];
+  }
+
+  function resultText(r) {
+    return resultRows(r).map(function (row) { return row[0] + ": " + row[1]; }).join("\n");
+  }
+
+  var TABLE_HEAD = ["Tester", "Date", "Language", "Quiz 1 score", "Quiz 1 scams", "Quiz 1 safe",
+    "Quiz 2 score", "Quiz 2 scams", "Quiz 2 safe", "Change", "Confidence before", "Confidence after",
+    "SUS", "Practice score", "Minutes total", "Missed in quiz 1", "Missed in quiz 2",
+    "SUS answers (1-10)"];
+  function tableRow(r) {
+    return [r.code, r.date, langLabel(r.language), r.pre.right, r.pre.scam, r.pre.safe,
+      r.post.right, r.post.scam, r.post.safe, r.change, r.confPre, r.confPost,
+      r.sus === null ? "" : r.sus, r.practice ? r.practice.right : "", r.minutes.total,
+      r.missedPre.join("; "), r.missedPost.join("; "), (r.susAnswers || []).join(" ")].join("\t");
+  }
+
+  function loadResults() {
+    try {
+      var list = JSON.parse(localStorage.getItem(RESULTS_KEY) || "[]");
+      return Array.isArray(list) ? list : [];
+    } catch (e) { return []; }
+  }
+
+  function saveResult(r) {
+    var list = loadResults();
+    list.push(r);
+    try { localStorage.setItem(RESULTS_KEY, JSON.stringify(list)); return true; } catch (e) { return false; }
+  }
+
+  function finishStudy() {
+    lastResult = buildResult();
+    var saved = saveResult(lastResult);
+    study.active = false;
+    study.step = "";
+    setStudyChrome(false);
+    drawSummary();
+    $("summary-status").textContent = saved ? "Saved on this device." :
+      "This browser would not save the results. Copy them now before closing the page.";
+    show("summary");
+  }
+
+  function drawSummary() {
+    if (!lastResult) { return; }
+    var r = lastResult;
+    $("summary-before").textContent = t("summaryBefore", { right: num(r.pre.right), total: num(r.pre.total) });
+    $("summary-after").textContent = t("summaryAfter", { right: num(r.post.right), total: num(r.post.total) });
+    var dl = $("fac-list");
+    dl.textContent = "";
+    resultRows(r).forEach(function (row) {
+      dl.appendChild(el("dt", "", row[0]));
+      dl.appendChild(el("dd", "", String(row[1])));
+    });
+  }
+
+  // Copy to the clipboard; if the browser won't allow it, show the text in
+  // a box so it can be selected and copied by hand.
+  function copyText(text, box, status) {
+    box.value = text;
+    function fallback() {
+      box.hidden = false;
+      box.focus();
+      box.select();
+      status.textContent = "Copying is blocked here. The text is selected in the box below: copy it by hand.";
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        status.textContent = "Copied.";
+      }, fallback);
+    } else {
+      fallback();
+    }
+  }
+
+  function drawSaved() {
+    var list = loadResults();
+    $("saved-count").textContent = list.length === 1 ? "1 saved session." : list.length + " saved sessions.";
+    var ul = $("saved-list");
+    ul.textContent = "";
+    list.forEach(function (r) {
+      ul.appendChild(el("li", "", r.code + ", " + r.date + ": quiz " + r.pre.right + " to " + r.post.right +
+        " of 10, confidence " + r.confPre + " to " + r.confPost + ", SUS " + (r.sus === null ? "-" : r.sus)));
+    });
+    $("saved-copy-btn").disabled = !list.length;
+    $("saved-clear-btn").disabled = !list.length;
+  }
+
+  var clearArmed = false;
+  function clearSaved() {
+    var btn = $("saved-clear-btn");
+    if (!clearArmed) {
+      clearArmed = true;
+      btn.textContent = "Tap again to delete all saved results";
+      $("saved-status").textContent = "Copy the results first if you still need them.";
+      return;
+    }
+    clearArmed = false;
+    btn.textContent = "Delete saved results";
+    try { localStorage.removeItem(RESULTS_KEY); } catch (e) { /* nothing saved */ }
+    $("saved-status").textContent = "Saved results deleted from this device.";
+    drawSaved();
+  }
+
+  function showStudyStart() {
+    study = { active: false };
+    setStudyChrome(false);
+    $("saved-text").hidden = true;
+    $("saved-status").textContent = "";
+    drawSaved();
+    show("studyStart");
+  }
+
+  function beginStudy() {
+    if (!quizSets.pre.length || !quizSets.post.length) {
+      $("saved-status").textContent = "The quiz messages didn't load. Check the internet connection and refresh.";
+      return;
+    }
+    study = newStudy();
+    setStudyChrome(true);
+    showRate();
+  }
+
+  function wireStudy() {
+    $("study-begin-btn").addEventListener("click", beginStudy);
+    $("break-btn").addEventListener("click", pauseNext);
+    $("study-continue-btn").addEventListener("click", studyPracticeDone);
+    Array.prototype.forEach.call(document.querySelectorAll("[data-quiz-answer]"), function (btn) {
+      btn.addEventListener("click", function () { quizAnswer(btn.getAttribute("data-quiz-answer")); });
+    });
+    $("summary-copy-btn").addEventListener("click", function () {
+      copyText(resultText(lastResult), $("summary-text"), $("summary-status"));
+    });
+    $("summary-new-btn").addEventListener("click", function () {
+      $("study-code").value = "";
+      $("summary-text").hidden = true;
+      showStudyStart();
+    });
+    $("saved-copy-btn").addEventListener("click", function () {
+      var rows = [TABLE_HEAD.join("\t")].concat(loadResults().map(tableRow));
+      copyText(rows.join("\n"), $("saved-text"), $("saved-status"));
+    });
+    $("saved-clear-btn").addEventListener("click", clearSaved);
+  }
+
+  function loadQuiz() {
+    return getJSON(QUIZ_URL).then(function (data) {
+      quizSets.pre = (data && data.pre) || [];
+      quizSets.post = (data && data.post) || [];
+    });
   }
 
   /* ---------- Loading the data files ---------- */
@@ -747,6 +1203,7 @@
       });
     });
     $("lesson-start-btn").addEventListener("click", function () {
+      if (study.active && study.step === "practice") { studyPracticeStart(); return; }
       mode = "";
       startRound(firstMode(kind));
     });
@@ -761,6 +1218,14 @@
     });
 
     loadData();
+    if (studyMode) {
+      // The tester link opens straight to the tester session.
+      wireStudy();
+      showStudyStart();
+      loadQuiz().catch(function () {
+        $("saved-status").textContent = "The quiz messages didn't load. Check the internet connection and refresh.";
+      });
+    }
   }
 
   if (document.readyState === "loading") {

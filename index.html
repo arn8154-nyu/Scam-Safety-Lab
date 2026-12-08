@@ -231,7 +231,117 @@
           <button type="button" id="again-btn" class="btn btn-primary">Retry with 12 new messages</button>
           <button type="button" class="btn btn-secondary" data-go="home" data-i18n="backHome">Back to home</button>
           <button type="button" class="btn btn-secondary" data-go="lesson" data-i18n="reviewSigns">Review the 4 warning signs</button>
+          <button type="button" id="study-continue-btn" class="btn btn-primary" data-i18n="studyContinue" hidden>Continue to the final quiz</button>
         </div>
+      </div>
+    </section>
+
+    <!-- Tester session (only reached through the ?test link): welcome -->
+    <section id="screen-study-start" class="screen" aria-labelledby="study-start-title" hidden>
+      <div class="study">
+        <h1 id="study-start-title" tabindex="-1" data-i18n="studyTitle">Thank you for testing this app</h1>
+        <p class="lead" data-i18n="studyLead">This session has three parts and takes about 30 minutes.</p>
+        <ol class="study-steps">
+          <li data-i18n="studyStep1">A short quiz with 10 messages.</li>
+          <li data-i18n="studyStep2">Practice with the app.</li>
+          <li data-i18n="studyStep3">A final quiz with 10 different messages, and a few questions about the app.</li>
+        </ol>
+        <div class="tip tip-strong">
+          <h2 data-i18n="studyNotYouTitle">We are testing the app, not you</h2>
+          <p data-i18n="studyNotYou">There are no wrong answers about the app. If something is confusing, that helps us make it better. Please say what you are thinking out loud as you go. You can take a break or stop at any time.</p>
+        </div>
+        <div class="field" lang="en">
+          <label for="study-code">Tester number (for the facilitator)</label>
+          <input id="study-code" type="text" inputmode="text" autocomplete="off" maxlength="12" placeholder="e.g. T1">
+          <p class="meta">Use a number, not a name. Results stay on this device only.</p>
+        </div>
+        <div class="actions">
+          <button type="button" id="study-begin-btn" class="btn btn-primary" data-i18n="studyBegin">Start the first quiz</button>
+        </div>
+        <details class="how" lang="en">
+          <summary>Saved results on this device (for the facilitator)</summary>
+          <p class="meta" id="saved-count"></p>
+          <ul class="saved-list" id="saved-list"></ul>
+          <div class="actions">
+            <button type="button" id="saved-copy-btn" class="btn btn-secondary">Copy all as a table</button>
+            <button type="button" id="saved-clear-btn" class="btn btn-secondary">Delete saved results</button>
+          </div>
+          <p class="meta" id="saved-status" role="status"></p>
+          <textarea id="saved-text" class="copy-box" readonly rows="6" aria-label="Saved results as a table" hidden></textarea>
+          <p><a href="./" class="ext">Leave tester mode (open the regular app)</a></p>
+        </details>
+      </div>
+    </section>
+
+    <!-- Tester session: a 1 to 5 rating (confidence, and the ease-of-use questions) -->
+    <section id="screen-study-rate" class="screen" aria-labelledby="rate-title" hidden>
+      <div class="progress-row">
+        <p class="progress-label" id="rate-count"></p>
+      </div>
+      <div class="study">
+        <h1 id="rate-title" tabindex="-1"></h1>
+        <p class="meta" id="rate-note"></p>
+        <div class="rate-list" id="rate-options" role="group" aria-labelledby="rate-title"></div>
+      </div>
+    </section>
+
+    <!-- Tester session: quiz (no feedback until the end) -->
+    <section id="screen-study-quiz" class="screen" aria-labelledby="quiz-title" hidden>
+      <div class="progress-row">
+        <div class="progress">
+          <p class="progress-label" id="quiz-count">Quiz: message 1 of 10</p>
+          <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="quiz-fill"></div></div>
+        </div>
+      </div>
+      <div class="split">
+        <div class="split-main">
+          <p class="chip" id="quiz-chip">Text message</p>
+          <p class="context" id="quiz-context" hidden></p>
+          <div class="message-card" id="quiz-message"></div>
+          <div class="listen" id="quiz-listen" hidden></div>
+          <div class="translate" id="quiz-translate" hidden></div>
+        </div>
+        <div class="split-side">
+          <h2 id="quiz-title" tabindex="-1">Is this message safe or suspicious?</h2>
+          <div class="choice-list">
+            <button type="button" class="btn btn-choice" data-quiz-answer="safe" data-i18n="looksSafe">Looks safe</button>
+            <button type="button" class="btn btn-choice" data-quiz-answer="suspicious" data-i18n="seemsSuspicious">Seems suspicious</button>
+          </div>
+          <p class="meta" data-i18n="quizNote">This is a quiz, so the answers come at the end. Choose what you would really do.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tester session: a short pause between parts -->
+    <section id="screen-study-break" class="screen" aria-labelledby="break-title" hidden>
+      <div class="study">
+        <h1 id="break-title" tabindex="-1"></h1>
+        <p class="lead" id="break-text"></p>
+        <div class="actions">
+          <button type="button" id="break-btn" class="btn btn-primary"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tester session: summary -->
+    <section id="screen-study-summary" class="screen" aria-labelledby="summary-title" hidden>
+      <div class="study">
+        <h1 id="summary-title" tabindex="-1" data-i18n="summaryTitle">Thank you! You finished.</h1>
+        <div class="score">
+          <p class="score-total" id="summary-before"></p>
+          <p class="score-total" id="summary-after"></p>
+        </div>
+        <p class="lead" data-i18n="summaryThanks">Your answers help make this app better for older adults and their families.</p>
+        <section class="facilitator" aria-labelledby="fac-title" lang="en">
+          <h2 id="fac-title">Results (for the facilitator)</h2>
+          <dl class="fac-list" id="fac-list"></dl>
+          <div class="actions">
+            <button type="button" id="summary-copy-btn" class="btn btn-secondary">Copy these results</button>
+            <button type="button" id="summary-new-btn" class="btn btn-secondary">Start a new tester session</button>
+          </div>
+          <p class="meta" id="summary-status" role="status"></p>
+          <textarea id="summary-text" class="copy-box" readonly rows="8" aria-label="These results as text" hidden></textarea>
+        </section>
       </div>
     </section>
   </main>
