@@ -46,6 +46,7 @@
   --on-accent: #FFFFFF;
   --right: #1B6B3E;     /* correct answer */
   --right-bg: #E8F4EC;
+  --info-bg: #E7EFFA;   /* situation note */
   --wrong: #8A4B00;     /* "not quite", amber rather than alarm red */
   --wrong-bg: #FBF0E1;
   --focus: #C25E00;
@@ -55,13 +56,13 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #11161D; --surface: #1A212B; --ink: #EEF1F5; --muted: #BAC3CF; --line: #3A4452;
-    --bubble: #283140; --accent: #8DB6F2; --on-accent: #0E1520; --right: #7FD3A0; --right-bg: #16301F;
+    --bubble: #283140; --accent: #8DB6F2; --on-accent: #0E1520; --right: #7FD3A0; --right-bg: #16301F; --info-bg: #182A42;
     --wrong: #F3BE77; --wrong-bg: #33260F; --focus: #FFB067; color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --bg: #11161D; --surface: #1A212B; --ink: #EEF1F5; --muted: #BAC3CF; --line: #3A4452;
-  --bubble: #283140; --accent: #8DB6F2; --on-accent: #0E1520; --right: #7FD3A0; --right-bg: #16301F;
+  --bubble: #283140; --accent: #8DB6F2; --on-accent: #0E1520; --right: #7FD3A0; --right-bg: #16301F; --info-bg: #182A42;
   --wrong: #F3BE77; --wrong-bg: #33260F; --focus: #FFB067; color-scheme: dark;
 }
 
@@ -217,10 +218,14 @@ h1:focus, h2:focus { outline: none; }
   border: 2px solid var(--ink); border-radius: 999px;
 }
 .context {
-  font-size: 1.15rem; background: var(--right-bg); color: var(--ink);
-  border-left: 5px solid var(--right); border-radius: 6px; padding: 10px 14px;
+  display: flex; gap: 12px; align-items: flex-start;
+  font-size: 1.25rem; line-height: 1.45; background: var(--info-bg); color: var(--ink);
+  border: 3px solid var(--accent); border-radius: var(--radius); padding: 14px 16px; margin: 0;
 }
-.context strong { margin-right: 6px; }
+.context-icon { flex: none; color: var(--accent); margin-top: 2px; }
+.context-body { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.context-label { font-weight: 700; font-size: 1.1rem; color: var(--accent); }
+.context-recall { margin-bottom: 14px; }
 .message-card {
   background: var(--surface); border: 2px solid var(--ink); border-radius: var(--radius);
   padding: 18px; display: flex; flex-direction: column; gap: 12px;

@@ -71,7 +71,7 @@
     "checkTitle": "The safe way to check",
     "checkText": "Don't tap the link, don't reply, and don't stay on the phone. Hang up or close it, then contact the company or person yourself, using an app, website, or phone number you already trust. Caller ID and email names can be faked.",
     "realTitle": "Real messages exist too",
-    "realText": "Appointment reminders, pharmacy notices, and bank statements are often real, whether they come by text, email, or phone. They usually don't rush you, don't ask for anything risky, and point you to a number or app you already have.",
+    "realText": "Appointment reminders, pharmacy notices, and bank statements are often real, whether they come by text, email, or phone. They usually don't rush you, don't ask for anything risky, and point you to a number or app you already have. Some messages also come with a Situation note. Read it first: it tells you what you already know, like an appointment you booked.",
     "lessonStart": "I'm ready. Start practicing.",
     "reviewSigns": "Review the 4 warning signs",
     "learnTitle": "Learn more and get help",
@@ -166,7 +166,8 @@
     "summaryTitle": "Thank you! You finished.",
     "summaryBefore": "First quiz: {right} of {total} right",
     "summaryAfter": "Final quiz: {right} of {total} right",
-    "summaryThanks": "Your answers help make this app better for older adults and their families."
+    "summaryThanks": "Your answers help make this app better for older adults and their families.",
+    "contextRecall": "Remember the situation:"
   },
   "es": {
     "langName": "Español",
@@ -238,7 +239,7 @@
     "checkTitle": "La forma segura de comprobarlo",
     "checkText": "No toque el enlace, no responda y no siga en la llamada. Cuelgue o ciérrelo, y luego comuníquese usted mismo con la empresa o la persona, usando una aplicación, un sitio web o un número de teléfono en el que ya confía. El identificador de llamadas y los nombres en los correos se pueden falsificar.",
     "realTitle": "También existen mensajes reales",
-    "realText": "Los recordatorios de citas, los avisos de la farmacia y los estados de cuenta del banco suelen ser reales, ya lleguen por mensaje, correo o teléfono. Normalmente no le apuran, no piden nada riesgoso y le indican un número o una aplicación que usted ya tiene.",
+    "realText": "Los recordatorios de citas, los avisos de la farmacia y los estados de cuenta del banco suelen ser reales, ya lleguen por mensaje, correo o teléfono. Normalmente no le apuran, no piden nada riesgoso y le indican un número o una aplicación que usted ya tiene. Algunos mensajes también traen una nota de «Situación». Léala primero: le dice lo que usted ya sabe, como una cita que usted hizo.",
     "lessonStart": "Estoy listo. Empezar a practicar.",
     "reviewSigns": "Repasar las 4 señales de alerta",
     "learnTitle": "Aprenda más y busque ayuda",
@@ -333,7 +334,8 @@
     "summaryTitle": "¡Gracias! Terminó.",
     "summaryBefore": "Primer cuestionario: {right} de {total} correctas",
     "summaryAfter": "Cuestionario final: {right} de {total} correctas",
-    "summaryThanks": "Sus respuestas ayudan a mejorar esta aplicación para los adultos mayores y sus familias."
+    "summaryThanks": "Sus respuestas ayudan a mejorar esta aplicación para los adultos mayores y sus familias.",
+    "contextRecall": "Recuerde la situación:"
   },
   "bn": {
     "langName": "বাংলা",
@@ -405,7 +407,7 @@
     "checkTitle": "নিরাপদে যাচাই করার উপায়",
     "checkText": "লিংকে চাপ দেবেন না, উত্তর দেবেন না, ফোনেও থাকবেন না। ফোন রেখে দিন বা মেসেজটি বন্ধ করুন, তারপর আগে থেকেই বিশ্বাস করেন এমন অ্যাপ, ওয়েবসাইট বা ফোন নম্বর ব্যবহার করে নিজেই প্রতিষ্ঠান বা মানুষটির সাথে যোগাযোগ করুন। কলার আইডি আর ইমেইলের নাম নকল করা যায়।",
     "realTitle": "আসল মেসেজও আসে",
-    "realText": "অ্যাপয়েন্টমেন্টের রিমাইন্ডার, ফার্মেসির নোটিশ বা ব্যাংকের স্টেটমেন্ট প্রায়ই আসল হয়, তা টেক্সট মেসেজ, ইমেইল বা ফোন যেভাবেই আসুক। এগুলো সাধারণত তাড়াহুড়া করায় না, ঝুঁকিপূর্ণ কিছু চায় না, এবং আপনার কাছে আগে থেকে থাকা নম্বর বা অ্যাপ ব্যবহার করতে বলে।",
+    "realText": "অ্যাপয়েন্টমেন্টের রিমাইন্ডার, ফার্মেসির নোটিশ বা ব্যাংকের স্টেটমেন্ট প্রায়ই আসল হয়, তা টেক্সট মেসেজ, ইমেইল বা ফোন যেভাবেই আসুক। এগুলো সাধারণত তাড়াহুড়া করায় না, ঝুঁকিপূর্ণ কিছু চায় না, এবং আপনার কাছে আগে থেকে থাকা নম্বর বা অ্যাপ ব্যবহার করতে বলে। কিছু মেসেজের সাথে একটি “পরিস্থিতি” নোটও থাকে। আগে সেটি পড়ুন: এতে বলা থাকে আপনি আগে থেকে কী জানেন, যেমন আপনার বুক করা কোনো অ্যাপয়েন্টমেন্ট।",
     "lessonStart": "আমি প্রস্তুত। অনুশীলন শুরু করুন।",
     "reviewSigns": "সতর্কতার ৪টি লক্ষণ আবার দেখুন",
     "learnTitle": "আরও জানুন ও সাহায্য নিন",
@@ -500,6 +502,7 @@
     "summaryTitle": "ধন্যবাদ! আপনি শেষ করেছেন।",
     "summaryBefore": "প্রথম কুইজ: {total}টির মধ্যে {right}টি সঠিক",
     "summaryAfter": "শেষ কুইজ: {total}টির মধ্যে {right}টি সঠিক",
-    "summaryThanks": "আপনার উত্তর বয়স্ক মানুষ ও তাদের পরিবারের জন্য এই অ্যাপটিকে আরও ভালো করতে সাহায্য করবে।"
+    "summaryThanks": "আপনার উত্তর বয়স্ক মানুষ ও তাদের পরিবারের জন্য এই অ্যাপটিকে আরও ভালো করতে সাহায্য করবে।",
+    "contextRecall": "পরিস্থিতিটি মনে রাখুন:"
   }
 }

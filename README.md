@@ -1,100 +1,100 @@
 # Scam-Safety Practice Lab
 
-A free web app where older adults practice spotting scam text messages, emails, and phone calls in a safe place. Users read a realistic message or call, decide whether it looks safe or suspicious, and get feedback that explains the warning signs (for scams) or how to tell a message is real (for safe ones), plus one thing to do next.
+I built this free web app so older adults can practice spotting scam texts, emails, and phone calls in a safe place. You read a realistic message or call, decide if it looks safe or suspicious, and then the app explains why. For scams it shows the warning signs, and for real messages it shows how you could tell they were real. Every answer ends with one thing to do next.
 
-Senior Project, NYU School of Professional Studies, Fall 2026.
+This is my senior project for the Thesis course at NYU School of Professional Studies, Fall 2026. I got the idea from watching my parents struggle with technology, and I wanted to make something they could use on their own.
 
-## Sprint 3: tester sessions with a pre/post quiz (this version)
+## Latest update: making the Situation note easier to see
 
-Usability testing runs inside the app through a separate link: **https://arn8154-nyu.github.io/Scam-Safety-Lab/?test**. Regular visitors never see it.
+Some real messages only make sense if you know what happened before them, like a reminder for an appointment you booked. For those, the app shows a short Situation note above the message. When I tested the app with five people over 50, every real message they marked as suspicious was one of these. They were skipping right past the note.
 
-- **Session order:** confidence rating (1 to 5) → first quiz (10 messages) → the 4 warning signs → practice (a mix of 12 texts, emails, and calls, with feedback) → final quiz (10 different messages) → confidence rating again → 10 ease-of-use questions (the System Usability Scale, reworded in plain language for "this app") → summary.
-- **Quizzes** (`quiz.json`): two sets of 10, each with 5 scams and 5 safe messages (4 texts, 3 emails, 3 calls). Items with the same `pair` number are the same type, so both quizzes are equally hard. None appear in the practice library. No right or wrong feedback is shown during a quiz; the Translate and Listen buttons work the same as in practice. Question order is shuffled for each tester.
-- **Scores:** each quiz is scored separately for scams caught and safe messages recognized, so the results show whether people got better at telling them apart and not just more suspicious. SUS is scored the standard way (odd items: answer − 1; even items: 5 − answer; total × 2.5, out of 100).
-- **Summary:** the tester sees both quiz scores in their language. Below that, a facilitator section in English lists the tester number, date, language, both scores, the change, confidence before and after, SUS score, practice score, minutes per part, and which messages were missed. "Copy these results" copies them as text.
-- **Saved results:** each finished session is kept in that browser only, under a tester number (never a name). The tester start page has a "Saved results on this device" section to copy every session as a table (paste into a spreadsheet) or delete them.
-- "Home" links are hidden during a session, so testers can't leave it by accident.
-- Ratings and answer buttons only change color on hover with a mouse, so on a phone a tapped answer doesn't look already chosen on the next question.
+So I changed three things. The note is now a blue card with an icon and a bold label, so it stands out from the message. After you answer, the feedback screen shows the situation again under "Remember the situation," since that is usually how you could have told the message was real. And the warning signs lesson now tells people to read the Situation note first.
+
+## Sprint 3: tester sessions with a before and after quiz
+
+I run usability testing inside the app through a separate link: **https://arn8154-nyu.github.io/Scam-Safety-Lab/?test**. Regular visitors never see this part.
+
+A tester session goes in this order. The tester rates how confident they are (1 to 5), takes a first quiz of 10 messages, learns the 4 warning signs, practices with a mix of 12 texts, emails, and calls with feedback, takes a final quiz of 10 different messages, rates their confidence again, and answers 10 ease of use questions. Those questions come from the System Usability Scale, reworded in plain language so they talk about "this app." At the end there is a summary.
+
+The two quizzes are in `quiz.json`. Each one has 5 scams and 5 safe messages, split into 4 texts, 3 emails, and 3 calls. I matched the messages in pairs (the `pair` number) so both quizzes are about equally hard, and none of them appear in the regular practice. The quiz doesn't say if an answer is right or wrong until the end, but the Translate and Listen buttons work the same as in practice, and the order is shuffled for every tester.
+
+I score each quiz two ways: scams caught and safe messages recognized. That way I can see if people actually got better at telling them apart, and not just more suspicious of everything. The ease of use score is worked out the standard way. For questions 1, 3, 5, 7, and 9, I take the answer and subtract 1. For questions 2, 4, 6, 8, and 10, I subtract the answer from 5. Then I add everything up and multiply by 2.5 to get a score out of 100.
+
+The summary shows the tester both quiz scores in their own language. Below that is a section in English for me with the tester number, date, language, both scores, the change, confidence before and after, the ease of use score, the practice score, minutes per part, and which messages they missed. A "Copy these results" button copies it all as text.
+
+Each finished session is saved only in that browser, under a tester number and never a name. The tester start page has a "Saved results on this device" section where I can copy every session as a table to paste into a spreadsheet, or delete them.
+
+I also hid the Home links during a session so nobody leaves by accident. On phones, buttons only change color when you hover with a mouse, so a tapped answer doesn't look already picked on the next question.
 
 ## Sprint 2, part 2: emails, phone calls, and a full accessibility check
 
-- The home page now asks what to practice: **Text messages** (12, then 12 new ones on retry), **Emails** (8), **Phone calls** (8), or **A mix of all three** (12: 4 texts, 4 emails, and 4 calls, always 6 scams and 6 safe, freshly picked each time)
-- 8 practice emails (4 scams, 4 safe): a fake antivirus renewal charge, a lookalike store website, a gift-card favor from someone pretending to be a person you know, and a fake tax refund; plus a real order notice, bank statement, newsletter, and patient-portal notice
-- 8 practice phone calls (4 scams, 4 safe): a "grandchild in trouble" call (with a note that voices can be copied with AI), a fake bank fraud call asking for a code, a fake tech-support call, and a fake Social Security robocall; plus a real pharmacy call, appointment confirmation, bank fraud alert, and a call from a family member
-- Real and fake pairs across kinds (for example, a fake Chase call asking for a code and a real Chase alert that only asks yes or no), so the app teaches how to check, not to distrust everything
-- Emails show the sender's name and full address, the subject, and the body. Calls show the caller ID and what you hear, one speaker per line
-- **Listen to the call:** calls can be read aloud in English with the device's built-in voice (the browser's speech feature, so nothing is sent to an outside service). The second person on a call is read in a lower voice, and the listener's own lines are skipped
-- Emails and calls stay in English like the texts, with the same optional "Translate" button (email translations include the subject)
-- The 4 warning signs, the safe way to check, and the results page now cover texts, emails, and calls (for example, "Caller ID and email names can be faked")
-- Real bank and pharmacy names (Chase, Capital One, CVS, Walgreens) replace the made-up ones, with their real text short codes where shown, and a note on the home page that the app isn't connected to these companies
+The home page now asks what you want to practice: text messages (12, then 12 new ones if you try again), emails (8), phone calls (8), or a mix of all three. The mix has 4 texts, 4 emails, and 4 calls, always 6 scams and 6 safe messages, picked fresh each time.
 
-## Sprint 2, part 1: language option, intro, warning-signs lesson, help resources, and more practice
+The 8 emails include 4 scams (a fake antivirus renewal charge, a copycat store website, a gift card favor from someone pretending to be a person you know, and a fake tax refund) and 4 real ones (an order notice, a bank statement, a newsletter, and a patient portal notice). The 8 calls include 4 scams (a grandchild in trouble call, with a note that voices can now be copied with AI, a fake bank fraud call asking for a code, a fake tech support call, and a fake Social Security robocall) and 4 real ones (a pharmacy call, an appointment confirmation, a bank fraud alert, and a call from a family member).
 
-- The main practice is now 12 text messages (6 scams, 6 safe) in one set, including real/fake pairs from the same company (delivery, family, bank)
-- The results page has a retry button. The first retry gives 12 new messages the person hasn't seen (shown as "Round 2"). After that, retrying gives a fresh mix of 6 scams and 6 safe messages from all 24
-- Some safe messages are only safe because of what the person already knows, so scenarios can include a "Situation" note shown above the message (for example, "You just opened your bank's app and are signing in")
-- A short lesson screen before the first round teaches 4 warning signs (rushes or scares you; wants you to tap a link; you didn't sign up for it; asks for money, gift cards, passwords, or secrecy), the safe way to check, and a reminder that real messages exist too. Added after the first user test, where the tester asked how she could know a message is a scam if she had never seen one
-- A "Learn more and get help" section on the results screen: forward scam texts to 7726, report to the FTC (Spanish users get ReporteFraude.ftc.gov and the FTC's Spanish guide), the FTC guide to spotting scam texts, and the free AARP Fraud Watch Network Helpline (877-908-3360, translation available) with a tap-to-call button
-- The fake delivery scenario's third sign now explains that delivery companies only text about a problem if you signed up for updates, so expecting a package doesn't make a text real (the scenario the first tester missed)
+I paired real and fake messages from the same company across different kinds. For example, there is a fake Chase call asking for a code and a real Chase alert that only asks you to answer yes or no. The point is to teach people how to check, not to distrust everything.
 
-- A "Why practice?" section on the home page explains what scam texts are, how common they are (FTC: $470 million reported lost to text scams in 2024; fake package delivery texts were the most reported kind), and why practicing helps. Added after the first user test, where the tester needed the purpose explained before starting
+Emails show the sender's name and full address, the subject, and the message. Calls show the caller ID and what you hear, with one speaker per line. You can also have a call read out loud in English using your device's own voice. This uses the browser's speech feature, so nothing gets sent to an outside service. The second person on the call is read in a lower voice, and your own lines are skipped.
 
-- Instructions, buttons, feedback, and results can be shown in English, Español, or বাংলা (Bengali)
-- The practice messages stay in English on purpose, the way real scam texts arrive, and the app says so
-- In Spanish or Bengali, a "Translate this message" button can show a translation underneath the English message. It is closed by default and never replaces the English, so people still learn what the English version looks like. Links, phone numbers, and company names stay as they are
-- A note (in the chosen language) explains that scam texts usually arrive in English and suggests using the phone's or computer's translation feature, or a translation app or website, for real messages, copying only the words and never tapping links
-- Language buttons are written in their own language, so anyone can find theirs
-- The choice is remembered in the browser; on a first visit the app uses the device's language if it's Spanish or Bengali
-- Bengali uses Bengali digits and Noto Sans Bengali, since Atkinson Hyperlegible has no Bengali letters
-- The page's language tag changes with the setting, and the English messages are tagged as English, so screen readers pronounce both correctly
-- Spanish and Bengali translations still need review by native speakers
+Emails and calls stay in English like the texts, with the same Translate button (email translations include the subject). The warning signs lesson, the safe way to check, and the results page now cover all three kinds, for example "Caller ID and email names can be faked." I also switched to real bank and pharmacy names (Chase, Capital One, CVS, Walgreens), using their real text short codes where they show up, and added a note on the home page that the app isn't connected to any of these companies.
+
+## Sprint 2, part 1: languages, an intro, a warning signs lesson, and help resources
+
+The main practice became 12 text messages (6 scams and 6 safe), including real and fake pairs from the same type of sender, like a delivery company, a family member, and a bank. The results page has a retry button. The first retry gives 12 new messages you haven't seen yet (shown as Round 2), and after that you get a fresh mix of 6 scams and 6 safe messages from all 24.
+
+I added the Situation note in this sprint for real messages that are only safe because of something you already know, like "You just opened your bank's app and are signing in."
+
+My first tester was my mom, and her feedback shaped a lot of this sprint. She asked how she could know a message is a scam if she had never seen that kind before, so I added a short lesson before practice. It teaches 4 warning signs: it rushes or scares you, it wants you to tap a link or call a number, you didn't sign up for it, and it asks for money, gift cards, passwords, codes, or secrecy. It also covers the safe way to check and reminds people that real messages exist too. She also needed the purpose explained before she started, so the home page now has a "Why practice?" section. It explains what scam texts are and how common they are (the FTC says people reported losing $470 million to text scams in 2024, and fake package delivery texts were the most reported kind). She missed the fake delivery text, so I rewrote that scenario's third sign to explain that delivery companies only text about a problem if you signed up for updates. Expecting a package doesn't make a text real.
+
+The results screen now has a "Learn more and get help" section. It tells you to forward scam texts to 7726, how to report to the FTC (Spanish users get ReporteFraude.ftc.gov and the FTC's Spanish guide), where to find the FTC's guide to scam texts, and the number for the free AARP Fraud Watch Network Helpline (877 908 3360, with translation available) with a button to call it.
+
+Instructions, buttons, feedback, and results can be shown in English, Español, or বাংলা (Bengali). The practice messages stay in English on purpose, because that's how real scam texts usually show up, and the app explains this. In Spanish or Bengali, a "Translate this message" button shows a translation under the English. It stays closed until you tap it and never replaces the English, so people still learn what the real message looks like. Links, phone numbers, and company names aren't translated. A note in your language also suggests using your phone's or computer's translation feature for real messages, copying only the words and never tapping links.
+
+The language buttons are written in their own language so anyone can find theirs. The app remembers your choice, and on a first visit it uses your device's language if it's Spanish or Bengali. Bengali uses Bengali numbers and the Noto Sans Bengali font, since Atkinson Hyperlegible doesn't have Bengali letters. The page's language tag changes with the setting and the English messages are tagged as English, so screen readers pronounce both correctly. My mom checked the Bengali translations, and the newer Spanish and Bengali text still needs a final review.
 
 ## Sprint 1
 
-- Six practice text messages: three scams and three safe messages (now part of the 12-message main set)
-- Feedback for all four outcomes (scam caught, scam missed, safe recognized, safe flagged)
-- Results that score scams and safe messages separately
-- Text-size control (A / A+), large buttons, one task per screen
-- Phone-first layout that switches to two columns on laptops and tablets
-- Light and dark mode, following the device setting
+The first version had six practice text messages, three scams and three safe ones (these are now part of the 12 message set). It gave feedback for all four outcomes: scam caught, scam missed, safe recognized, and safe flagged. Results scored scams and safe messages separately. It had a text size control (A and A+), large buttons, and one task per screen. The layout was built for phones first and switches to two columns on laptops and tablets, with light and dark mode following the device setting.
 
-Coming next: a pre/post quiz for testing, and a saved progress tracker.
+## What's next
+
+I want to add a Learn tab at the top, where people can read about spotting scams, the warning signs, and where to get help without having to practice. Everything I've built so far would move under a Practice tab. I also still plan to add a saved progress tracker.
 
 ## How it's built
 
-Plain HTML, CSS, and JavaScript, with no frameworks and no build step. It's hosted on GitHub Pages.
+I wrote it in plain HTML, CSS, and JavaScript, with no frameworks and no build step. It's hosted on GitHub Pages.
 
 | File | What it does |
 |---|---|
-| `index.html` | The page structure: home, practice, feedback, and results screens |
+| `index.html` | The page structure: home, lesson, practice, feedback, results, and tester screens |
 | `styles.css` | Layout, colors, text sizes, and the phone and laptop layouts |
-| `app.js` | Loads the scenarios, runs the practice round, shows feedback, and counts results |
-| `scenarios.json` | The practice texts, emails, and calls with their feedback, kept separate from the code. Sets: two sets of 12 texts (main practice and retry), 8 emails, and 8 calls. Each scenario has a `translations` section with Spanish and Bengali versions of its message, signs, tip, and (for emails) subject |
+| `app.js` | Loads the scenarios, runs practice and tester sessions, shows feedback, and counts results |
+| `scenarios.json` | The practice texts, emails, and calls with their feedback, kept separate from the code. It has two sets of 12 texts (main practice and retry), 8 emails, and 8 calls. Each one has Spanish and Bengali versions of its message, signs, tip, and (for emails) subject |
+| `quiz.json` | The two quizzes used in tester sessions |
 | `translations.json` | Every word the app shows (buttons, instructions, feedback, results) in English, Spanish, and Bengali |
-| `atkinson-hyperlegible-*.woff2` | Atkinson Hyperlegible, a typeface designed for readers with low vision (license in `OFL-LICENSE.txt`) |
+| `atkinson-hyperlegible-*.woff2` | Atkinson Hyperlegible, a font made for readers with low vision (license in `OFL-LICENSE.txt`) |
 | `noto-sans-bengali-*.woff2` | Noto Sans Bengali, used only for Bengali letters (license in `NOTO-OFL-LICENSE.txt`) |
 
 ## Adding a scenario
 
-Add an entry to a set's `scenarios` list in `scenarios.json` with `id`, `channel` (`text`, `email`, or `call`), `isScam` (true or false), `category`, `sender`, `time`, `message`, three `signs` (each with a `title` and `detail`), a `tip`, an optional `context` (the situation the person is in), and a `translations` section with `es` and `bn` versions of the message, signs, tip, and context. Emails also need `senderAddress` and `subject`. Calls are written one speaker per paragraph, each starting with a label such as `Caller:` or `You:`. People, phone numbers, and scam websites in scenarios are made up; real company names appear only to show what real and fake messages look like.
+To add a scenario, add an entry to a set's `scenarios` list in `scenarios.json`. It needs an `id`, a `channel` (`text`, `email`, or `call`), `isScam` (true or false), a `category`, `sender`, `time`, `message`, three `signs` (each with a `title` and `detail`), a `tip`, an optional `context` (the situation the person is in), and a `translations` section with `es` and `bn` versions of the message, signs, tip, and context. Emails also need a `senderAddress` and `subject`. Calls are written with one speaker per paragraph, each starting with a label like `Caller:` or `You:`. The people, phone numbers, and scam websites are all made up. Real company names are only there to show what real and fake messages from them look like.
 
 ## Privacy and security
 
-- No accounts, and no personal information is collected.
-- Answers are not saved or sent anywhere. The only things stored in the browser are the text-size and language settings, and, in tester sessions only (the `?test` link), each finished session's results under a tester number, kept on that device and never sent anywhere.
-- Read-aloud uses the browser's built-in speech, so call text never leaves the device.
-- Fonts are hosted with the app, so the page makes no requests to other websites.
-- A Content Security Policy only allows the app's own files to load.
-- Scenario text is shown with `textContent`, never as HTML, so nothing in the data file can run as code.
+There are no accounts, and the app doesn't collect any personal information. Practice answers aren't saved or sent anywhere. The only things stored in the browser are your text size and language settings. In tester sessions only (the `?test` link), each finished session's results are saved under a tester number on that device and never sent anywhere.
+
+Read aloud uses the browser's own speech, so call text never leaves the device. The fonts are hosted with the app, so the page doesn't make requests to other websites. A Content Security Policy only lets the app's own files load, and scenario text is always shown as plain text, never as HTML, so nothing in the data files can run as code.
 
 ## Running it
 
-GitHub Pages serves the site directly from this repository. To test on your own computer, the files need to be served by a local web server (for example, the Live Server extension in VS Code), because browsers block loading `scenarios.json` when you open `index.html` straight from a folder.
+GitHub Pages serves the site straight from this repository. To test it on your own computer, you need to run it through a local web server (I use the Live Server extension in VS Code), because browsers block loading `scenarios.json` if you just open `index.html` from a folder.
 
 ## Accessibility check (November 15, 2026)
 
-- **axe-core 4** (WCAG 2.0, 2.1, and 2.2 A and AA rules) on every screen (home, lesson, practice, feedback with the message shown again, results), for texts, emails, calls, and the mix, in English, Spanish, and Bengali, at phone (390×844) and laptop (1280×800) sizes: 92 screen checks, 0 violations
-- **Lighthouse 12** on the home page: Accessibility 100 (phone and desktop), Best Practices 96, Performance 93 (phone) and 100 (desktop) on a local test server
-- **Keyboard only:** every choice, the lesson, and practice can be reached and used with Tab and Enter; focus moves to each new screen's heading
-- **Reflow:** no sideways scrolling at 320 px wide with large text (A+) in Bengali, the longest language, across all practice items and screens
-- Still to do: a WAVE check on the live site and a screen-reader pass (VoiceOver on iPhone)
+I ran the axe accessibility checker, version 4 (the WCAG 2.0, 2.1, and 2.2 A and AA rules) on every screen: home, lesson, practice, feedback with the message shown again, and results. I checked texts, emails, calls, and the mix, in English, Spanish, and Bengali, on a phone size screen (390 by 844) and a laptop size screen (1280 by 800). That was 92 screen checks with 0 violations.
+
+On the home page, Lighthouse 12 gave it 100 for Accessibility on both phone and desktop, 96 for Best Practices, and 93 (phone) and 100 (desktop) for Performance on a local test server.
+
+Everything can be used with just a keyboard, using Tab and Enter, and focus moves to each new screen's heading. At 320 pixels wide with large text in Bengali, the longest language, nothing scrolls sideways on any practice item or screen. I later checked the tester screens and the new Situation card the same way, in all three languages, with 0 violations.
+
+Still to do: a WAVE check on the live site and a screen reader pass with VoiceOver on iPhone.

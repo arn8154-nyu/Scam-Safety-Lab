@@ -345,16 +345,32 @@
 
   /* ---------- Situation note (some safe messages depend on what you know) ---------- */
 
-  function drawContext(scenario, boxId) {
+  function drawContext(scenario, boxId, labelKey) {
     var box = $(boxId || "practice-context");
     var tr = scenario.translations && scenario.translations[lang];
     var text = (lang !== "en" && tr && tr.context) ? tr.context : scenario.context;
     box.textContent = "";
     if (!text) { box.hidden = true; return; }
-    var label = document.createElement("strong");
-    label.textContent = t("contextLabel");
-    box.appendChild(label);
-    box.appendChild(document.createTextNode(text));
+    // A blue card with its own label so it stands out from the message.
+    // Testers often skipped the old note and called real reminders scams.
+    var icon = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    icon.setAttribute("class", "context-icon");
+    icon.setAttribute("aria-hidden", "true");
+    icon.setAttribute("width", "30"); icon.setAttribute("height", "30");
+    icon.setAttribute("viewBox", "0 0 24 24"); icon.setAttribute("fill", "none");
+    icon.setAttribute("stroke", "currentColor"); icon.setAttribute("stroke-width", "2.2");
+    icon.setAttribute("stroke-linecap", "round"); icon.setAttribute("stroke-linejoin", "round");
+    [["circle", { cx: "12", cy: "12", r: "10" }], ["path", { d: "M12 11v6" }], ["path", { d: "M12 7.5h.01" }]]
+      .forEach(function (p) {
+        var n = document.createElementNS("http://www.w3.org/2000/svg", p[0]);
+        Object.keys(p[1]).forEach(function (k) { n.setAttribute(k, p[1][k]); });
+        icon.appendChild(n);
+      });
+    var body = el("span", "context-body");
+    body.appendChild(el("strong", "context-label", t(labelKey || "contextLabel")));
+    body.appendChild(el("span", "", text));
+    box.appendChild(icon);
+    box.appendChild(body);
     box.hidden = false;
   }
 
@@ -611,6 +627,8 @@
       choice: t(lastChoice === "suspicious" ? "seemsSuspicious" : "looksSafe")
     });
     $("feedback-note").textContent = t(key + "Note");
+    // Point back to the situation, since that is often how you can tell.
+    drawContext(scenario, "feedback-context", "contextRecall");
 
     $("signs-title").textContent = t(scenario.isScam ? "warningSigns" : "howYouCanTell");
     var list = $("signs-list");
