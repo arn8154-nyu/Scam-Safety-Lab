@@ -29,7 +29,10 @@
   var WORDS_URL = "translations.json";
   var SIZE_KEY = "ssl-text-size";
   var LANG_KEY = "ssl-language";
-  var LANGS = ["en", "es", "bn"];
+  var LANGS = ["en", "es", "bn", "zh"];
+  // The language tag the page uses for each language. Chinese is Simplified
+  // Chinese, so screen readers and fonts pick the right characters.
+  var HTML_LANG = { en: "en", es: "es", bn: "bn", zh: "zh-Hans" };
 
   var sets = [];           // all sets from scenarios.json
   var textSets = [];       // texts: the main 12, then 12 new ones for a retry
@@ -208,7 +211,7 @@
   function setLanguage(code, remember) {
     lang = LANGS.indexOf(code) !== -1 ? code : "en";
     // Tells screen readers and the browser which language the page is in.
-    document.documentElement.lang = lang;
+    document.documentElement.lang = HTML_LANG[lang];
     Array.prototype.forEach.call(document.querySelectorAll(".lang-btn"), function (btn) {
       btn.setAttribute("aria-pressed", String(btn.getAttribute("data-lang") === lang));
     });
@@ -472,16 +475,16 @@
     panel.appendChild(label);
     if (scenario.channel === "email" && tr.subject) {
       var subject = el("p", "translated");
-      subject.lang = lang;
+      subject.lang = HTML_LANG[lang];
       subject.appendChild(el("strong", "", t("subjectLabel") + " "));
       subject.appendChild(document.createTextNode(tr.subject));
       panel.appendChild(subject);
     }
     if (scenario.channel === "call") {
-      addLines(panel, tr.message, lang);
+      addLines(panel, tr.message, HTML_LANG[lang]);
     } else {
       var text = el("p", "translated", tr.message);
-      text.lang = lang;
+      text.lang = HTML_LANG[lang];
       panel.appendChild(text);
     }
 
@@ -777,7 +780,7 @@
   // for that language, so Spanish or Bengali text is never read by an
   // English voice. Each paragraph is spoken separately, which keeps some
   // browsers from cutting off long speech.
-  var SPEECH_LANG = { en: "en-US", es: "es-US", bn: "bn-BD" };
+  var SPEECH_LANG = { en: "en-US", es: "es-US", bn: "bn-BD", zh: "zh-CN" };
   var readingSection = null;   // the Learn section being read, if any
   var readToken = 0;           // ignores "ended" events from speech that was stopped
 
@@ -786,8 +789,10 @@
     try { voices = window.speechSynthesis.getVoices() || []; } catch (e) { voices = []; }
     var re = new RegExp("^" + code + "([-_]|$)", "i");
     var all = voices.filter(function (v) { return re.test(v.lang); });
-    var us = all.filter(function (v) { return /[-_]US$/i.test(v.lang); });
-    return us[0] || all[0] || null;
+    // Prefer the exact voice (en-US, es-US, bn-BD, zh-CN), then any voice for the language.
+    var want = (SPEECH_LANG[code] || "").toLowerCase().replace("_", "-");
+    var exact = all.filter(function (v) { return String(v.lang).toLowerCase().replace("_", "-") === want; });
+    return exact[0] || all[0] || null;
   }
 
   function canRead() {
@@ -1125,7 +1130,7 @@
     };
   }
 
-  var LANG_NAMES = { en: "English", es: "Spanish", bn: "Bengali" };
+  var LANG_NAMES = { en: "English", es: "Spanish", bn: "Bengali", zh: "Chinese" };
   function langLabel(code) {
     return String(code).split(" then ").map(function (c) { return LANG_NAMES[c] || c; }).join(", then ");
   }
@@ -1355,7 +1360,7 @@
   function init() {
     loadTextSize();
     lang = startingLanguage();
-    document.documentElement.lang = lang;
+    document.documentElement.lang = HTML_LANG[lang];
     Array.prototype.forEach.call(document.querySelectorAll(".lang-btn"), function (btn) {
       btn.setAttribute("aria-pressed", String(btn.getAttribute("data-lang") === lang));
       btn.addEventListener("click", function () { setLanguage(btn.getAttribute("data-lang"), true); });

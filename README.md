@@ -4,7 +4,13 @@ I built this free web app so older adults can practice spotting scam texts, emai
 
 This is my senior project for the Thesis course at NYU School of Professional Studies, Fall 2026. I got the idea from watching my parents struggle with technology, and I wanted to make something they could use on their own.
 
-## Latest update: harder to guess, closer to real scams, and a working back button
+## Latest update: Chinese
+
+The app now has a fourth language, Simplified Chinese (中文). Chinese is the most common language spoken at home in the U.S. after English and Spanish, so it reaches a large group of older adults who may be more comfortable reading Chinese. Everything that is available in Spanish and Bengali is available in Chinese: the buttons and instructions, the lesson, the feedback, the Learn page, and a translation of every practice message and quiz message. The practice messages themselves still stay in English.
+
+No native speaker has reviewed the Chinese yet, so I added a short note at the top of the page, shown only in Chinese, saying the translation hasn't been reviewed and that the English is the version to rely on. The page uses the Chinese font already on the phone or computer, so nothing extra downloads, and read aloud uses a Chinese voice when the device has one. I added only translations to `quiz.json`; the English quiz messages are unchanged.
+
+## Earlier update: harder to guess, closer to real scams, and a working back button
 
 When I reviewed the practice messages, I found patterns that could give away the answer without reading the message. Almost every real message had a Situation note and almost no scam did, every scam text came from an unknown number, and the first round always showed the messages in the same order. Someone could score well by spotting those patterns instead of learning to check a message.
 
@@ -68,9 +74,9 @@ My first tester was my mom, and her feedback shaped a lot of this sprint. She as
 
 The results screen now has a "Learn more and get help" section. It tells you to forward scam texts to 7726, how to report to the FTC (Spanish users get ReporteFraude.ftc.gov and the FTC's Spanish guide), where to find the FTC's guide to scam texts, and the number for the free AARP Fraud Watch Network Helpline (877 908 3360, with translation available) with a button to call it.
 
-Instructions, buttons, feedback, and results can be shown in English, Español, or বাংলা (Bengali). The practice messages stay in English on purpose, because that's how real scam texts usually show up, and the app explains this. In Spanish or Bengali, a "Translate this message" button shows a translation under the English. It stays closed until you tap it and never replaces the English, so people still learn what the real message looks like. Links, phone numbers, and company names aren't translated. A note in your language also suggests using your phone's or computer's translation feature for real messages, copying only the words and never tapping links.
+Instructions, buttons, feedback, and results can be shown in English, Español, বাংলা (Bengali), or 中文 (Simplified Chinese, added later). The practice messages stay in English on purpose, because that's how real scam texts usually show up, and the app explains this. In Spanish or Bengali, a "Translate this message" button shows a translation under the English. It stays closed until you tap it and never replaces the English, so people still learn what the real message looks like. Links, phone numbers, and company names aren't translated. A note in your language also suggests using your phone's or computer's translation feature for real messages, copying only the words and never tapping links.
 
-The language buttons are written in their own language so anyone can find theirs. The app remembers your choice, and on a first visit it uses your device's language if it's Spanish or Bengali. Bengali uses Bengali numbers and the Noto Sans Bengali font, since Atkinson Hyperlegible doesn't have Bengali letters. The page's language tag changes with the setting and the English messages are tagged as English, so screen readers pronounce both correctly. My mom checked the Bengali translations, and the newer Spanish and Bengali text still needs a final review.
+The language buttons are written in their own language so anyone can find theirs. The app remembers your choice, and on a first visit it uses your device's language if it's Spanish, Bengali, or Chinese. Bengali uses Bengali numbers and the Noto Sans Bengali font, since Atkinson Hyperlegible doesn't have Bengali letters. The page's language tag changes with the setting and the English messages are tagged as English, so screen readers pronounce both correctly. My mom checked the Bengali translations, and the newer Spanish and Bengali text still needs a final review.
 
 ## Sprint 1
 
@@ -89,9 +95,9 @@ I wrote it in plain HTML, CSS, and JavaScript, with no frameworks and no build s
 | `index.html` | The page structure: the Practice and Learn tabs, home, Learn page, lesson, practice, feedback, results, and tester screens |
 | `styles.css` | Layout, colors, text sizes, and the phone and laptop layouts |
 | `app.js` | Loads the scenarios, switches tabs, runs practice and tester sessions, shows feedback, counts results, and reads the Learn page aloud |
-| `scenarios.json` | The practice texts, emails, and calls with their feedback, kept separate from the code. It has two sets of 12 texts (main practice and retry), 8 emails, and 8 calls. Each one has Spanish and Bengali versions of its message, signs, tip, and (for emails) subject |
+| `scenarios.json` | The practice texts, emails, and calls with their feedback, kept separate from the code. It has two sets of 12 texts (main practice and retry), 8 emails, and 8 calls. Each one has Spanish, Bengali, and Chinese versions of its message, signs, tip, and (for emails) subject |
 | `quiz.json` | The two quizzes used in tester sessions |
-| `translations.json` | Every word the app shows (buttons, instructions, feedback, results) in English, Spanish, and Bengali |
+| `translations.json` | Every word the app shows (buttons, instructions, feedback, results) in English, Spanish, Bengali, and Chinese |
 | `atkinson-hyperlegible-*.woff2` | Atkinson Hyperlegible, a font made for readers with low vision (license in `OFL-LICENSE.txt`) |
 | `noto-sans-bengali-*.woff2` | Noto Sans Bengali, used only for Bengali letters (license in `NOTO-OFL-LICENSE.txt`) |
 

@@ -1,4 +1,4 @@
-/* Scam-Safety Practice Lab, Sprint 2
+/* Scam-Safety Practice Lab
    Layout: one column on phones (one task per screen); two columns from 900px wide.
    Type: Atkinson Hyperlegible, made by the Braille Institute for readers with low vision.
    Bengali: Atkinson has no Bengali letters, so Noto Sans Bengali fills in for them.
@@ -139,6 +139,8 @@ h1:focus, h2:focus { outline: none; }
 }
 .tab-btn svg { flex-shrink: 0; }
 @media (max-width: 420px) {
+  .langs { gap: 6px; }
+  .lang-btn { padding: 0 9px; }
   .tabs-inner { gap: 4px; }
   .tab-btn { min-width: 0; padding: 0 6px; gap: 8px; }
 }
@@ -434,6 +436,20 @@ h1:focus, h2:focus { outline: none; }
   .fac-list dt { margin-top: 0; }
   #screen-study-quiz .split-side { padding-top: 52px; }
 }
+
+/* Chinese: Atkinson Hyperlegible has no Chinese characters, so the page
+   uses the Chinese font already on the device (nothing extra downloads). */
+html[lang^="zh"] {
+  --font: "Atkinson Hyperlegible", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", "Source Han Sans SC", sans-serif;
+}
+html[lang^="zh"] body { line-height: 1.65; }
+html[lang^="zh"] h1, html[lang^="zh"] h2, html[lang^="zh"] h3 { line-height: 1.35; }
+/* Shown only in Chinese, where the translation hasn't been reviewed yet. */
+.lang-note {
+  margin: 0 0 20px; font-size: 1.05rem; color: var(--ink); background: var(--wrong-bg);
+  border-left: 5px solid var(--wrong); border-radius: 6px; padding: 10px 14px;
+}
+.lang-note:empty { display: none; }
 
 /* Bengali letters need a little more room between lines. */
 html[lang="bn"] body { line-height: 1.65; }

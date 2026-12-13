@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<meta name="description" content="Practice spotting scam texts, emails, and phone calls in a safe place. Free, no account needed. Instructions in English, Spanish, and Bengali.">
+<meta name="description" content="Practice spotting scam texts, emails, and phone calls in a safe place. Free, no account needed. Instructions in English, Spanish, Bengali, and Chinese.">
 <title>Scam-Safety Practice Lab</title>
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="styles.css">
@@ -22,6 +22,7 @@
         <button type="button" class="lang-btn" data-lang="en" lang="en" aria-pressed="true">English</button>
         <button type="button" class="lang-btn" data-lang="es" lang="es" aria-pressed="false">Español</button>
         <button type="button" class="lang-btn" data-lang="bn" lang="bn" aria-pressed="false">বাংলা</button>
+        <button type="button" class="lang-btn" data-lang="zh" lang="zh-Hans" aria-pressed="false">中文</button>
       </div>
       <div class="textsize" role="group" aria-label="Text size" id="size-group">
         <span class="textsize-label" data-i18n="textSize">Text size</span>
@@ -45,6 +46,7 @@
   </header>
 
   <main class="wrap">
+    <p class="lang-note" id="lang-note" role="note" data-i18n="langNote"></p>
     <!-- Home -->
     <section id="screen-home" class="screen" aria-labelledby="home-title">
       <div class="home">
