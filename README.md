@@ -4,7 +4,17 @@ I built this free web app so older adults can practice spotting scam texts, emai
 
 This is my senior project for the Thesis course at NYU School of Professional Studies, Fall 2026. I got the idea from watching my parents struggle with technology, and I wanted to make something they could use on their own.
 
-## Latest update: making the Situation note easier to see
+## Latest update: a Learn tab
+
+The app now has two tabs at the top: Practice and Learn. Practice holds everything I built before. Learn is a page where people can read about scams at their own pace without having to practice first. When my mom first tried the app, she asked how she could learn more and how to recognize a scam she had never seen before, so I wanted a place for that.
+
+The Learn page covers six common scams (bank alerts, fake deliveries, Medicare, tech support, family emergency calls, and fake bills), the four warning signs, how to check if a message is real using contact information you already trust, what to do if you already clicked, replied, or paid, and where to report a scam and get help. The section on checking a message also reminds people that many messages are real, so the goal is to check, not to distrust everything.
+
+Like the rest of the app, the Learn page works in English, Spanish, and Bengali, and the links go to the Spanish FTC pages when Spanish is chosen. Each section has a button that reads it aloud in the chosen language with the device's own voice. That button only shows up when the device has a voice for that language, so Bengali text is never read by an English voice. The home page also has a link to the Learn page for people who are new to this. The tabs are hidden in tester mode, so testers stay inside their session.
+
+I tested it on a phone, a small 320 pixel phone with large text, and a laptop, in light and dark mode and all three languages. axe found no WCAG 2.2 AA problems, nothing scrolls sideways, and the practice rounds still work the same. The new Spanish and Bengali text still needs a review by native speakers.
+
+## Earlier update: making the Situation note easier to see
 
 Some real messages only make sense if you know what happened before them, like a reminder for an appointment you booked. For those, the app shows a short Situation note above the message. When I tested the app with five people over 50, every real message they marked as suspicious was one of these. They were skipping right past the note.
 
@@ -58,7 +68,7 @@ The first version had six practice text messages, three scams and three safe one
 
 ## What's next
 
-I want to add a Learn tab at the top, where people can read about spotting scams, the warning signs, and where to get help without having to practice. Everything I've built so far would move under a Practice tab. I also still plan to add a saved progress tracker.
+I still plan to add a saved progress tracker, so people can see how they are doing over time, and a family view so relatives can help someone practice.
 
 ## How it's built
 
@@ -66,9 +76,9 @@ I wrote it in plain HTML, CSS, and JavaScript, with no frameworks and no build s
 
 | File | What it does |
 |---|---|
-| `index.html` | The page structure: home, lesson, practice, feedback, results, and tester screens |
+| `index.html` | The page structure: the Practice and Learn tabs, home, Learn page, lesson, practice, feedback, results, and tester screens |
 | `styles.css` | Layout, colors, text sizes, and the phone and laptop layouts |
-| `app.js` | Loads the scenarios, runs practice and tester sessions, shows feedback, and counts results |
+| `app.js` | Loads the scenarios, switches tabs, runs practice and tester sessions, shows feedback, counts results, and reads the Learn page aloud |
 | `scenarios.json` | The practice texts, emails, and calls with their feedback, kept separate from the code. It has two sets of 12 texts (main practice and retry), 8 emails, and 8 calls. Each one has Spanish and Bengali versions of its message, signs, tip, and (for emails) subject |
 | `quiz.json` | The two quizzes used in tester sessions |
 | `translations.json` | Every word the app shows (buttons, instructions, feedback, results) in English, Spanish, and Bengali |

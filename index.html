@@ -30,6 +30,18 @@
       </div>
       </div>
     </div>
+    <nav class="tabs" id="tabs" aria-label="Sections">
+      <div class="tabs-inner">
+        <button type="button" class="tab-btn" data-tab="home" aria-current="page">
+          <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
+          <span data-i18n="tabPractice">Practice</span>
+        </button>
+        <button type="button" class="tab-btn" data-tab="learn">
+          <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5.5A1.5 1.5 0 0 1 3.5 4H9a3 3 0 0 1 3 3v13a2.5 2.5 0 0 0-2.5-2.5h-6A1.5 1.5 0 0 1 2 16z"/><path d="M22 5.5A1.5 1.5 0 0 0 20.5 4H15a3 3 0 0 0-3 3v13a2.5 2.5 0 0 1 2.5-2.5h6A1.5 1.5 0 0 0 22 16z"/></svg>
+          <span data-i18n="tabLearn">Learn</span>
+        </button>
+      </div>
+    </nav>
   </header>
 
   <main class="wrap">
@@ -45,6 +57,10 @@
             <p data-i18n="why2">They are very common. In 2024, people in the U.S. reported losing $470 million to scams that started with a text message. Fake package delivery texts were the most reported kind.</p>
             <p data-i18n="why3">Practicing here, with made-up messages, helps you spot the warning signs and check a message safely before a real one reaches your phone.</p>
             <p class="why-source" data-i18n="whySource">Source: Federal Trade Commission (FTC), 2025.</p>
+            <button type="button" class="link-btn learn-link" data-go="learn">
+              <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5.5A1.5 1.5 0 0 1 3.5 4H9a3 3 0 0 1 3 3v13a2.5 2.5 0 0 0-2.5-2.5h-6A1.5 1.5 0 0 1 2 16z"/><path d="M22 5.5A1.5 1.5 0 0 0 20.5 4H15a3 3 0 0 0-3 3v13a2.5 2.5 0 0 1 2.5-2.5h6A1.5 1.5 0 0 0 22 16z"/></svg>
+              <span data-i18n="homeLearnLink">New to this? Read about common scams first</span>
+            </button>
           </section>
           <p class="note" data-i18n="englishNote"></p>
           <section class="choose" aria-labelledby="choose-title">
@@ -88,6 +104,90 @@
             <div class="phone-q" data-i18n="safeOrSuspicious">Safe or suspicious?</div>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- Learn: read about scams without practicing -->
+    <section id="screen-learn" class="screen" aria-labelledby="learn-page-title" hidden>
+      <div class="learnpage">
+        <div class="learnpage-head">
+          <h1 id="learn-page-title" tabindex="-1" data-i18n="learnPageTitle">Learn about scams</h1>
+          <p class="lead" data-i18n="learnPageLead">Read at your own pace.</p>
+        </div>
+
+        <section class="lp-section" aria-labelledby="lp-types-title" data-read>
+          <h2 id="lp-types-title" data-i18n="learnTypesTitle">Common scams to know</h2>
+          <div class="read-slot"></div>
+          <p data-i18n="learnTypesLead"></p>
+          <ul class="type-list">
+            <li class="type-card"><h3 data-i18n="type1Title">Bank and account alerts</h3><p data-i18n="type1Text"></p></li>
+            <li class="type-card"><h3 data-i18n="type2Title">Fake delivery problems</h3><p data-i18n="type2Text"></p></li>
+            <li class="type-card"><h3 data-i18n="type3Title">Medicare and health insurance</h3><p data-i18n="type3Text"></p></li>
+            <li class="type-card"><h3 data-i18n="type4Title">Tech support</h3><p data-i18n="type4Text"></p></li>
+            <li class="type-card"><h3 data-i18n="type5Title">Family emergency calls</h3><p data-i18n="type5Text"></p></li>
+            <li class="type-card"><h3 data-i18n="type6Title">Fake bills and invoices</h3><p data-i18n="type6Text"></p></li>
+          </ul>
+        </section>
+
+        <section class="lp-section" aria-labelledby="lp-signs-title" data-read>
+          <h2 id="lp-signs-title" data-i18n="learnSignsTitle">4 warning signs to look for</h2>
+          <div class="read-slot"></div>
+          <p data-i18n="learnSignsLead"></p>
+          <ol class="signs lesson-signs">
+            <li><p><strong data-i18n="sign1Title">It rushes or scares you.</strong> <span data-i18n="sign1Text"></span></p></li>
+            <li><p><strong data-i18n="sign2Title">It wants you to tap a link.</strong> <span data-i18n="sign2Text"></span></p></li>
+            <li><p><strong data-i18n="sign3Title">You didn't sign up for it.</strong> <span data-i18n="sign3Text"></span></p></li>
+            <li><p><strong data-i18n="sign4Title">It asks for money, gift cards, passwords, or secrecy.</strong> <span data-i18n="sign4Text"></span></p></li>
+          </ol>
+        </section>
+
+        <section class="lp-section lp-strong" aria-labelledby="lp-check-title" data-read>
+          <h2 id="lp-check-title" data-i18n="learnCheckTitle">How to check if a message is real</h2>
+          <div class="read-slot"></div>
+          <p data-i18n="learnCheckLead"></p>
+          <ol class="signs">
+            <li><p data-i18n="check1"></p></li>
+            <li><p data-i18n="check2"></p></li>
+            <li><p data-i18n="check3"></p></li>
+            <li><p data-i18n="check4"></p></li>
+          </ol>
+          <p class="lp-real" data-i18n="learnRealNote"></p>
+        </section>
+
+        <section class="lp-section" aria-labelledby="lp-oops-title" data-read>
+          <h2 id="lp-oops-title" data-i18n="learnOopsTitle">If you already clicked, replied, or paid</h2>
+          <div class="read-slot"></div>
+          <p data-i18n="learnOopsLead"></p>
+          <ul class="learn-list">
+            <li><p><strong data-i18n="oops1Title"></strong> <span data-i18n="oops1Text"></span></p></li>
+            <li><p><strong data-i18n="oops2Title"></strong> <span data-i18n="oops2Text"></span></p></li>
+            <li><p><strong data-i18n="oops3Title"></strong> <span data-i18n="oops3Text"></span></p></li>
+            <li><p><strong data-i18n="oops4Title"></strong> <span data-i18n="oops4Text"></span></p></li>
+            <li><p><strong data-i18n="oops5Title"></strong> <span data-i18n="oops5Text"></span></p><p><a class="ext" data-i18n="oops5Link" data-href="oops5Url" href="https://www.identitytheft.gov/" target="_blank" rel="noopener noreferrer">Open IdentityTheft.gov</a></p></li>
+            <li><p><strong data-i18n="oops6Title"></strong> <span data-i18n="oops6Text"></span></p></li>
+            <li><p><strong data-i18n="oops7Title"></strong> <span data-i18n="oops7Text"></span></p></li>
+          </ul>
+          <p><a class="ext" data-i18n="learnOopsGuide" data-href="learnOopsGuideUrl" href="https://consumer.ftc.gov/articles/what-do-if-you-were-scammed" target="_blank" rel="noopener noreferrer">Read the FTC's guide: What to do if you were scammed</a></p>
+        </section>
+
+        <section class="lp-section" aria-labelledby="lp-help-title" data-read>
+          <h2 id="lp-help-title" data-i18n="learnHelpTitle">Report it and get help</h2>
+          <div class="read-slot"></div>
+          <ul class="learn-list">
+            <li><p data-i18n="learnForward"></p></li>
+            <li><p><a class="ext" data-i18n="learnReport" data-href="learnReportUrl" href="https://reportfraud.ftc.gov/" target="_blank" rel="noopener noreferrer">Report a scam to the FTC</a></p></li>
+            <li><p data-i18n="learnHelpline"></p><p><a class="btn btn-secondary btn-call" href="tel:+18779083360" data-i18n="learnCall">Call 877-908-3360</a></p></li>
+          </ul>
+        </section>
+
+        <div class="tip tip-strong lp-ready">
+          <h2 data-i18n="learnReadyTitle">Ready to practice?</h2>
+          <p data-i18n="learnReadyText"></p>
+          <div class="actions">
+            <button type="button" class="btn btn-primary" data-go="home" data-i18n="learnReadyBtn">Go to Practice</button>
+          </div>
+        </div>
+        <p class="fineprint" data-i18n="learnSources">Sources: Federal Trade Commission (FTC), Medicare.gov, and AARP.</p>
       </div>
     </section>
 

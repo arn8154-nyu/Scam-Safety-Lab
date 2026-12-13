@@ -1,5 +1,8 @@
-/* Scam-Safety Practice Lab, Sprint 2 (texts, emails, and phone calls)
-   Practice engine for text-message, email, and phone-call scenarios.
+/* Scam-Safety Practice Lab (texts, emails, and phone calls)
+   Two tabs: Practice and Learn. Practice is the engine for text-message,
+   email, and phone-call scenarios. Learn is a page for reading about common
+   scams, the warning signs, how to check a message, what to do after a
+   scam, and where to get help, with no practice needed.
    People choose what to practice on the home page: texts, emails, calls,
    or a mix of all three. Calls can be read aloud with the browser's own
    speech feature, so nothing is sent to an outside service.
@@ -87,6 +90,7 @@
 
   var screens = {
     home: $("screen-home"),
+    learn: $("screen-learn"),
     lesson: $("screen-lesson"),
     practice: $("screen-practice"),
     feedback: $("screen-feedback"),
@@ -99,6 +103,7 @@
   };
   var headings = {
     home: "home-title",
+    learn: "learn-page-title",
     lesson: "lesson-title",
     practice: "practice-title",
     feedback: "feedback-title",
@@ -112,9 +117,16 @@
 
   function show(name, keepFocus) {
     if (name !== screenNow && typeof stopSpeaking === "function") { stopSpeaking(); }
+    if (name !== screenNow && typeof stopReading === "function") { stopReading(); }
     screenNow = name;
     Object.keys(screens).forEach(function (key) {
       screens[key].hidden = key !== name;
+    });
+    // The Learn tab is marked while the Learn page shows; every other
+    // screen (home, lesson, practice, results) belongs to the Practice tab.
+    Array.prototype.forEach.call(document.querySelectorAll(".tab-btn"), function (tab) {
+      var mine = tab.getAttribute("data-tab") === (name === "learn" ? "learn" : "home");
+      if (mine) { tab.setAttribute("aria-current", "page"); } else { tab.removeAttribute("aria-current"); }
     });
     if (keepFocus) { return; }
     window.scrollTo(0, 0);
@@ -178,6 +190,8 @@
     });
     $("lang-group").setAttribute("aria-label", t("language"));
     $("size-group").setAttribute("aria-label", t("textSize"));
+    $("tabs").setAttribute("aria-label", t("tabsLabel"));
+    stopReading();
     fillHow2();
     if (sets.length) { fillCounts(); }
     if (loadFailed) { $("load-status").textContent = t("loadError"); }
@@ -714,6 +728,102 @@
     $("bar-safe").style.width = (safeTotal ? safeRight / safeTotal * 100 : 0) + "%";
   }
 
+  /* ---------- Read-aloud on the Learn page ---------- */
+
+  // Each section of the Learn page can be read aloud in the language the
+  // page is showing, using the browser's own speech (nothing is sent to an
+  // outside service). The button only appears when the device has a voice
+  // for that language, so Spanish or Bengali text is never read by an
+  // English voice. Each paragraph is spoken separately, which keeps some
+  // browsers from cutting off long speech.
+  var SPEECH_LANG = { en: "en-US", es: "es-US", bn: "bn-BD" };
+  var readingSection = null;   // the Learn section being read, if any
+  var readToken = 0;           // ignores "ended" events from speech that was stopped
+
+  function voiceFor(code) {
+    var voices = [];
+    try { voices = window.speechSynthesis.getVoices() || []; } catch (e) { voices = []; }
+    var re = new RegExp("^" + code + "([-_]|$)", "i");
+    var all = voices.filter(function (v) { return re.test(v.lang); });
+    var us = all.filter(function (v) { return /[-_]US$/i.test(v.lang); });
+    return us[0] || all[0] || null;
+  }
+
+  function canRead() {
+    if (!canSpeak()) { return false; }
+    // English can use the device's default voice; other languages need their own voice.
+    return lang === "en" || voiceFor(lang) !== null;
+  }
+
+  function readParts(section) {
+    var parts = [];
+    Array.prototype.forEach.call(section.querySelectorAll("h2, h3, p"), function (node) {
+      if (node.closest(".read-slot")) { return; }
+      if (node.children.length === 1 && node.firstElementChild.tagName === "A" &&
+          node.textContent.trim() === node.firstElementChild.textContent.trim()) { return; }  // a link on its own
+      var text = node.textContent.replace(/\s+/g, " ").trim();
+      if (text) { parts.push(text); }
+    });
+    return parts;
+  }
+
+  function stopReading() {
+    readToken += 1;
+    if (readingSection && canSpeak()) { window.speechSynthesis.cancel(); }
+    readingSection = null;
+    drawReadButtons();
+  }
+
+  function startReading(section) {
+    stopReading();
+    var token = readToken;
+    var voice = voiceFor(lang);
+    var parts = readParts(section);
+    parts.forEach(function (text, index) {
+      var u = new window.SpeechSynthesisUtterance(text);
+      u.lang = SPEECH_LANG[lang] || "en-US";
+      if (voice) { u.voice = voice; }
+      u.rate = 0.9;
+      if (index === parts.length - 1) {
+        u.onend = function () {
+          if (token !== readToken) { return; }
+          readingSection = null;
+          drawReadButtons();
+        };
+        u.onerror = u.onend;
+      }
+      window.speechSynthesis.speak(u);
+    });
+    readingSection = parts.length ? section : null;
+    drawReadButtons();
+  }
+
+  function drawReadButtons() {
+    var available = canRead();
+    Array.prototype.forEach.call(document.querySelectorAll("[data-read]"), function (section) {
+      var slot = section.querySelector(".read-slot");
+      var hadFocus = document.activeElement && slot.contains(document.activeElement);
+      slot.textContent = "";
+      if (!available) { return; }
+      var on = readingSection === section;
+      var btn = el("button", "read-btn");
+      btn.type = "button";
+      btn.setAttribute("aria-pressed", String(on));
+      var icon = el("span");
+      icon.setAttribute("aria-hidden", "true");
+      icon.innerHTML = on ?
+        '<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>' :
+        '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>';
+      btn.appendChild(icon);
+      btn.appendChild(el("span", "", words ? t(on ? "learnStop" : "learnListen") : (on ? "Stop reading" : "Read this part aloud")));
+      btn.addEventListener("click", function () {
+        if (readingSection === section) { stopReading(); } else { startReading(section); }
+      });
+      slot.appendChild(btn);
+      if (hadFocus) { btn.focus(); }
+    });
+  }
+
   /* ---------- Tester session (pre/post quiz, only through the ?test link) ---------- */
 
   // A tester session runs: confidence rating, quiz A (10 messages, no
@@ -1234,9 +1344,20 @@
     Array.prototype.forEach.call(document.querySelectorAll("[data-go]"), function (btn) {
       btn.addEventListener("click", function () { show(btn.getAttribute("data-go")); });
     });
+    // The Practice and Learn tabs under the header.
+    Array.prototype.forEach.call(document.querySelectorAll(".tab-btn"), function (tab) {
+      tab.addEventListener("click", function () { show(tab.getAttribute("data-tab")); });
+    });
+    drawReadButtons();
+    if (canSpeak() && window.speechSynthesis.addEventListener) {
+      // Voices often load a moment after the page does.
+      window.speechSynthesis.addEventListener("voiceschanged", drawReadButtons);
+    }
 
     loadData();
     if (studyMode) {
+      // Testers stay inside the session, so the tabs are hidden.
+      $("tabs").hidden = true;
       // The tester link opens straight to the tester session.
       wireStudy();
       showStudyStart();
