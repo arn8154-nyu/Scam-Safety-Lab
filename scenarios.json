@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 5,
   "note": "set-1 is the main text-message practice (12). set-2 holds 12 new text messages, offered through the retry button. emails (8) and calls (8) are their own practice sets. The mix draws 4 of each kind, always 6 scams and 6 safe.",
   "sets": [
     {
@@ -12,6 +12,7 @@
           "category": "Fake delivery notice",
           "sender": "(555) 014-2290",
           "time": "Today, 9:14 AM",
+          "context": "You ordered a gift online a few days ago and are waiting for it.",
           "message": "PostTrack Delivery: Your package is on hold because of an incomplete address. Update it within 24 hours or it will be returned: posttrack-redeliver.info",
           "signs": [
             {
@@ -25,11 +26,16 @@
             {
               "title": "You didn't sign up for it.",
               "detail": "It came from a regular phone number, and delivery companies only text about a problem if you signed up for updates. Expecting a package doesn't make the text real."
+            },
+            {
+              "title": "Expecting a package doesn't make it real.",
+              "detail": "Scammers send fake delivery texts to huge numbers of people, knowing many are waiting for something. Check the tracking number in the store's or carrier's app."
             }
           ],
           "tip": "Don't tap the link. Open the delivery company's app, or type its website yourself, and enter your tracking number there.",
           "translations": {
             "es": {
+              "context": "Usted pidió un regalo por internet hace unos días y lo está esperando.",
               "message": "PostTrack Delivery: Su paquete está retenido porque la dirección está incompleta. Actualícela en 24 horas o será devuelto: posttrack-redeliver.info",
               "signs": [
                 {
@@ -43,11 +49,16 @@
                 {
                   "title": "Usted no lo pidió.",
                   "detail": "Llegó desde un número de teléfono común, y las empresas de envíos solo envían mensajes sobre un problema si usted se inscribió para recibir avisos. Esperar un paquete no hace que el mensaje sea real."
+                },
+                {
+                  "title": "Esperar un paquete no hace que el mensaje sea real.",
+                  "detail": "Los estafadores envían mensajes falsos de entrega a muchísimas personas, sabiendo que muchas esperan algo. Revise el número de seguimiento en la aplicación de la tienda o de la empresa de envíos."
                 }
               ],
               "tip": "No toque el enlace. Abra la aplicación de la empresa de envíos, o escriba usted mismo su sitio web, e ingrese allí su número de seguimiento."
             },
             "bn": {
+              "context": "কয়েক দিন আগে আপনি অনলাইনে একটি উপহার অর্ডার করেছেন এবং সেটির অপেক্ষায় আছেন।",
               "message": "PostTrack Delivery: ঠিকানা অসম্পূর্ণ থাকায় আপনার পার্সেলটি আটকে আছে। ২৪ ঘণ্টার মধ্যে ঠিকানা আপডেট করুন, নইলে এটি ফেরত পাঠানো হবে: posttrack-redeliver.info",
               "signs": [
                 {
@@ -61,6 +72,10 @@
                 {
                   "title": "আপনি এটি চাননি।",
                   "detail": "এটি একটি সাধারণ ফোন নম্বর থেকে এসেছে, আর ডেলিভারি কোম্পানি তখনই সমস্যার কথা মেসেজে জানায়, যখন আপনি আপডেটের জন্য সাইন আপ করেছেন। পার্সেলের অপেক্ষায় থাকলেই মেসেজটি আসল হয়ে যায় না।"
+                },
+                {
+                  "title": "পার্সেলের অপেক্ষায় থাকলেই মেসেজ আসল হয়ে যায় না।",
+                  "detail": "প্রতারকেরা অনেক মানুষকে ভুয়া ডেলিভারির মেসেজ পাঠায়, কারণ তারা জানে অনেকেই কিছু না কিছুর অপেক্ষায় আছেন। দোকান বা ডেলিভারি কোম্পানির অ্যাপে ট্র্যাকিং নম্বর দিয়ে যাচাই করুন।"
                 }
               ],
               "tip": "লিংকে চাপ দেবেন না। ডেলিভারি কোম্পানির অ্যাপ খুলুন, অথবা নিজে তাদের ওয়েবসাইটের ঠিকানা লিখুন, তারপর সেখানে আপনার ট্র্যাকিং নম্বর দিন।"
@@ -72,7 +87,7 @@
           "channel": "text",
           "isScam": false,
           "category": "Appointment reminder",
-          "sender": "Dr. Patel's Office",
+          "sender": "(555) 214-6600",
           "time": "Yesterday, 4:02 PM",
           "message": "Reminder: You have an appointment with Dr. Patel on Thu, Nov 5 at 10:30 AM. Reply C to confirm, or call the office at the number on your appointment card.",
           "signs": [
@@ -85,8 +100,12 @@
               "detail": "No money, passwords, or personal details."
             },
             {
-              "title": "There's no link.",
-              "detail": "It points you to a number you already have."
+              "title": "It doesn't need you to tap anything.",
+              "detail": "It points you to a number you already have. Even if a real reminder had a link, you could call the office yourself."
+            },
+            {
+              "title": "A regular phone number can be fine.",
+              "detail": "Many doctors' offices text from an ordinary number. What matters is that it matches your appointment and asks for nothing risky."
             }
           ],
           "tip": "Call the office using the number on your appointment card, not a number from a message.",
@@ -103,8 +122,12 @@
                   "detail": "Ni dinero, ni contraseñas, ni datos personales."
                 },
                 {
-                  "title": "No hay enlace.",
-                  "detail": "Le indica un número que usted ya tiene."
+                  "title": "No necesita que toque nada.",
+                  "detail": "Le indica un número que usted ya tiene. Aunque un recordatorio real trajera un enlace, usted podría llamar al consultorio por su cuenta."
+                },
+                {
+                  "title": "Un número de teléfono común puede estar bien.",
+                  "detail": "Muchos consultorios médicos envían mensajes desde un número común. Lo importante es que coincide con su cita y no pide nada riesgoso."
                 }
               ],
               "tip": "Llame al consultorio usando el número de su tarjeta de cita, no un número que venga en un mensaje."
@@ -121,8 +144,12 @@
                   "detail": "টাকা, পাসওয়ার্ড বা ব্যক্তিগত তথ্য কিছুই চায় না।"
                 },
                 {
-                  "title": "কোনো লিংক নেই।",
-                  "detail": "এটি আপনাকে এমন একটি নম্বরে যোগাযোগ করতে বলে, যা আপনার কাছে আগে থেকেই আছে।"
+                  "title": "এতে কিছুতে চাপ দেওয়ার দরকার নেই।",
+                  "detail": "এটি আপনার কাছে আগে থেকে থাকা নম্বরে যোগাযোগ করতে বলে। আসল রিমাইন্ডারে লিংক থাকলেও আপনি নিজে অফিসে ফোন করতে পারতেন।"
+                },
+                {
+                  "title": "সাধারণ ফোন নম্বর থেকেও আসল মেসেজ আসতে পারে।",
+                  "detail": "অনেক ডাক্তারের অফিস সাধারণ নম্বর থেকে মেসেজ পাঠায়। আসল বিষয় হলো এটি আপনার অ্যাপয়েন্টমেন্টের সাথে মেলে এবং ঝুঁকিপূর্ণ কিছু চায় না।"
                 }
               ],
               "tip": "মেসেজে দেওয়া নম্বর নয়, আপনার অ্যাপয়েন্টমেন্ট কার্ডে থাকা নম্বরে ডাক্তারের অফিসে ফোন করুন।"
@@ -210,11 +237,11 @@
               "detail": "It doesn't ask you to fix, pay, or update anything."
             },
             {
-              "title": "There's no link.",
-              "detail": "There's nothing to tap. You can check your package in the company's app if you want."
+              "title": "You don't need a link to check it.",
+              "detail": "Real delivery texts sometimes include a tracking link, but you never have to use it. You can check your package in the company's app yourself."
             }
           ],
-          "tip": "Compare this with the fake delivery text: same kind of company, but this one is expected, shows your tracking number, and asks for nothing. If you're unsure, check the tracking number in the company's app.",
+          "tip": "A fake delivery text can look a lot like this one. The difference: this one is expected, shows your tracking number, and asks for nothing. If you're unsure, check the tracking number in the company's app.",
           "translations": {
             "es": {
               "context": "Usted compró algo por internet y se inscribió para recibir avisos de PostTrack por mensaje de texto con su número de seguimiento.",
@@ -229,11 +256,11 @@
                   "detail": "No le pide arreglar, pagar ni actualizar nada."
                 },
                 {
-                  "title": "No hay enlace.",
-                  "detail": "No hay nada que tocar. Si quiere, puede revisar su paquete en la aplicación de la empresa."
+                  "title": "No necesita un enlace para comprobarlo.",
+                  "detail": "Los mensajes reales de entrega a veces traen un enlace de seguimiento, pero nunca tiene que usarlo. Puede revisar su paquete usted mismo en la aplicación de la empresa."
                 }
               ],
-              "tip": "Compárelo con el mensaje falso de entrega: es el mismo tipo de empresa, pero este se esperaba, muestra su número de seguimiento y no pide nada. Si tiene dudas, revise el número de seguimiento en la aplicación de la empresa."
+              "tip": "Un mensaje falso de entrega puede parecerse mucho a este. La diferencia: este se esperaba, muestra su número de seguimiento y no pide nada. Si tiene dudas, revise el número de seguimiento en la aplicación de la empresa."
             },
             "bn": {
               "context": "আপনি অনলাইনে কিছু অর্ডার করেছেন এবং ট্র্যাকিং নম্বর দিয়ে PostTrack-এর টেক্সট আপডেটের জন্য সাইন আপ করেছেন।",
@@ -248,11 +275,11 @@
                   "detail": "এটি আপনাকে কিছু ঠিক করতে, টাকা দিতে বা আপডেট করতে বলে না।"
                 },
                 {
-                  "title": "কোনো লিংক নেই।",
-                  "detail": "চাপ দেওয়ার কিছু নেই। চাইলে কোম্পানির অ্যাপে আপনার পার্সেলের খবর দেখতে পারেন।"
+                  "title": "যাচাই করতে লিংকের দরকার নেই।",
+                  "detail": "আসল ডেলিভারির মেসেজে কখনও কখনও ট্র্যাকিং লিংক থাকে, কিন্তু সেটি ব্যবহার করতেই হবে এমন নয়। আপনি নিজে কোম্পানির অ্যাপে পার্সেলের খবর দেখতে পারেন।"
                 }
               ],
-              "tip": "ভুয়া ডেলিভারি মেসেজটির সাথে তুলনা করুন: একই ধরনের কোম্পানি, কিন্তু এটি প্রত্যাশিত, এতে আপনার ট্র্যাকিং নম্বর আছে, আর এটি কিছুই চায় না। সন্দেহ হলে কোম্পানির অ্যাপে ট্র্যাকিং নম্বরটি দেখে নিন।"
+              "tip": "ভুয়া ডেলিভারির মেসেজ দেখতে অনেকটা এটির মতোই হতে পারে। পার্থক্য হলো: এটি প্রত্যাশিত, এতে আপনার ট্র্যাকিং নম্বর আছে, আর এটি কিছুই চায় না। সন্দেহ হলে কোম্পানির অ্যাপে ট্র্যাকিং নম্বরটি যাচাই করুন।"
             }
           }
         },
@@ -261,8 +288,9 @@
           "channel": "text",
           "isScam": true,
           "category": "Fake bank alert",
-          "sender": "(555) 271-8830",
+          "sender": "Chase",
           "time": "Today, 7:48 AM",
+          "context": "You have a checking account at Chase.",
           "message": "Chase ALERT: Your account has been locked due to unusual activity. Verify your identity now at chase-account-verify.info to avoid permanent closure.",
           "signs": [
             {
@@ -276,11 +304,16 @@
             {
               "title": "Banks don't work this way.",
               "detail": "Real banks don't ask you to log in through a link in a text."
+            },
+            {
+              "title": "The name at the top can be faked.",
+              "detail": "Scammers can make a text show a bank's name, sometimes even in the same thread as real messages. Having an account there doesn't make the message real. Check in the app yourself."
             }
           ],
           "tip": "Don't tap the link. Call the number on the back of your bank card, or open your bank's app yourself, and ask if anything is wrong.",
           "translations": {
             "es": {
+              "context": "Usted tiene una cuenta de cheques en Chase.",
               "message": "ALERTA de Chase: Su cuenta ha sido bloqueada por actividad inusual. Verifique su identidad ahora en chase-account-verify.info para evitar el cierre permanente.",
               "signs": [
                 {
@@ -294,11 +327,16 @@
                 {
                   "title": "Los bancos no funcionan así.",
                   "detail": "Los bancos reales no le piden iniciar sesión mediante un enlace en un mensaje de texto."
+                },
+                {
+                  "title": "El nombre de arriba se puede falsificar.",
+                  "detail": "Los estafadores pueden hacer que un mensaje muestre el nombre de un banco, a veces incluso en la misma conversación que los mensajes reales. Tener una cuenta ahí no hace que el mensaje sea real. Revise usted mismo en la aplicación."
                 }
               ],
               "tip": "No toque el enlace. Llame al número que aparece en el reverso de su tarjeta del banco, o abra usted mismo la aplicación de su banco, y pregunte si hay algún problema."
             },
             "bn": {
+              "context": "Chase ব্যাংকে আপনার একটি চেকিং অ্যাকাউন্ট আছে।",
               "message": "Chase সতর্কবার্তা: অস্বাভাবিক কার্যকলাপের কারণে আপনার অ্যাকাউন্ট লক করা হয়েছে। স্থায়ীভাবে বন্ধ হওয়া এড়াতে এখনই chase-account-verify.info-এ গিয়ে আপনার পরিচয় যাচাই করুন।",
               "signs": [
                 {
@@ -312,6 +350,10 @@
                 {
                   "title": "ব্যাংক এভাবে কাজ করে না।",
                   "detail": "আসল ব্যাংক টেক্সট মেসেজের লিংক দিয়ে লগ ইন করতে বলে না।"
+                },
+                {
+                  "title": "ওপরের নামটি নকল করা যায়।",
+                  "detail": "প্রতারকেরা মেসেজে ব্যাংকের নাম দেখাতে পারে, কখনও কখনও আসল মেসেজগুলোর একই কথোপকথনেও। সেখানে অ্যাকাউন্ট থাকলেই মেসেজটি আসল হয়ে যায় না। নিজে অ্যাপ খুলে যাচাই করুন।"
                 }
               ],
               "tip": "লিংকে চাপ দেবেন না। আপনার ব্যাংক কার্ডের পেছনে থাকা নম্বরে ফোন করুন, অথবা নিজে ব্যাংকের অ্যাপ খুলুন, এবং জিজ্ঞেস করুন কোনো সমস্যা আছে কি না।"
@@ -452,6 +494,7 @@
           "category": "Fake purchase alert",
           "sender": "(555) 863-0154",
           "time": "Yesterday, 9:37 PM",
+          "context": "You sometimes shop on ShopNow.",
           "message": "ShopNow: Your order of a laptop for $1,249.99 has been placed and will ship today. If you did not make this purchase, call our fraud team now at (555) 410-2286.",
           "signs": [
             {
@@ -465,11 +508,16 @@
             {
               "title": "You can check without the message.",
               "detail": "Real orders show up in the store's app or website, which you can open yourself."
+            },
+            {
+              "title": "Shopping there doesn't make it real.",
+              "detail": "Scammers use big store names because many people shop there. Check your orders in the app, not by calling the number in the text."
             }
           ],
           "tip": "Don't call the number in the message. Open the store's app or website yourself and look at your orders. If you're still worried, call the number on the back of your card.",
           "translations": {
             "es": {
+              "context": "Usted a veces compra en ShopNow.",
               "message": "ShopNow: Su pedido de una computadora portátil por $1,249.99 fue realizado y se enviará hoy. Si usted no hizo esta compra, llame ahora a nuestro equipo de fraude al (555) 410-2286.",
               "signs": [
                 {
@@ -483,11 +531,16 @@
                 {
                   "title": "Puede comprobarlo sin el mensaje.",
                   "detail": "Los pedidos reales aparecen en la aplicación o el sitio web de la tienda, que usted puede abrir por su cuenta."
+                },
+                {
+                  "title": "Comprar ahí no hace que el mensaje sea real.",
+                  "detail": "Los estafadores usan nombres de tiendas grandes porque mucha gente compra en ellas. Revise sus pedidos en la aplicación, no llamando al número del mensaje."
                 }
               ],
               "tip": "No llame al número del mensaje. Abra usted mismo la aplicación o el sitio web de la tienda y revise sus pedidos. Si todavía le preocupa, llame al número del reverso de su tarjeta."
             },
             "bn": {
+              "context": "আপনি মাঝে মাঝে ShopNow থেকে কেনাকাটা করেন।",
               "message": "ShopNow: আপনার $1,249.99 দামের একটি ল্যাপটপের অর্ডার দেওয়া হয়েছে এবং আজই পাঠানো হবে। এই কেনাকাটা আপনি না করে থাকলে এখনই আমাদের ফ্রড টিমকে (555) 410-2286 নম্বরে ফোন করুন।",
               "signs": [
                 {
@@ -501,6 +554,10 @@
                 {
                   "title": "মেসেজ ছাড়াই যাচাই করা যায়।",
                   "detail": "আসল অর্ডার দোকানের অ্যাপ বা ওয়েবসাইটে দেখা যায়, যা আপনি নিজেই খুলতে পারেন।"
+                },
+                {
+                  "title": "সেখানে কেনাকাটা করলেই মেসেজ আসল হয়ে যায় না।",
+                  "detail": "প্রতারকেরা বড় দোকানের নাম ব্যবহার করে, কারণ অনেকেই সেখানে কেনাকাটা করেন। মেসেজের নম্বরে ফোন না করে অ্যাপে আপনার অর্ডারগুলো দেখুন।"
                 }
               ],
               "tip": "মেসেজের নম্বরে ফোন করবেন না। নিজে দোকানের অ্যাপ বা ওয়েবসাইট খুলে আপনার অর্ডারগুলো দেখুন। তারপরও চিন্তা হলে কার্ডের পেছনে থাকা নম্বরে ফোন করুন।"
@@ -592,7 +649,7 @@
               "detail": "No money, no gift cards, no secrets, and no new phone number."
             }
           ],
-          "tip": "Compare this with the \"grandchild in trouble\" text: that one came from an unknown number and asked for money and secrecy. If a family member ever asks for money in a text, call them at the number you already have.",
+          "tip": "Scam texts can pretend to be family too, but they usually come from an unknown number and ask for money or secrecy. If a family member ever asks for money in a text, call them at the number you already have.",
           "translations": {
             "es": {
               "context": "Su hija Maya está guardada en los contactos de su teléfono. Usted quedó en cenar con ella esta noche.",
@@ -611,7 +668,7 @@
                   "detail": "Ni dinero, ni tarjetas de regalo, ni secretos, ni un número de teléfono nuevo."
                 }
               ],
-              "tip": "Compárelo con el mensaje del «nieto en problemas»: ese llegó desde un número desconocido y pedía dinero y secreto. Si un familiar alguna vez le pide dinero por mensaje, llámelo al número que usted ya tiene."
+              "tip": "Los mensajes de estafa también pueden hacerse pasar por familiares, pero suelen venir de un número desconocido y pedir dinero o secretos. Si un familiar le pide dinero por mensaje, llámelo al número que usted ya tiene."
             },
             "bn": {
               "context": "আপনার মেয়ে মায়ার নম্বর ফোনে সেভ করা আছে। আজ রাতে তার সাথে আপনার খাওয়ার পরিকল্পনা আছে।",
@@ -630,7 +687,7 @@
                   "detail": "টাকা, গিফট কার্ড, গোপনীয়তা বা নতুন ফোন নম্বর কিছুই চায় না।"
                 }
               ],
-              "tip": "“নাতি বিপদে পড়েছে” মেসেজটির সাথে তুলনা করুন: সেটি অচেনা নম্বর থেকে এসেছিল এবং টাকা ও গোপনীয়তা চেয়েছিল। পরিবারের কেউ কখনো মেসেজে টাকা চাইলে, আপনার কাছে আগে থেকে থাকা নম্বরে তাকে ফোন করুন।"
+              "tip": "প্রতারণার মেসেজও পরিবারের কারও ভান করতে পারে, তবে সেগুলো সাধারণত অচেনা নম্বর থেকে আসে এবং টাকা বা গোপনীয়তা চায়। পরিবারের কেউ কখনও টেক্সটে টাকা চাইলে, আপনার কাছে থাকা নম্বরে তাকে ফোন করুন।"
             }
           }
         },
@@ -710,8 +767,8 @@
               "detail": "It's news you get every month."
             },
             {
-              "title": "There's no link.",
-              "detail": "It tells you to use the app you already have."
+              "title": "It sends you to your own app.",
+              "detail": "It tells you to use the app you already have. Even when a bank's message has a link, opening the app yourself is the safer habit."
             },
             {
               "title": "It asks for nothing.",
@@ -728,8 +785,8 @@
                   "detail": "Es un aviso que recibe cada mes."
                 },
                 {
-                  "title": "No hay enlace.",
-                  "detail": "Le dice que use la aplicación que ya tiene."
+                  "title": "Le envía a su propia aplicación.",
+                  "detail": "Le dice que use la aplicación que ya tiene. Aunque el mensaje de un banco traiga un enlace, abrir la aplicación usted mismo es el hábito más seguro."
                 },
                 {
                   "title": "No pide nada.",
@@ -746,8 +803,8 @@
                   "detail": "এই খবর আপনি প্রতি মাসেই পান।"
                 },
                 {
-                  "title": "কোনো লিংক নেই।",
-                  "detail": "এটি আপনার কাছে আগে থেকে থাকা অ্যাপটি ব্যবহার করতে বলে।"
+                  "title": "এটি আপনার নিজের অ্যাপে যেতে বলে।",
+                  "detail": "এটি আপনার কাছে আগে থেকে থাকা অ্যাপ ব্যবহার করতে বলে। ব্যাংকের মেসেজে লিংক থাকলেও নিজে অ্যাপ খোলাই বেশি নিরাপদ অভ্যাস।"
                 },
                 {
                   "title": "এটি কিছুই চায় না।",
@@ -769,8 +826,9 @@
           "channel": "text",
           "isScam": true,
           "category": "Fake redelivery fee",
-          "sender": "(555) 718-2054",
+          "sender": "parcelpoint.alerts@usa-notice.com",
           "time": "Today, 10:32 AM",
+          "context": "You're expecting a package this week.",
           "message": "ParcelPoint: We tried to deliver your package today but no one was home. A $1.99 redelivery fee is required. Schedule a new delivery here: parcelpoint-redelivery.co",
           "signs": [
             {
@@ -784,11 +842,16 @@
             {
               "title": "You didn't sign up for it.",
               "detail": "It came from a regular phone number, and you never asked this company for texts."
+            },
+            {
+              "title": "Expecting a package doesn't make it real.",
+              "detail": "Fake redelivery texts go out to many people at once, hoping some are waiting for a delivery. A redelivery fee by text is a common trick."
             }
           ],
           "tip": "Don't tap the link or pay. Check your tracking number in the store's or delivery company's app, or look for a paper notice at your door.",
           "translations": {
             "es": {
+              "context": "Usted espera un paquete esta semana.",
               "message": "ParcelPoint: Intentamos entregar su paquete hoy, pero no había nadie en casa. Se requiere un cargo de $1.99 por volver a entregarlo. Programe una nueva entrega aquí: parcelpoint-redelivery.co",
               "signs": [
                 {
@@ -802,11 +865,16 @@
                 {
                   "title": "Usted no lo pidió.",
                   "detail": "Llegó desde un número de teléfono común, y usted nunca le pidió mensajes a esta empresa."
+                },
+                {
+                  "title": "Esperar un paquete no hace que el mensaje sea real.",
+                  "detail": "Los mensajes falsos de nueva entrega se envían a muchas personas a la vez, esperando que algunas estén esperando un paquete. Pedir un cargo de nueva entrega por mensaje es un truco común."
                 }
               ],
               "tip": "No toque el enlace ni pague. Revise su número de seguimiento en la aplicación de la tienda o de la empresa de envíos, o busque un aviso en papel en su puerta."
             },
             "bn": {
+              "context": "এই সপ্তাহে আপনি একটি পার্সেলের অপেক্ষায় আছেন।",
               "message": "ParcelPoint: আজ আপনার পার্সেল পৌঁছে দিতে গিয়েছিলাম, কিন্তু বাসায় কেউ ছিল না। আবার পৌঁছে দেওয়ার জন্য $1.99 ফি দিতে হবে। নতুন ডেলিভারির সময় এখানে ঠিক করুন: parcelpoint-redelivery.co",
               "signs": [
                 {
@@ -820,6 +888,10 @@
                 {
                   "title": "আপনি এটি চাননি।",
                   "detail": "এটি একটি সাধারণ ফোন নম্বর থেকে এসেছে, আর আপনি কখনো এই কোম্পানির কাছে মেসেজ চাননি।"
+                },
+                {
+                  "title": "পার্সেলের অপেক্ষায় থাকলেই মেসেজ আসল হয়ে যায় না।",
+                  "detail": "আবার ডেলিভারির ভুয়া মেসেজ একসাথে অনেক মানুষকে পাঠানো হয়, এই আশায় যে কেউ কেউ পার্সেলের অপেক্ষায় আছেন। টেক্সট মেসেজে আবার ডেলিভারির ফি চাওয়া একটি পরিচিত কৌশল।"
                 }
               ],
               "tip": "লিংকে চাপ দেবেন না, টাকাও দেবেন না। দোকান বা ডেলিভারি কোম্পানির অ্যাপে আপনার ট্র্যাকিং নম্বর দেখুন, অথবা দরজায় কাগজের নোটিশ আছে কি না দেখুন।"
@@ -842,14 +914,14 @@
             },
             {
               "title": "It points to the app you already use.",
-              "detail": "There's no link. It tells you to check in the store's own app."
+              "detail": "It tells you to check in the store's own app, which you can open yourself."
             },
             {
               "title": "It asks for nothing.",
               "detail": "No payment, no fee, and no personal details."
             }
           ],
-          "tip": "Compare this with the ShopNow text about a laptop you never bought: same store name, but this one matches your order and doesn't ask you to call anyone. When in doubt, open the app yourself.",
+          "tip": "Fake ShopNow texts use the same store name, but they're about orders you never placed and ask you to call or tap something. When in doubt, open the app yourself.",
           "translations": {
             "es": {
               "context": "Hace dos días usted pidió un par de zapatos a ShopNow.",
@@ -861,14 +933,14 @@
                 },
                 {
                   "title": "Le indica la aplicación que ya usa.",
-                  "detail": "No hay enlace. Le dice que revise en la aplicación de la tienda."
+                  "detail": "Le dice que revise en la aplicación de la tienda, que usted puede abrir por su cuenta."
                 },
                 {
                   "title": "No pide nada.",
                   "detail": "Ni pagos, ni cargos, ni datos personales."
                 }
               ],
-              "tip": "Compárelo con el mensaje de ShopNow sobre una computadora que usted nunca compró: es el mismo nombre de tienda, pero este coincide con su pedido y no le pide llamar a nadie. Si tiene dudas, abra la aplicación usted mismo."
+              "tip": "Los mensajes falsos de ShopNow usan el mismo nombre de tienda, pero hablan de pedidos que usted nunca hizo y le piden llamar o tocar algo. Si tiene dudas, abra la aplicación usted mismo."
             },
             "bn": {
               "context": "দুই দিন আগে আপনি ShopNow থেকে এক জোড়া জুতা অর্ডার করেছেন।",
@@ -880,14 +952,14 @@
                 },
                 {
                   "title": "এটি আপনার পরিচিত অ্যাপ দেখতে বলে।",
-                  "detail": "কোনো লিংক নেই। দোকানের নিজের অ্যাপে দেখতে বলে।"
+                  "detail": "দোকানের নিজের অ্যাপে দেখতে বলে, যা আপনি নিজেই খুলতে পারেন।"
                 },
                 {
                   "title": "এটি কিছুই চায় না।",
                   "detail": "কোনো টাকা, ফি বা ব্যক্তিগত তথ্য চায় না।"
                 }
               ],
-              "tip": "যে ল্যাপটপ আপনি কেনেননি, সেটি নিয়ে আসা ShopNow মেসেজটির সাথে তুলনা করুন: একই দোকানের নাম, কিন্তু এটি আপনার অর্ডারের সাথে মেলে এবং কাউকে ফোন করতে বলে না। সন্দেহ হলে নিজেই অ্যাপটি খুলে দেখুন।"
+              "tip": "ShopNow-এর ভুয়া মেসেজেও একই দোকানের নাম থাকে, কিন্তু সেগুলো এমন অর্ডারের কথা বলে যা আপনি কখনও দেননি, এবং ফোন করতে বা কিছুতে চাপ দিতে বলে। সন্দেহ হলে নিজে অ্যাপ খুলুন।"
             }
           }
         },
@@ -1025,6 +1097,7 @@
           "category": "Fake shutoff threat",
           "sender": "(555) 380-9142",
           "time": "Today, 1:27 PM",
+          "context": "You have an account with BrightGrid Energy.",
           "message": "BrightGrid Energy: FINAL NOTICE. Your power will be shut off TODAY at 4 PM for a missed payment of $214.50. To avoid shutoff, pay now with a gift card. Call (555) 380-9142.",
           "signs": [
             {
@@ -1038,11 +1111,16 @@
             {
               "title": "It gives you its own number to call.",
               "detail": "The number in the text goes to the scammer, not your utility company."
+            },
+            {
+              "title": "Being a customer doesn't make it real.",
+              "detail": "Scammers pick big utility names because many people have an account there. A real company won't demand gift cards."
             }
           ],
           "tip": "Don't call the number in the text. Look at your last bill or the company's app, and call the number listed there to check your account.",
           "translations": {
             "es": {
+              "context": "Usted tiene una cuenta con BrightGrid Energy.",
               "message": "BrightGrid Energy: AVISO FINAL. Su servicio de luz será cortado HOY a las 4 p. m. por un pago atrasado de $214.50. Para evitar el corte, pague ahora con una tarjeta de regalo. Llame al (555) 380-9142.",
               "signs": [
                 {
@@ -1056,11 +1134,16 @@
                 {
                   "title": "Le da su propio número para llamar.",
                   "detail": "El número del mensaje es del estafador, no de su compañía de luz."
+                },
+                {
+                  "title": "Ser cliente no hace que el mensaje sea real.",
+                  "detail": "Los estafadores eligen nombres de compañías de luz grandes porque mucha gente tiene una cuenta con ellas. Una compañía real no le exigirá tarjetas de regalo."
                 }
               ],
               "tip": "No llame al número del mensaje. Revise su última factura o la aplicación de la compañía, y llame al número que aparece allí para revisar su cuenta."
             },
             "bn": {
+              "context": "BrightGrid Energy-তে আপনার একটি অ্যাকাউন্ট আছে।",
               "message": "BrightGrid Energy: শেষ নোটিশ। $214.50 বিল বকেয়া থাকায় আজ বিকেল ৪টায় আপনার বিদ্যুৎ সংযোগ কেটে দেওয়া হবে। সংযোগ কাটা এড়াতে এখনই গিফট কার্ড দিয়ে পরিশোধ করুন। ফোন করুন (555) 380-9142।",
               "signs": [
                 {
@@ -1074,6 +1157,10 @@
                 {
                   "title": "এটি নিজের নম্বরে ফোন করতে বলে।",
                   "detail": "মেসেজের নম্বরটি প্রতারকের, আপনার বিদ্যুৎ কোম্পানির নয়।"
+                },
+                {
+                  "title": "গ্রাহক হলেই মেসেজ আসল হয়ে যায় না।",
+                  "detail": "প্রতারকেরা বড় বিদ্যুৎ কোম্পানির নাম বেছে নেয়, কারণ অনেকেরই সেখানে অ্যাকাউন্ট আছে। আসল কোম্পানি গিফট কার্ডে টাকা চাইবে না।"
                 }
               ],
               "tip": "মেসেজের নম্বরে ফোন করবেন না। আপনার শেষ বিল বা কোম্পানির অ্যাপ দেখুন, এবং সেখানে দেওয়া নম্বরে ফোন করে অ্যাকাউন্টের খবর নিন।"
@@ -1103,7 +1190,7 @@
               "detail": "Your app or the number printed on your bill, not a link or a new number."
             }
           ],
-          "tip": "Compare this with the \"FINAL NOTICE\" from BrightGrid: same company name, but the real bill gives you time, asks for no gift cards, and sends you to your app or bill.",
+          "tip": "A fake bill from the same company might threaten to shut off your power today or ask for gift cards. This real one gives you time and sends you to your app or bill.",
           "translations": {
             "es": {
               "context": "Usted tiene una cuenta con BrightGrid Energy y se inscribió para recibir recordatorios de factura por mensaje de texto.",
@@ -1122,7 +1209,7 @@
                   "detail": "Su aplicación o el número impreso en su factura, no un enlace ni un número nuevo."
                 }
               ],
-              "tip": "Compárelo con el «AVISO FINAL» de BrightGrid: es el mismo nombre de compañía, pero la factura real le da tiempo, no pide tarjetas de regalo y le envía a su aplicación o a su factura."
+              "tip": "Una factura falsa de la misma compañía podría amenazar con cortarle la luz hoy o pedirle tarjetas de regalo. Esta factura real le da tiempo y lo envía a su aplicación o a su factura."
             },
             "bn": {
               "context": "BrightGrid Energy-তে আপনার অ্যাকাউন্ট আছে এবং আপনি টেক্সটে বিলের রিমাইন্ডার পাওয়ার জন্য সাইন আপ করেছেন।",
@@ -1141,7 +1228,7 @@
                   "detail": "আপনার অ্যাপ বা বিলে ছাপা নম্বর, কোনো লিংক বা নতুন নম্বর নয়।"
                 }
               ],
-              "tip": "BrightGrid-এর “শেষ নোটিশ” মেসেজটির সাথে তুলনা করুন: একই কোম্পানির নাম, কিন্তু আসল বিল সময় দেয়, গিফট কার্ড চায় না, এবং আপনার অ্যাপ বা বিল দেখতে বলে।"
+              "tip": "একই কোম্পানির ভুয়া বিল আজই বিদ্যুৎ লাইন কেটে দেওয়ার হুমকি দিতে পারে বা গিফট কার্ড চাইতে পারে। এই আসল বিলটি আপনাকে সময় দেয় এবং আপনার অ্যাপ বা বিল দেখতে বলে।"
             }
           }
         },
@@ -1150,7 +1237,7 @@
           "channel": "text",
           "isScam": false,
           "category": "Class schedule change",
-          "sender": "Eastside Community Center (22950)",
+          "sender": "(555) 390-2214",
           "time": "Tuesday, 3:30 PM",
           "context": "You signed up for a chair yoga class at the Eastside Community Center.",
           "message": "Eastside Community Center: This week's chair yoga class moves to Thursday at 10 AM because of the holiday. See you there!",
@@ -1166,6 +1253,10 @@
             {
               "title": "Nothing is urgent or scary.",
               "detail": "There's no threat, no prize, and no request for personal details."
+            },
+            {
+              "title": "A regular phone number can be fine.",
+              "detail": "Small offices and community groups often text from an ordinary number. This one matches a class you signed up for and asks for nothing."
             }
           ],
           "tip": "If you're ever unsure about a message like this, call the center using the number on its flyer or website.",
@@ -1185,6 +1276,10 @@
                 {
                   "title": "Nada es urgente ni da miedo.",
                   "detail": "No hay amenazas, ni premios, ni pedidos de datos personales."
+                },
+                {
+                  "title": "Un número de teléfono común puede estar bien.",
+                  "detail": "Las oficinas pequeñas y los grupos comunitarios a menudo envían mensajes desde un número común. Este coincide con una clase en la que usted se inscribió y no pide nada."
                 }
               ],
               "tip": "Si alguna vez tiene dudas sobre un mensaje así, llame al centro usando el número de su folleto o de su sitio web."
@@ -1204,6 +1299,10 @@
                 {
                   "title": "কোনো তাড়া বা ভয় নেই।",
                   "detail": "কোনো হুমকি, পুরস্কার বা ব্যক্তিগত তথ্য চাওয়া নেই।"
+                },
+                {
+                  "title": "সাধারণ ফোন নম্বর থেকেও আসল মেসেজ আসতে পারে।",
+                  "detail": "ছোট অফিস ও কমিউনিটি গ্রুপ প্রায়ই সাধারণ নম্বর থেকে মেসেজ পাঠায়। এটি আপনার সাইন আপ করা ক্লাসের সাথে মেলে এবং কিছুই চায় না।"
                 }
               ],
               "tip": "এমন মেসেজ নিয়ে কখনো সন্দেহ হলে, সেন্টারের লিফলেট বা ওয়েবসাইটে থাকা নম্বরে ফোন করুন।"
@@ -1341,7 +1440,6 @@
           "category": "Family member you know",
           "sender": "Daniel",
           "time": "Sunday, 5:12 PM",
-          "context": "Your son Daniel is saved in your phone's contacts.",
           "message": "Hey Mom, call me when you get a chance. No rush. I want to talk about plans for Thanksgiving.",
           "signs": [
             {
@@ -1357,10 +1455,9 @@
               "detail": "No money, no gift cards, no codes, and no secrets."
             }
           ],
-          "tip": "Compare this with the \"new number\" text: that one had no name, came from an unknown number, and asked for money. Calling back on a saved number is always safe.",
+          "tip": "Scammers sometimes text from an unknown number, saying they're your child with a new phone. This one comes from his saved number and asks for nothing. Calling back on a saved number is always safe.",
           "translations": {
             "es": {
-              "context": "Su hijo Daniel está guardado en los contactos de su teléfono.",
               "message": "Hola, mamá, llámame cuando puedas. Sin prisa. Quiero hablar de los planes para el Día de Acción de Gracias.",
               "signs": [
                 {
@@ -1376,10 +1473,9 @@
                   "detail": "Ni dinero, ni tarjetas de regalo, ni códigos, ni secretos."
                 }
               ],
-              "tip": "Compárelo con el mensaje del «número nuevo»: ese no tenía nombre, llegó desde un número desconocido y pedía dinero. Devolver la llamada a un número guardado siempre es seguro."
+              "tip": "A veces los estafadores escriben desde un número desconocido diciendo que son su hijo con un teléfono nuevo. Este mensaje viene del número guardado de su hijo y no pide nada. Devolver la llamada a un número guardado siempre es seguro."
             },
             "bn": {
-              "context": "আপনার ছেলে ড্যানিয়েলের নম্বর ফোনে সেভ করা আছে।",
               "message": "মা, সময় পেলে আমাকে ফোন দিও। তাড়া নেই। থ্যাংকসগিভিংয়ের পরিকল্পনা নিয়ে কথা বলতে চাই।",
               "signs": [
                 {
@@ -1395,7 +1491,7 @@
                   "detail": "টাকা, গিফট কার্ড, কোড বা গোপনীয়তা কিছুই চায় না।"
                 }
               ],
-              "tip": "“নতুন নম্বর” মেসেজটির সাথে তুলনা করুন: সেটিতে কোনো নাম ছিল না, অচেনা নম্বর থেকে এসেছিল, আর টাকা চেয়েছিল। সেভ করা নম্বরে ফোন করা সবসময় নিরাপদ।"
+              "tip": "প্রতারকেরা কখনও কখনও অচেনা নম্বর থেকে মেসেজ পাঠিয়ে বলে যে তারা নতুন ফোন নেওয়া আপনার সন্তান। এই মেসেজটি আপনার ছেলের সেভ করা নম্বর থেকে এসেছে এবং কিছুই চায় না। সেভ করা নম্বরে ফিরে ফোন করা সবসময় নিরাপদ।"
             }
           }
         },
@@ -1406,6 +1502,7 @@
           "category": "Fake government notice",
           "sender": "(555) 902-3317",
           "time": "Thursday, 10:05 AM",
+          "context": "You have Medicare.",
           "message": "U.S. Benefits Office: Your Medicare card will be deactivated in 24 hours due to a records error. Call 1-555-207-4410 now and verify your Social Security number to keep your benefits.",
           "signs": [
             {
@@ -1419,11 +1516,16 @@
             {
               "title": "It threatens your benefits.",
               "detail": "\"Deactivated in 24 hours\" is meant to scare you into calling fast."
+            },
+            {
+              "title": "Having Medicare doesn't make it real.",
+              "detail": "Scammers target people with Medicare because there are so many of them. Medicare won't text you to ask for your Social Security number."
             }
           ],
           "tip": "Don't call the number in the text. If you're worried, call Medicare yourself at 1-800-MEDICARE (1-800-633-4227).",
           "translations": {
             "es": {
+              "context": "Usted tiene Medicare.",
               "message": "U.S. Benefits Office: Su tarjeta de Medicare será desactivada en 24 horas por un error en los registros. Llame ahora al 1-555-207-4410 y verifique su número de Seguro Social para conservar sus beneficios.",
               "signs": [
                 {
@@ -1437,11 +1539,16 @@
                 {
                   "title": "Amenaza sus beneficios.",
                   "detail": "«Desactivada en 24 horas» busca asustarle para que llame rápido."
+                },
+                {
+                  "title": "Tener Medicare no hace que el mensaje sea real.",
+                  "detail": "Los estafadores buscan a personas con Medicare porque son muchas. Medicare no le enviará un mensaje de texto para pedirle su número de Seguro Social."
                 }
               ],
               "tip": "No llame al número del mensaje. Si le preocupa, llame usted mismo a Medicare al 1-800-MEDICARE (1-800-633-4227)."
             },
             "bn": {
+              "context": "আপনার মেডিকেয়ার আছে।",
               "message": "U.S. Benefits Office: রেকর্ডে ভুলের কারণে ২৪ ঘণ্টার মধ্যে আপনার Medicare কার্ড বন্ধ করে দেওয়া হবে। আপনার সুবিধা চালু রাখতে এখনই 1-555-207-4410 নম্বরে ফোন করে আপনার সোশ্যাল সিকিউরিটি নম্বর যাচাই করুন।",
               "signs": [
                 {
@@ -1455,6 +1562,10 @@
                 {
                   "title": "এটি আপনার সুবিধা বন্ধের হুমকি দেয়।",
                   "detail": "“২৪ ঘণ্টার মধ্যে বন্ধ” কথাটি আপনাকে ভয় দেখিয়ে তাড়াতাড়ি ফোন করাতে চায়।"
+                },
+                {
+                  "title": "মেডিকেয়ার থাকলেই মেসেজ আসল হয়ে যায় না।",
+                  "detail": "অনেক মানুষের মেডিকেয়ার আছে বলে প্রতারকেরা তাদের নিশানা করে। মেডিকেয়ার টেক্সট মেসেজে আপনার সোশ্যাল সিকিউরিটি নম্বর চাইবে না।"
                 }
               ],
               "tip": "মেসেজের নম্বরে ফোন করবেন না। চিন্তা হলে নিজে Medicare-কে 1-800-MEDICARE (1-800-633-4227) নম্বরে ফোন করুন।"
@@ -1542,6 +1653,7 @@
           "senderAddress": "shieldpro.billing.dept@gmail.com",
           "subject": "Invoice #SP-48213: Your subscription has renewed",
           "time": "Today, 6:52 AM",
+          "context": "You have antivirus software on your computer.",
           "message": "Dear Customer,\n\nThank you for renewing ShieldPro Total Protection for 3 years. $399.99 has been charged to your account today.\n\nIf you did not authorize this charge, call our refund department within 24 hours at 1-555-310-7746 to cancel and get your money back.\n\nShieldPro Billing Team",
           "signs": [
             {
@@ -1555,11 +1667,16 @@
             {
               "title": "The email address doesn't match.",
               "detail": "A real company wouldn't send a bill from a free Gmail address."
+            },
+            {
+              "title": "Having the software doesn't make it real.",
+              "detail": "Fake renewal emails go out to many people, and some of them really do have security software. Check your card statement, not the number in the email."
             }
           ],
           "tip": "Don't call the number in the email. Check your bank or card statement yourself. If there's a charge you don't know, call the number on the back of your card.",
           "translations": {
             "es": {
+              "context": "Usted tiene un programa antivirus en su computadora.",
               "subject": "Factura #SP-48213: Su suscripción se ha renovado",
               "message": "Estimado cliente:\n\nGracias por renovar ShieldPro Total Protection por 3 años. Hoy se cobraron $399.99 a su cuenta.\n\nSi usted no autorizó este cobro, llame a nuestro departamento de reembolsos en las próximas 24 horas al 1-555-310-7746 para cancelarlo y recuperar su dinero.\n\nEquipo de Facturación de ShieldPro",
               "signs": [
@@ -1574,11 +1691,16 @@
                 {
                   "title": "La dirección de correo no coincide.",
                   "detail": "Una empresa real no enviaría una factura desde una cuenta gratuita de Gmail."
+                },
+                {
+                  "title": "Tener el programa no hace que el correo sea real.",
+                  "detail": "Los correos falsos de renovación se envían a muchas personas, y algunas sí tienen un programa de seguridad. Revise el estado de cuenta de su tarjeta, no el número del correo."
                 }
               ],
               "tip": "No llame al número del correo. Revise usted mismo el estado de cuenta de su banco o tarjeta. Si hay un cobro que no reconoce, llame al número que aparece detrás de su tarjeta."
             },
             "bn": {
+              "context": "আপনার কম্পিউটারে অ্যান্টিভাইরাস সফটওয়্যার আছে।",
               "subject": "ইনভয়েস #SP-48213: আপনার সাবস্ক্রিপশন নবায়ন হয়েছে",
               "message": "প্রিয় গ্রাহক,\n\nShieldPro Total Protection ৩ বছরের জন্য নবায়ন করার জন্য ধন্যবাদ। আজ আপনার অ্যাকাউন্ট থেকে $399.99 কাটা হয়েছে।\n\nআপনি এই চার্জের অনুমতি না দিয়ে থাকলে, বাতিল করে টাকা ফেরত পেতে ২৪ ঘণ্টার মধ্যে আমাদের রিফান্ড বিভাগে 1-555-310-7746 নম্বরে ফোন করুন।\n\nShieldPro বিলিং টিম",
               "signs": [
@@ -1593,6 +1715,10 @@
                 {
                   "title": "ইমেইল ঠিকানাটি মেলে না।",
                   "detail": "আসল কোনো কোম্পানি বিনামূল্যের Gmail ঠিকানা থেকে বিল পাঠায় না।"
+                },
+                {
+                  "title": "সফটওয়্যার থাকলেই ইমেইল আসল হয়ে যায় না।",
+                  "detail": "ভুয়া নবায়নের ইমেইল অনেক মানুষকে পাঠানো হয়, আর তাদের কারও কারও সত্যিই নিরাপত্তা সফটওয়্যার আছে। ইমেইলের নম্বরে নয়, আপনার কার্ডের স্টেটমেন্ট দেখে যাচাই করুন।"
                 }
               ],
               "tip": "ইমেইলের নম্বরে ফোন করবেন না। নিজে আপনার ব্যাংক বা কার্ডের স্টেটমেন্ট দেখুন। অচেনা কোনো চার্জ থাকলে কার্ডের পেছনে লেখা নম্বরে ফোন করুন।"
@@ -1608,6 +1734,7 @@
           "senderAddress": "support@shopnow-accounts-verify.com",
           "subject": "Action required: Your account will be suspended",
           "time": "Yesterday, 10:17 PM",
+          "context": "You have a ShopNow account.",
           "message": "We were unable to verify your payment information. To avoid losing access to your account and your orders, please confirm your card details within 48 hours.\n\nVerify now: shopnow-accounts-verify.com/login\n\nThank you,\nShopNow Account Services",
           "signs": [
             {
@@ -1621,11 +1748,16 @@
             {
               "title": "It asks for your card details.",
               "detail": "Real stores don't ask you to confirm your card through a link in an email."
+            },
+            {
+              "title": "Having an account doesn't make it real.",
+              "detail": "Scammers copy big stores because many people have accounts there. Sign in through the app or type shopnow.com yourself."
             }
           ],
           "tip": "Don't click the link. Open the ShopNow app, or type shopnow.com yourself, and sign in. If there's a real problem, you'll see it there.",
           "translations": {
             "es": {
+              "context": "Usted tiene una cuenta en ShopNow.",
               "subject": "Acción requerida: Su cuenta será suspendida",
               "message": "No pudimos verificar su información de pago. Para no perder el acceso a su cuenta y a sus pedidos, confirme los datos de su tarjeta en las próximas 48 horas.\n\nVerifique ahora: shopnow-accounts-verify.com/login\n\nGracias,\nServicios de Cuenta de ShopNow",
               "signs": [
@@ -1640,11 +1772,16 @@
                 {
                   "title": "Le pide los datos de su tarjeta.",
                   "detail": "Las tiendas reales no le piden confirmar su tarjeta mediante un enlace en un correo."
+                },
+                {
+                  "title": "Tener una cuenta no hace que el correo sea real.",
+                  "detail": "Los estafadores copian tiendas grandes porque mucha gente tiene cuenta en ellas. Inicie sesión en la aplicación o escriba shopnow.com usted mismo."
                 }
               ],
               "tip": "No haga clic en el enlace. Abra la aplicación de ShopNow, o escriba usted mismo shopnow.com, e inicie sesión. Si hay un problema real, lo verá allí."
             },
             "bn": {
+              "context": "ShopNow-এ আপনার একটি অ্যাকাউন্ট আছে।",
               "subject": "জরুরি পদক্ষেপ প্রয়োজন: আপনার অ্যাকাউন্ট স্থগিত করা হবে",
               "message": "আমরা আপনার পেমেন্টের তথ্য যাচাই করতে পারিনি। আপনার অ্যাকাউন্ট ও অর্ডারগুলো হারাতে না চাইলে ৪৮ ঘণ্টার মধ্যে আপনার কার্ডের তথ্য নিশ্চিত করুন।\n\nএখনই যাচাই করুন: shopnow-accounts-verify.com/login\n\nধন্যবাদ,\nShopNow অ্যাকাউন্ট সার্ভিস",
               "signs": [
@@ -1659,6 +1796,10 @@
                 {
                   "title": "এটি আপনার কার্ডের তথ্য চায়।",
                   "detail": "আসল দোকান ইমেইলের লিংকের মাধ্যমে কার্ডের তথ্য নিশ্চিত করতে বলে না।"
+                },
+                {
+                  "title": "অ্যাকাউন্ট থাকলেই ইমেইল আসল হয়ে যায় না।",
+                  "detail": "অনেকের অ্যাকাউন্ট আছে বলে প্রতারকেরা বড় দোকানের নকল করে। অ্যাপে সাইন ইন করুন অথবা নিজে shopnow.com টাইপ করুন।"
                 }
               ],
               "tip": "লিংকে ক্লিক করবেন না। ShopNow অ্যাপ খুলুন, অথবা নিজে shopnow.com লিখে লগ ইন করুন। সত্যিই কোনো সমস্যা থাকলে সেখানে দেখতে পাবেন।"
@@ -1878,7 +2019,6 @@
           "senderAddress": "capitalone@notification.capitalone.com",
           "subject": "Your statement is ready",
           "time": "Monday, 7:00 AM",
-          "context": "You have a Capital One credit card.",
           "message": "Your monthly statement for your card ending in 8205 is ready to view.\n\nTo see it, open the Capital One app or sign in at capitalone.com.\n\nFor your security, we will never ask for your password, PIN, or a one-time code by email.\n\nCapital One",
           "signs": [
             {
@@ -1897,7 +2037,6 @@
           "tip": "Open the Capital One app yourself, or call the number on the back of your card.",
           "translations": {
             "es": {
-              "context": "Usted tiene una tarjeta de crédito de Capital One.",
               "subject": "Su estado de cuenta está listo",
               "message": "Su estado de cuenta mensual de la tarjeta que termina en 8205 está listo.\n\nPara verlo, abra la aplicación de Capital One o inicie sesión en capitalone.com.\n\nPor su seguridad, nunca le pediremos por correo su contraseña, su PIN ni un código de un solo uso.\n\nCapital One",
               "signs": [
@@ -1917,7 +2056,6 @@
               "tip": "Abra usted mismo la aplicación de Capital One, o llame al número que aparece detrás de su tarjeta."
             },
             "bn": {
-              "context": "আপনার একটি Capital One ক্রেডিট কার্ড আছে।",
               "subject": "আপনার স্টেটমেন্ট তৈরি",
               "message": "8205 দিয়ে শেষ হওয়া আপনার কার্ডের মাসিক স্টেটমেন্ট দেখার জন্য তৈরি।\n\nদেখতে Capital One অ্যাপ খুলুন, অথবা capitalone.com-এ লগ ইন করুন।\n\nআপনার নিরাপত্তার জন্য আমরা কখনোই ইমেইলে আপনার পাসওয়ার্ড, পিন বা ওয়ান-টাইম কোড চাইব না।\n\nCapital One",
               "signs": [
@@ -2151,6 +2289,7 @@
           "category": "Fake bank fraud call",
           "sender": "Chase",
           "time": "Today, 4:12 PM",
+          "context": "You have a Chase debit card.",
           "message": "Caller: Hi, this is Mark from the Chase fraud department. We just stopped a $950 purchase at an electronics store on your debit card. Did you make that purchase?\n\nYou: No.\n\nCaller: Okay, I'm going to block it for you. To confirm you're the account holder, I just sent a code to your phone. Please read me that code.",
           "signs": [
             {
@@ -2164,11 +2303,16 @@
             {
               "title": "It scares you first.",
               "detail": "A big fake charge gets you worried, so reading the code feels like you're helping."
+            },
+            {
+              "title": "Being a customer doesn't make it real.",
+              "detail": "Scammers call people at random using a bank's name. A real bank won't ask you to read back a code."
             }
           ],
           "tip": "Hang up, even if the caller sounds real. Call the number on the back of your card and ask if there's a problem.",
           "translations": {
             "es": {
+              "context": "Usted tiene una tarjeta de débito de Chase.",
               "message": "Persona que llama: Hola, habla Mark del departamento de fraudes de Chase. Acabamos de detener una compra de $950 en una tienda de electrónica con su tarjeta de débito. ¿Hizo usted esa compra?\n\nUsted: No.\n\nPersona que llama: Bien, se la voy a bloquear. Para confirmar que usted es el titular de la cuenta, le acabo de enviar un código a su teléfono. Por favor, léame ese código.",
               "signs": [
                 {
@@ -2182,11 +2326,16 @@
                 {
                   "title": "Primero le asusta.",
                   "detail": "Un cobro falso y grande le preocupa, y así leer el código parece una forma de ayudar."
+                },
+                {
+                  "title": "Ser cliente no hace que la llamada sea real.",
+                  "detail": "Los estafadores llaman a personas al azar usando el nombre de un banco. Un banco real no le pedirá que le lea un código."
                 }
               ],
               "tip": "Cuelgue, aunque la persona suene real. Llame al número que aparece detrás de su tarjeta y pregunte si hay algún problema."
             },
             "bn": {
+              "context": "আপনার একটি Chase ডেবিট কার্ড আছে।",
               "message": "যিনি ফোন করেছেন: হাই, আমি Chase-এর জালিয়াতি বিভাগ থেকে Mark বলছি। একটু আগে আপনার ডেবিট কার্ড দিয়ে একটি ইলেকট্রনিকসের দোকানে ৯৫০ ডলারের কেনাকাটা আমরা আটকেছি। কেনাকাটাটা কি আপনি করেছেন?\n\nআপনি: না।\n\nযিনি ফোন করেছেন: ঠিক আছে, আমি এটা বন্ধ করে দিচ্ছি। আপনিই যে অ্যাকাউন্টের মালিক তা নিশ্চিত করতে আপনার ফোনে একটা কোড পাঠিয়েছি। কোডটা আমাকে পড়ে শোনান।",
               "signs": [
                 {
@@ -2200,6 +2349,10 @@
                 {
                   "title": "আগে ভয় দেখায়।",
                   "detail": "বড় একটি ভুয়া চার্জের কথা শুনে আপনি চিন্তায় পড়েন, তখন কোড পড়ে শোনানোকে সাহায্য করা বলে মনে হয়।"
+                },
+                {
+                  "title": "গ্রাহক হলেই ফোনকল আসল হয়ে যায় না।",
+                  "detail": "প্রতারকেরা ব্যাংকের নাম ব্যবহার করে এলোমেলোভাবে মানুষকে ফোন করে। আসল ব্যাংক আপনাকে কোনো কোড পড়ে শোনাতে বলবে না।"
                 }
               ],
               "tip": "ফোন রেখে দিন, ফোনকারীকে যতই আসল মনে হোক। কার্ডের পেছনে লেখা নম্বরে ফোন করে জিজ্ঞেস করুন কোনো সমস্যা আছে কি না।"
@@ -2532,7 +2685,6 @@
           "category": "Family member",
           "sender": "Maya",
           "time": "Today, 5:30 PM",
-          "context": "Maya is your daughter. Her number is saved in your phone's contacts.",
           "message": "Caller: Hi Mom, it's Maya. I'm at the grocery store. Do you still need milk and eggs? I can drop them off on my way home. Call me back when you get a chance.",
           "signs": [
             {
@@ -2551,7 +2703,6 @@
           "tip": "If a call from a family member ever feels wrong, hang up and call them back on the number you have saved.",
           "translations": {
             "es": {
-              "context": "Maya es su hija. Su número está guardado en los contactos de su teléfono.",
               "message": "Persona que llama: Hola, mamá, soy Maya. Estoy en el supermercado. ¿Todavía necesitas leche y huevos? Te los puedo dejar de camino a casa. Llámame cuando puedas.",
               "signs": [
                 {
@@ -2570,7 +2721,6 @@
               "tip": "Si alguna vez una llamada de un familiar le parece extraña, cuelgue y llámele al número que tiene guardado."
             },
             "bn": {
-              "context": "Maya আপনার মেয়ে। তার নম্বর আপনার ফোনের কন্টাক্টে সেভ করা আছে।",
               "message": "যিনি ফোন করেছেন: হাই আম্মু, আমি Maya। আমি মুদির দোকানে আছি। তোমার কি এখনো দুধ আর ডিম লাগবে? বাসায় ফেরার পথে দিয়ে যেতে পারি। সময় পেলে আমাকে ফোন দিও।",
               "signs": [
                 {

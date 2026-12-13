@@ -40,7 +40,6 @@
   // "main" (texts, set 1), "round2" (texts, set 2), "textmix" (texts, mixed),
   // "email", "call", or "mix" (all three kinds)
   var mode = "main";
-  var rounds = 0;          // how many times this kind has been practiced in a row
   var scenarios = [];      // the messages in the current practice
   var words = null;        // everything in translations.json
   var lang = "en";
@@ -115,10 +114,53 @@
     summary: "summary-title"
   };
 
+  /* The browser's back button. Each main place in the app gets its own
+     history entry: home, Learn, the lesson, and the practice round as a
+     whole (practice, feedback, and results). Back moves one place back
+     inside the app instead of leaving it, and never reopens a message that
+     was already answered. Tester sessions are left out on purpose. */
+  var restoring = false;     // true while showing a screen because of Back or Forward
+  var lastRoundScreen = "";  // "practice", "feedback", or "done"
+
+  function historyPlace(name) {
+    if (name === "practice" || name === "feedback" || name === "done") { return "round"; }
+    if (name === "home" || name === "learn" || name === "lesson") { return name; }
+    return "";
+  }
+
+  function remember(name) {
+    var place = historyPlace(name);
+    if (!place || studyMode || restoring || !window.history || !history.pushState) { return; }
+    var state = { place: place };
+    try {
+      if (history.state && history.state.place === place) { history.replaceState(state, ""); }
+      else { history.pushState(state, ""); }
+    } catch (e) { /* history blocked: the app still works without it */ }
+  }
+
+  function onHistory(event) {
+    if (studyMode) { return; }
+    var place = (event.state && event.state.place) || "home";
+    restoring = true;
+    if (place === "round" && lastRoundScreen && scenarios.length) {
+      if (lastRoundScreen === "practice") { drawPractice(); }
+      if (lastRoundScreen === "feedback") { drawFeedback(); }
+      if (lastRoundScreen === "done") { drawDone(); }
+      show(lastRoundScreen);
+    } else if (place === "learn" || place === "lesson") {
+      show(place);
+    } else {
+      show("home");
+    }
+    restoring = false;
+  }
+
   function show(name, keepFocus) {
     if (name !== screenNow && typeof stopSpeaking === "function") { stopSpeaking(); }
     if (name !== screenNow && typeof stopReading === "function") { stopReading(); }
     screenNow = name;
+    if (historyPlace(name) === "round") { lastRoundScreen = name; }
+    remember(name);
     Object.keys(screens).forEach(function (key) {
       screens[key].hidden = key !== name;
     });
@@ -323,8 +365,7 @@
 
   /* ---------- Which messages to practice ---------- */
 
-  // A fresh mix of 6 scams and 6 safe messages from everything, used once
-  // someone has already seen both sets.
+  // Puts a list in a random order (Fisher-Yates shuffle).
   function shuffle(list) {
     var a = list.slice();
     for (var i = a.length - 1; i > 0; i--) {
@@ -466,14 +507,14 @@
 
   function startRound(newMode) {
     stopSpeaking();
-    rounds = newMode === mode ? rounds + 1 : 0;
     mode = newMode;
-    if (mode === "round2") { scenarios = textSets[1]; }
+    // Every round is shuffled, so the order never gives away an answer.
+    if (mode === "round2") { scenarios = shuffle(textSets[1]); }
     else if (mode === "textmix") { scenarios = textMix(); }
-    else if (mode === "email") { scenarios = rounds ? shuffle(emailSet) : emailSet; }
-    else if (mode === "call") { scenarios = rounds ? shuffle(callSet) : callSet; }
+    else if (mode === "email") { scenarios = shuffle(emailSet); }
+    else if (mode === "call") { scenarios = shuffle(callSet); }
     else if (mode === "mix") { scenarios = allMix(); }
-    else { scenarios = textSets[0]; }
+    else { scenarios = shuffle(textSets[0]); }
     current = 0;
     answers = [];
     showPractice();
@@ -1344,6 +1385,11 @@
     Array.prototype.forEach.call(document.querySelectorAll("[data-go]"), function (btn) {
       btn.addEventListener("click", function () { show(btn.getAttribute("data-go")); });
     });
+    // The browser's back and forward buttons move between places in the app.
+    if (!studyMode) {
+      try { history.replaceState({ place: "home" }, ""); } catch (e) { /* fine */ }
+      window.addEventListener("popstate", onHistory);
+    }
     // The Practice and Learn tabs under the header.
     Array.prototype.forEach.call(document.querySelectorAll(".tab-btn"), function (tab) {
       tab.addEventListener("click", function () { show(tab.getAttribute("data-tab")); });

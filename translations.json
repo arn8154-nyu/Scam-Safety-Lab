@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 10,
   "note": "Words for the app's buttons, instructions, and feedback. Practice messages, emails, and calls stay in English on purpose. Spanish and Bengali need review by a native speaker.",
   "en": {
     "langName": "English",
@@ -66,12 +66,12 @@
     "sign2Text": "Real companies usually tell you to use their app or a phone number you already have. A link or phone number in a surprise text or email is a red flag.",
     "sign3Title": "You didn't sign up for it.",
     "sign3Text": "Did you ask this company to contact you? For example, the U.S. Postal Service only texts about a package if you signed up for updates with a tracking number. Ordering things online doesn't make a delivery text real.",
-    "sign4Title": "It asks for money, gift cards, passwords, codes, or secrecy.",
-    "sign4Text": "Real banks, companies, and family members don't ask for gift cards. Your bank won't ask for your password or a code by text, email, or phone.",
+    "sign4Title": "It asks for gift cards, crypto, wire transfers, codes, or secrecy.",
+    "sign4Text": "Scammers ask you to pay with gift cards, cryptocurrency, a wire transfer, or a payment app like Zelle, because that money is hard to get back. Real companies and government offices don't demand these. Your bank won't ask for your password or a code by text, email, or phone.",
     "checkTitle": "The safe way to check",
     "checkText": "Don't tap the link, don't reply, and don't stay on the phone. Hang up or close it, then contact the company or person yourself, using an app, website, or phone number you already trust. Caller ID and email names can be faked.",
     "realTitle": "Real messages exist too",
-    "realText": "Appointment reminders, pharmacy notices, and bank statements are often real, whether they come by text, email, or phone. They usually don't rush you, don't ask for anything risky, and point you to a number or app you already have. Some messages also come with a Situation note. Read it first: it tells you what you already know, like an appointment you booked.",
+    "realText": "Appointment reminders, pharmacy notices, and bank statements are often real, whether they come by text, email, or phone. They usually don't rush you, don't ask for anything risky, and point you to a number or app you already have. Some messages also come with a Situation note. Read it first: it tells you what you already know, like an appointment you booked or a bank you use. A scam can match your situation too, so still check what the message asks you to do.",
     "lessonStart": "I'm ready. Start practicing.",
     "reviewSigns": "Review the 4 warning signs",
     "learnTitle": "Learn more and get help",
@@ -223,7 +223,11 @@
     "learnReadyTitle": "Ready to practice?",
     "learnReadyText": "Try what you learned with made-up texts, emails, and phone calls. Nothing you tap can hurt you.",
     "learnReadyBtn": "Go to Practice",
-    "learnSources": "Sources: Federal Trade Commission (FTC), Medicare.gov, and AARP."
+    "learnSources": "Sources: Federal Trade Commission (FTC), Medicare.gov, and AARP.",
+    "type7Title": "Investment and crypto offers",
+    "type7Text": "Someone you met online or by text promises big, safe returns, often in cryptocurrency, and shows you a website where your money seems to grow. When you try to take it out, there are fees or excuses. Real investments never guarantee a profit. Talk to someone you trust before you invest.",
+    "type8Title": "Romance scams",
+    "type8Text": "Someone you met online, often on social media or a dating site, builds a close relationship over weeks but never meets you in person. Then they need money for an emergency, a trip, or an investment. Never send money to someone you haven't met in person."
   },
   "es": {
     "langName": "Español",
@@ -290,12 +294,12 @@
     "sign2Text": "Las empresas reales suelen pedirle que use su aplicación o un número de teléfono que usted ya tiene. Un enlace o un número en un mensaje o correo inesperado es una señal de alerta.",
     "sign3Title": "Usted no lo pidió.",
     "sign3Text": "¿Le pidió a esta empresa que se comunicara con usted? Por ejemplo, el Servicio Postal de EE. UU. solo envía mensajes sobre un paquete si usted se inscribió con un número de seguimiento. Comprar cosas por internet no hace que un mensaje de entrega sea real.",
-    "sign4Title": "Pide dinero, tarjetas de regalo, contraseñas, códigos o secretos.",
-    "sign4Text": "Los bancos, las empresas y los familiares reales no piden tarjetas de regalo. Su banco no le pedirá su contraseña ni un código por mensaje, correo ni teléfono.",
+    "sign4Title": "Le pide tarjetas de regalo, criptomonedas, transferencias, códigos o secretos.",
+    "sign4Text": "Los estafadores le piden pagar con tarjetas de regalo, criptomonedas, una transferencia o una aplicación de pago como Zelle, porque es difícil recuperar ese dinero. Las empresas reales y las oficinas del gobierno no exigen estos pagos. Su banco no le pedirá su contraseña ni un código por mensaje, correo ni teléfono.",
     "checkTitle": "La forma segura de comprobarlo",
     "checkText": "No toque el enlace, no responda y no siga en la llamada. Cuelgue o ciérrelo, y luego comuníquese usted mismo con la empresa o la persona, usando una aplicación, un sitio web o un número de teléfono en el que ya confía. El identificador de llamadas y los nombres en los correos se pueden falsificar.",
     "realTitle": "También existen mensajes reales",
-    "realText": "Los recordatorios de citas, los avisos de la farmacia y los estados de cuenta del banco suelen ser reales, ya lleguen por mensaje, correo o teléfono. Normalmente no le apuran, no piden nada riesgoso y le indican un número o una aplicación que usted ya tiene. Algunos mensajes también traen una nota de «Situación». Léala primero: le dice lo que usted ya sabe, como una cita que usted hizo.",
+    "realText": "Los recordatorios de citas, los avisos de la farmacia y los estados de cuenta del banco suelen ser reales, ya lleguen por mensaje, correo o teléfono. Normalmente no le apuran, no piden nada riesgoso y le indican un número o una aplicación que usted ya tiene. Algunos mensajes también traen una nota de «Situación». Léala primero: le dice lo que usted ya sabe, como una cita que usted hizo o el banco que usa. Una estafa también puede coincidir con su situación, así que revise igual lo que el mensaje le pide hacer.",
     "lessonStart": "Estoy listo. Empezar a practicar.",
     "reviewSigns": "Repasar las 4 señales de alerta",
     "learnTitle": "Aprenda más y busque ayuda",
@@ -447,7 +451,11 @@
     "learnReadyTitle": "¿Listo para practicar?",
     "learnReadyText": "Practique lo que aprendió con mensajes de texto, correos y llamadas inventados. Nada de lo que toque le puede hacer daño.",
     "learnReadyBtn": "Ir a Practicar",
-    "learnSources": "Fuentes: Comisión Federal de Comercio (FTC), Medicare.gov y AARP."
+    "learnSources": "Fuentes: Comisión Federal de Comercio (FTC), Medicare.gov y AARP.",
+    "type7Title": "Ofertas de inversión y criptomonedas",
+    "type7Text": "Alguien que conoció por internet o por mensaje le promete ganancias grandes y seguras, muchas veces con criptomonedas, y le muestra un sitio web donde su dinero parece crecer. Cuando intenta sacarlo, aparecen cargos o excusas. Las inversiones reales nunca garantizan ganancias. Hable con alguien de confianza antes de invertir.",
+    "type8Title": "Estafas románticas",
+    "type8Text": "Alguien que conoció por internet, muchas veces en redes sociales o en un sitio de citas, crea una relación cercana durante semanas, pero nunca se encuentra con usted en persona. Luego necesita dinero para una emergencia, un viaje o una inversión. Nunca le envíe dinero a alguien que no conoce en persona."
   },
   "bn": {
     "langName": "বাংলা",
@@ -514,12 +522,12 @@
     "sign2Text": "আসল প্রতিষ্ঠান সাধারণত তাদের অ্যাপ বা আপনার কাছে আগে থেকে থাকা ফোন নম্বর ব্যবহার করতে বলে। হঠাৎ আসা মেসেজ বা ইমেইলে লিংক বা ফোন নম্বর থাকা একটি বিপদ সংকেত।",
     "sign3Title": "আপনি এটি চাননি।",
     "sign3Text": "আপনি কি এই প্রতিষ্ঠানকে আপনার সাথে যোগাযোগ করতে বলেছিলেন? যেমন, যুক্তরাষ্ট্রের পোস্টাল সার্ভিস তখনই পার্সেল নিয়ে মেসেজ পাঠায়, যখন আপনি ট্র্যাকিং নম্বর দিয়ে আপডেটের জন্য সাইন আপ করেছেন। অনলাইনে জিনিস কিনলেই ডেলিভারির মেসেজ আসল হয়ে যায় না।",
-    "sign4Title": "এটি টাকা, গিফট কার্ড, পাসওয়ার্ড, কোড বা গোপনীয়তা চায়।",
-    "sign4Text": "আসল ব্যাংক, প্রতিষ্ঠান বা পরিবারের মানুষ গিফট কার্ড চায় না। আপনার ব্যাংক টেক্সট মেসেজ, ইমেইল বা ফোনে আপনার পাসওয়ার্ড বা কোড চাইবে না।",
+    "sign4Title": "এটি গিফট কার্ড, ক্রিপ্টো, ওয়্যার ট্রান্সফার, কোড বা গোপনীয়তা চায়।",
+    "sign4Text": "প্রতারকেরা গিফট কার্ড, ক্রিপ্টোকারেন্সি, ওয়্যার ট্রান্সফার বা Zelle-এর মতো পেমেন্ট অ্যাপে টাকা চায়, কারণ এভাবে পাঠানো টাকা ফেরত পাওয়া কঠিন। আসল প্রতিষ্ঠান বা সরকারি অফিস এভাবে টাকা দাবি করে না। আপনার ব্যাংক টেক্সট মেসেজ, ইমেইল বা ফোনে আপনার পাসওয়ার্ড বা কোড চাইবে না।",
     "checkTitle": "নিরাপদে যাচাই করার উপায়",
     "checkText": "লিংকে চাপ দেবেন না, উত্তর দেবেন না, ফোনেও থাকবেন না। ফোন রেখে দিন বা মেসেজটি বন্ধ করুন, তারপর আগে থেকেই বিশ্বাস করেন এমন অ্যাপ, ওয়েবসাইট বা ফোন নম্বর ব্যবহার করে নিজেই প্রতিষ্ঠান বা মানুষটির সাথে যোগাযোগ করুন। কলার আইডি আর ইমেইলের নাম নকল করা যায়।",
     "realTitle": "আসল মেসেজও আসে",
-    "realText": "অ্যাপয়েন্টমেন্টের রিমাইন্ডার, ফার্মেসির নোটিশ বা ব্যাংকের স্টেটমেন্ট প্রায়ই আসল হয়, তা টেক্সট মেসেজ, ইমেইল বা ফোন যেভাবেই আসুক। এগুলো সাধারণত তাড়াহুড়া করায় না, ঝুঁকিপূর্ণ কিছু চায় না, এবং আপনার কাছে আগে থেকে থাকা নম্বর বা অ্যাপ ব্যবহার করতে বলে। কিছু মেসেজের সাথে একটি “পরিস্থিতি” নোটও থাকে। আগে সেটি পড়ুন: এতে বলা থাকে আপনি আগে থেকে কী জানেন, যেমন আপনার বুক করা কোনো অ্যাপয়েন্টমেন্ট।",
+    "realText": "অ্যাপয়েন্টমেন্টের রিমাইন্ডার, ফার্মেসির নোটিশ বা ব্যাংকের স্টেটমেন্ট প্রায়ই আসল হয়, তা টেক্সট মেসেজ, ইমেইল বা ফোন যেভাবেই আসুক। এগুলো সাধারণত তাড়াহুড়া করায় না, ঝুঁকিপূর্ণ কিছু চায় না, এবং আপনার কাছে আগে থেকে থাকা নম্বর বা অ্যাপ ব্যবহার করতে বলে। কিছু মেসেজের সাথে একটি “পরিস্থিতি” নোটও থাকে। আগে সেটি পড়ুন: এতে বলা থাকে আপনি আগে থেকে কী জানেন, যেমন আপনার বুক করা কোনো অ্যাপয়েন্টমেন্ট বা আপনি যে ব্যাংক ব্যবহার করেন। প্রতারণার মেসেজও আপনার পরিস্থিতির সাথে মিলতে পারে, তাই মেসেজটি আপনাকে কী করতে বলছে তা অবশ্যই যাচাই করুন।",
     "lessonStart": "আমি প্রস্তুত। অনুশীলন শুরু করুন।",
     "reviewSigns": "সতর্কতার ৪টি লক্ষণ আবার দেখুন",
     "learnTitle": "আরও জানুন ও সাহায্য নিন",
@@ -671,6 +679,10 @@
     "learnReadyTitle": "অনুশীলনের জন্য প্রস্তুত?",
     "learnReadyText": "বানানো টেক্সট মেসেজ, ইমেইল আর ফোনকল দিয়ে যা শিখলেন তা চেষ্টা করুন। এখানে কিছুতে চাপ দিলে আপনার কোনো ক্ষতি হবে না।",
     "learnReadyBtn": "অনুশীলনে যান",
-    "learnSources": "সূত্র: ফেডারেল ট্রেড কমিশন (FTC), Medicare.gov ও AARP।"
+    "learnSources": "সূত্র: ফেডারেল ট্রেড কমিশন (FTC), Medicare.gov ও AARP।",
+    "type7Title": "বিনিয়োগ ও ক্রিপ্টোর প্রস্তাব",
+    "type7Text": "অনলাইনে বা মেসেজে পরিচয় হওয়া কেউ বড় ও নিশ্চিত লাভের প্রতিশ্রুতি দেয়, প্রায়ই ক্রিপ্টোকারেন্সিতে, এবং একটি ওয়েবসাইট দেখায় যেখানে আপনার টাকা বাড়ছে বলে মনে হয়। টাকা তুলতে গেলে নানা ফি বা অজুহাত আসে। আসল বিনিয়োগে কখনও লাভের নিশ্চয়তা থাকে না। বিনিয়োগের আগে বিশ্বাস করেন এমন কারও সাথে কথা বলুন।",
+    "type8Title": "প্রেমের ভান করে প্রতারণা",
+    "type8Text": "অনলাইনে, প্রায়ই সোশ্যাল মিডিয়া বা ডেটিং সাইটে পরিচয় হওয়া কেউ সপ্তাহের পর সপ্তাহ ধরে ঘনিষ্ঠ সম্পর্ক গড়ে তোলে, কিন্তু কখনও সামনাসামনি দেখা করে না। তারপর জরুরি অবস্থা, ভ্রমণ বা বিনিয়োগের জন্য তার টাকা দরকার হয়। যার সাথে সামনাসামনি দেখা হয়নি, তাকে কখনও টাকা পাঠাবেন না।"
   }
 }

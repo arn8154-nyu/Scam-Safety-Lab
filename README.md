@@ -4,11 +4,21 @@ I built this free web app so older adults can practice spotting scam texts, emai
 
 This is my senior project for the Thesis course at NYU School of Professional Studies, Fall 2026. I got the idea from watching my parents struggle with technology, and I wanted to make something they could use on their own.
 
-## Latest update: a Learn tab
+## Latest update: harder to guess, closer to real scams, and a working back button
+
+When I reviewed the practice messages, I found patterns that could give away the answer without reading the message. Almost every real message had a Situation note and almost no scam did, every scam text came from an unknown number, and the first round always showed the messages in the same order. Someone could score well by spotting those patterns instead of learning to check a message.
+
+So I changed four things. Situation notes now appear on scams too, like "You ordered a gift online a few days ago" before a fake delivery text, because real scams often match something in your life. Those scams have a new warning sign that explains why being a customer or expecting a package doesn't make a message real. I took the note off three real messages that make sense without it. Two scam texts now show a company name or an email address as the sender, with a sign explaining that a sender name can be faked, and two real texts come from ordinary phone numbers. Every practice round is now shuffled. The lesson also reminds people that a scam can match their situation, so they should still check what the message asks them to do.
+
+I also fixed three other things from my review. The browser's back button now moves back one step inside the app (Learn, home, the lesson, or the practice round) instead of leaving the site, and it never reopens a message you already answered. Three real messages used "There's no link" as a reason they were safe, which isn't true in real life, since real delivery and bank texts often include links. They now teach that you don't need the link because you can open the app yourself. The fourth warning sign now names the payment methods scammers ask for: gift cards, cryptocurrency, wire transfers, and payment apps like Zelle. And the Learn page has two new cards, for investment and crypto offers and for romance scams, since the FBI reports these cause some of the biggest losses for people over 60.
+
+I did not change the quiz messages in `quiz.json`, so the results from my five tester sessions can still be compared with any future sessions. The new Spanish and Bengali text needs a review by native speakers.
+
+## Earlier update: a Learn tab
 
 The app now has two tabs at the top: Practice and Learn. Practice holds everything I built before. Learn is a page where people can read about scams at their own pace without having to practice first. When my mom first tried the app, she asked how she could learn more and how to recognize a scam she had never seen before, so I wanted a place for that.
 
-The Learn page covers six common scams (bank alerts, fake deliveries, Medicare, tech support, family emergency calls, and fake bills), the four warning signs, how to check if a message is real using contact information you already trust, what to do if you already clicked, replied, or paid, and where to report a scam and get help. The section on checking a message also reminds people that many messages are real, so the goal is to check, not to distrust everything.
+The Learn page covers eight common scams (bank alerts, fake deliveries, Medicare, tech support, family emergency calls, fake bills, investment and crypto offers, and romance scams), the four warning signs, how to check if a message is real using contact information you already trust, what to do if you already clicked, replied, or paid, and where to report a scam and get help. The section on checking a message also reminds people that many messages are real, so the goal is to check, not to distrust everything.
 
 Like the rest of the app, the Learn page works in English, Spanish, and Bengali, and the links go to the Spanish FTC pages when Spanish is chosen. Each section has a button that reads it aloud in the chosen language with the device's own voice. That button only shows up when the device has a voice for that language, so Bengali text is never read by an English voice. The home page also has a link to the Learn page for people who are new to this. The tabs are hidden in tester mode, so testers stay inside their session.
 
