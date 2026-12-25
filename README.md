@@ -12,7 +12,7 @@ If the choice is risky or there is a better one, the feedback says so first, in 
 
 I also rewrote parts of 21 practice messages. Some gave away the answer without reading them, because most scam texts came from a (555) number and most real ones didn't. Others taught people to trust something a scammer can fake, like a saved name, a familiar voice, or an email address. The real Chase call used to ask people to press a button, and now it asks them to hang up and call the number on their card. The quiz messages in `quiz.json` are unchanged, but practice is different now, so sessions from before and after this update shouldn't be treated as the same test.
 
-No fluent speaker has reviewed the new Spanish, Bengali, and Chinese text yet.
+No fluent speaker has reviewed the new Spanish, Bengali, and Chinese text yet. The app now says so in all three languages, and points people to the English if something is unclear.
 
 ## Earlier update: more reliable
 
