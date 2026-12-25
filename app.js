@@ -9,11 +9,11 @@
    Scenarios live in scenarios.json and the app's words live in
    translations.json, both separate from this code, so messages and
    translations can be changed without touching the app.
-   Language: instructions and feedback can be shown in English, Spanish, or
-   Bengali. The practice messages themselves always stay in English, the way
-   they would arrive on a real phone. People reading in Spanish or Bengali
-   can choose to see a translation of the message underneath the English,
-   but it never replaces the English text.
+   Language: instructions and feedback can be shown in English, Spanish,
+   Bengali, or Simplified Chinese. The practice messages themselves always
+   stay in English, the way they would arrive on a real phone. People
+   reading in another language can choose to see a translation of the
+   message underneath the English, but it never replaces the English text.
    Security note: every piece of text from the data files is placed on the
    page with textContent, never innerHTML, so nothing in them can run as code.
    Nothing the user chooses is stored or sent anywhere. The only things saved
@@ -158,7 +158,21 @@
     restoring = false;
   }
 
+  /* Double taps. When a tap changes the screen or the question, a second
+     quick tap would land on whatever appears next, and in a quiz it would
+     answer a message the person hasn't read. Taps inside the page are
+     ignored for a moment after each change. */
+  var SETTLE_MS = 600;
+  var lastShown = -Infinity;
+
+  function ignoreExtraTaps(event) {
+    if (performance.now() - lastShown >= SETTLE_MS) { return; }
+    event.preventDefault();
+    event.stopPropagation();
+  }
+
   function show(name, keepFocus) {
+    lastShown = performance.now();
     if (name !== screenNow && typeof stopSpeaking === "function") { stopSpeaking(); }
     if (name !== screenNow && typeof stopReading === "function") { stopReading(); }
     screenNow = name;
@@ -209,6 +223,8 @@
   }
 
   function setLanguage(code, remember) {
+    // The words didn't load, so only the English already in the page exists.
+    if (loadFailed && !words) { return; }
     lang = LANGS.indexOf(code) !== -1 ? code : "en";
     // Tells screen readers and the browser which language the page is in.
     document.documentElement.lang = HTML_LANG[lang];
@@ -553,6 +569,7 @@
   // the listener's own words. A second voice is read a little lower so the
   // two people on the call sound different.
   var speaking = false;
+  var speakToken = 0;      // ignores "ended" events from speech that was stopped
   function canSpeak() {
     return typeof window.speechSynthesis !== "undefined" &&
       typeof window.SpeechSynthesisUtterance !== "undefined";
@@ -567,6 +584,7 @@
   }
 
   function stopSpeaking() {
+    speakToken += 1;
     if (speaking && canSpeak()) { window.speechSynthesis.cancel(); }
     speaking = false;
     redrawListen();
@@ -575,6 +593,8 @@
   function speakCall(scenario) {
     if (!canSpeak()) { return; }
     window.speechSynthesis.cancel();
+    speakToken += 1;
+    var token = speakToken;
     var voice = englishVoice();
     var lines = callLines(scenario.message).filter(function (line) {
       return !/^you$/i.test(line.label.trim());
@@ -588,7 +608,11 @@
       u.pitch = speakers.indexOf(line.label) === 1 ? 0.75 : 1;
       u.rate = /recorded/i.test(line.label) ? 0.9 : 0.95;
       if (index === lines.length - 1) {
-        u.onend = function () { speaking = false; redrawListen(); };
+        u.onend = function () {
+          if (token !== speakToken) { return; }
+          speaking = false;
+          redrawListen();
+        };
         u.onerror = u.onend;
       }
       window.speechSynthesis.speak(u);
@@ -1266,7 +1290,7 @@
   }
 
   function beginStudy() {
-    if (!quizSets.pre.length || !quizSets.post.length) {
+    if (!words || !quizSets.pre.length || !quizSets.post.length) {
       $("saved-status").textContent = "The quiz messages didn't load. Check the internet connection and refresh.";
       return;
     }
@@ -1316,12 +1340,13 @@
   function loadData() {
     var status = $("load-status");
     // Words load first so the page switches language as early as possible.
+    // Practice can't run without them (the questions, results, and buttons
+    // would be blank), so if either file fails the choices stay disabled.
     getJSON(WORDS_URL)
       .then(function (data) {
         words = data;
         applyWords();
       })
-      .catch(function () { words = null; /* English already in the page */ })
       .then(function () { return getJSON(DATA_URL); })
       .then(function (data) {
         sets = (data && data.sets) || [];
@@ -1334,12 +1359,6 @@
         if (!textSets.length || !textSets[0].length) { throw new Error("No scenarios"); }
         scenarios = textSets[0];
         applyWords();
-        if (!words) {
-          $("count-text").textContent = textSets[0].length + " messages";
-          $("count-email").textContent = emailSet.length + " emails";
-          $("count-call").textContent = callSet.length + " calls";
-          $("count-mix").textContent = (MIX_EACH * 3) + " texts, emails, and calls";
-        }
         Array.prototype.forEach.call(document.querySelectorAll("[data-kind]"), function (btn) {
           var k = btn.getAttribute("data-kind");
           var empty = (k === "email" && !emailSet.length) || (k === "call" && !callSet.length) ||
@@ -1350,6 +1369,14 @@
       })
       .catch(function () {
         loadFailed = true;
+        if (!words) {
+          // The page is showing its built-in English text.
+          lang = "en";
+          document.documentElement.lang = "en";
+          Array.prototype.forEach.call(document.querySelectorAll(".lang-btn"), function (btn) {
+            btn.setAttribute("aria-pressed", String(btn.getAttribute("data-lang") === "en"));
+          });
+        }
         status.textContent = words ? t("loadError") :
           "The practice messages didn't load. Check your internet connection, then refresh the page.";
       });
@@ -1359,6 +1386,7 @@
 
   function init() {
     loadTextSize();
+    document.querySelector("main").addEventListener("click", ignoreExtraTaps, true);
     lang = startingLanguage();
     document.documentElement.lang = HTML_LANG[lang];
     Array.prototype.forEach.call(document.querySelectorAll(".lang-btn"), function (btn) {
