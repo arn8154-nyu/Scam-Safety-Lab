@@ -47,6 +47,26 @@ test("every message is fully translated", () => {
   }
 });
 
+test("next steps have three choices, one good answer or more, and full translations", () => {
+  const asked = practice.filter((m) => m.nextSteps);
+  for (const m of asked) {
+    assert.equal(m.nextSteps.length, 3, m.id);
+    const results = m.nextSteps.map((step) => step.result);
+    assert.ok(results.every((r) => ["good", "weak", "risky"].includes(r)), m.id);
+    assert.ok(results.includes("good") && results.some((r) => r !== "good"), m.id);
+    const versions = [m.nextSteps, ...OTHER_LANGUAGES.map((code) => m.translations[code].nextSteps)];
+    for (const steps of versions) {
+      assert.equal(steps?.length, 3, m.id);
+      assert.ok(steps.every((step) => step.label && step.note), m.id);
+    }
+  }
+  assert.equal(asked.filter((m) => m.isScam).length * 2, asked.length, "half scams, half safe");
+  for (const set of practiceSets) {
+    const share = set.items.filter((m) => m.nextSteps).length / set.items.length;
+    assert.ok(share >= 0.25 && share <= 0.5, `${set.id} asks on ${share} of its messages`);
+  }
+});
+
 test("interface text matches across languages, including {placeholders}", () => {
   for (const code of OTHER_LANGUAGES) {
     assert.deepEqual(Object.keys(words[code]).sort(), Object.keys(words.en).sort(), code);

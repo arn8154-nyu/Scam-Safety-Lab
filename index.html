@@ -260,6 +260,30 @@
       </div>
     </section>
 
+    <!-- What would you do next? Asked on some messages, before the feedback -->
+    <section id="screen-step" class="screen" aria-labelledby="step-title" hidden>
+      <div class="progress-row">
+        <button type="button" class="link-btn" data-go="home">
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+          <span data-i18n="home">Home</span>
+        </button>
+        <p class="progress-label" id="step-count">Message 1 of 6</p>
+      </div>
+      <div class="split">
+        <div class="split-main">
+          <h2 id="step-title" tabindex="-1" data-i18n="nextStepTitle">What would you do next?</h2>
+          <p id="step-choice">You chose: Seems suspicious</p>
+          <div class="choice-list" id="step-list"></div>
+        </div>
+        <div class="split-side">
+          <div class="context" id="step-context" hidden></div>
+          <div class="message-card" id="step-message"></div>
+          <div class="listen" id="step-listen" hidden></div>
+          <div class="translate" id="step-translate" hidden></div>
+        </div>
+      </div>
+    </section>
+
     <!-- Feedback -->
     <section id="screen-feedback" class="screen" aria-labelledby="feedback-title" hidden>
       <div class="progress-row">
@@ -276,6 +300,16 @@
           <h2 id="feedback-title" tabindex="-1">Good catch. This is a scam.</h2>
           <p id="feedback-choice">You chose: Seems suspicious</p>
           <p id="feedback-note" class="result-note"></p>
+        </div>
+      </div>
+      <div class="result" id="step-result" hidden>
+        <svg class="result-icon result-icon-right" aria-hidden="true" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6"/></svg>
+        <svg class="result-icon result-icon-wrong" aria-hidden="true" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 11v6"/><path d="M12 7.5h.01"/></svg>
+        <div class="result-text">
+          <h2 id="step-result-title" tabindex="-1">Your next step is a good one.</h2>
+          <p id="step-result-choice"></p>
+          <p id="step-result-note"></p>
+          <p id="step-better"><strong data-i18n="doInstead">Do this instead:</strong> <span id="step-better-text"></span></p>
         </div>
       </div>
       <div class="split">
@@ -317,11 +351,19 @@
               <p><span data-i18n="safeRecognized">Safe ones you recognized:</span> <strong id="score-safe">0 of 3</strong></p>
               <div class="bar" aria-hidden="true"><div class="bar-fill" id="bar-safe"></div></div>
             </div>
+            <div class="score-row" id="score-step-row" hidden>
+              <p><span data-i18n="goodSteps">Good next steps:</span> <strong id="score-step">0 of 0</strong></p>
+              <div class="bar" aria-hidden="true"><div class="bar-fill" id="bar-step"></div></div>
+            </div>
           </div>
           <div class="tip">
             <h2 data-i18n="rememberTitle">One thing to remember</h2>
             <p data-i18n="rememberText">If a message or call rushes you, asks you to tap a link, or asks for money or a code, stop. Contact the company yourself, using a number or website you already trust.</p>
           </div>
+        </div>
+        <div class="tip" id="steps-review" hidden>
+          <h2 data-i18n="stepsReviewTitle">Next steps to remember</h2>
+          <ul id="steps-list" class="steps-list"></ul>
         </div>
         <section class="learn" aria-labelledby="learn-title">
           <h2 id="learn-title" data-i18n="learnTitle">Learn more and get help</h2>

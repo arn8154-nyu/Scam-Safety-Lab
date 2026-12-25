@@ -47,9 +47,10 @@
   var words = null;        // everything in translations.json
   var lang = "en";
   var current = 0;
-  var answers = [];        // one entry per message: { isScam, correct }
+  var answers = [];        // one entry per message: { isScam, correct, step }
+  var stepOrder = [];      // the shuffled next steps for the current message
   var lastChoice = null;   // the choice on the feedback screen, so it can be redrawn
-  var translationOpen = { practice: false, feedback: false, quiz: false };
+  var translationOpen = { practice: false, step: false, feedback: false, quiz: false };
   var screenNow = "home";
   var loadFailed = false;
 
@@ -88,6 +89,18 @@
     return { signs: scenario.signs, tip: scenario.tip };
   }
 
+  // One next step ({ label, note }) in the current language.
+  function stepWords(scenario, index) {
+    var tr = scenario.translations && scenario.translations[lang];
+    if (lang !== "en" && tr && tr.nextSteps) { return tr.nextSteps[index]; }
+    return scenario.nextSteps[index];
+  }
+
+  // The step to suggest when someone picks a worse one.
+  function bestStep(scenario) {
+    return scenario.nextSteps.findIndex(function (s) { return s.result === "good"; });
+  }
+
   /* ---------- Screens ---------- */
 
   var screens = {
@@ -95,6 +108,7 @@
     learn: $("screen-learn"),
     lesson: $("screen-lesson"),
     practice: $("screen-practice"),
+    step: $("screen-step"),
     feedback: $("screen-feedback"),
     done: $("screen-done"),
     studyStart: $("screen-study-start"),
@@ -108,6 +122,7 @@
     learn: "learn-page-title",
     lesson: "lesson-title",
     practice: "practice-title",
+    step: "step-title",
     feedback: "feedback-title",
     done: "done-title",
     studyStart: "study-start-title",
@@ -119,14 +134,14 @@
 
   /* The browser's back button. Each main place in the app gets its own
      history entry: home, Learn, the lesson, and the practice round as a
-     whole (practice, feedback, and results). Back moves one place back
+     whole (practice, next step, feedback, and results). Back moves one place back
      inside the app instead of leaving it, and never reopens a message that
      was already answered. Tester sessions are left out on purpose. */
   var restoring = false;     // true while showing a screen because of Back or Forward
-  var lastRoundScreen = "";  // "practice", "feedback", or "done"
+  var lastRoundScreen = "";  // "practice", "step", "feedback", or "done"
 
   function historyPlace(name) {
-    if (name === "practice" || name === "feedback" || name === "done") { return "round"; }
+    if (["practice", "step", "feedback", "done"].indexOf(name) !== -1) { return "round"; }
     if (name === "home" || name === "learn" || name === "lesson") { return name; }
     return "";
   }
@@ -147,6 +162,7 @@
     restoring = true;
     if (place === "round" && lastRoundScreen && scenarios.length) {
       if (lastRoundScreen === "practice") { drawPractice(); }
+      if (lastRoundScreen === "step") { drawStep(); }
       if (lastRoundScreen === "feedback") { drawFeedback(); }
       if (lastRoundScreen === "done") { drawDone(); }
       show(lastRoundScreen);
@@ -258,6 +274,7 @@
     if (loadFailed) { $("load-status").textContent = t("loadError"); }
 
     if (screenNow === "practice") { drawPractice(); }
+    if (screenNow === "step") { drawStep(); }
     if (screenNow === "feedback") { drawFeedback(); }
     if (screenNow === "done") { drawDone(); }
     if (screenNow === "rate") { drawRate(); }
@@ -686,9 +703,74 @@
     var correct = saidScam === scenario.isScam;
     answers.push({ isScam: scenario.isScam, correct: correct });
     lastChoice = choice;
+    if (scenario.nextSteps) { showStep(); } else { showFeedback(); }
+  }
+
+  /* ---------- "What would you do next?" ---------- */
+
+  // Only some messages ask this, so it stays a real decision and not a
+  // routine. It comes before the feedback, so it can't give the answer away.
+  function drawStep() {
+    var scenario = scenarios[current];
+    $("step-count").textContent = countLabel(current);
+    $("step-choice").textContent = choiceText();
+    var list = $("step-list");
+    list.textContent = "";
+    stepOrder.forEach(function (index) {
+      var btn = el("button", "btn btn-choice", stepWords(scenario, index).label);
+      btn.type = "button";
+      btn.addEventListener("click", function () { chooseStep(index); });
+      list.appendChild(btn);
+    });
+    drawContext(scenario, "step-context");
+    fillMessage($("step-message"), scenario);
+    drawListen("step-listen", scenario);
+    drawTranslation("step-translate", "step", scenario);
+  }
+
+  function showStep() {
+    stepOrder = shuffle(scenarios[current].nextSteps.map(function (s, i) { return i; }));
+    translationOpen.step = false;
+    drawStep();
+    show("step");
+  }
+
+  function chooseStep(index) {
+    stopSpeaking();
+    answers[current].step = index;
+    showFeedback();
+  }
+
+  function choiceText() {
+    return t("youChose", { choice: t(lastChoice === "suspicious" ? "seemsSuspicious" : "looksSafe") });
+  }
+
+  function showFeedback() {
     translationOpen.feedback = false;
     drawFeedback();
     show("feedback");
+  }
+
+  var STEP_TITLES = { good: "stepGoodTitle", weak: "stepWeakTitle", risky: "stepRiskyTitle" };
+
+  // The next step gets a result box as large as the one for safe or
+  // suspicious. A poor step matters most, so it goes first and takes focus.
+  function drawStepResult(scenario, chosen) {
+    var box = $("step-result");
+    var asked = chosen !== undefined;
+    var good = asked && scenario.nextSteps[chosen].result === "good";
+    box.hidden = !asked;
+    headings.feedback = asked && !good ? "step-result-title" : "feedback-title";
+    if (!asked) { return; }
+    var step = stepWords(scenario, chosen);
+    box.classList.toggle("is-wrong", !good);
+    $("step-result-title").textContent = t(STEP_TITLES[scenario.nextSteps[chosen].result]);
+    $("step-result-choice").textContent = t("youChose", { choice: step.label });
+    $("step-result-note").textContent = step.note;
+    $("step-better").hidden = good;
+    $("step-better-text").textContent = stepWords(scenario, bestStep(scenario)).label;
+    var verdict = $("result-box");
+    verdict.parentNode.insertBefore(box, good ? verdict.nextSibling : verdict);
   }
 
   /* ---------- Feedback ---------- */
@@ -705,10 +787,9 @@
     $("feedback-count").textContent = countLabel(current);
     $("result-box").classList.toggle("is-wrong", !correct);
     $("feedback-title").textContent = t(key + "Title");
-    $("feedback-choice").textContent = t("youChose", {
-      choice: t(lastChoice === "suspicious" ? "seemsSuspicious" : "looksSafe")
-    });
+    $("feedback-choice").textContent = choiceText();
     $("feedback-note").textContent = t(key + "Note");
+    drawStepResult(scenario, answers[current].step);
     // Point back to the situation, since that is often how you can tell.
     drawContext(scenario, "feedback-context", "contextRecall");
 
@@ -794,6 +875,25 @@
     $("score-safe").textContent = t("ofN", { a: num(safeRight), b: num(safeTotal) });
     $("bar-scam").style.width = (scamTotal ? scamRight / scamTotal * 100 : 0) + "%";
     $("bar-safe").style.width = (safeTotal ? safeRight / safeTotal * 100 : 0) + "%";
+    drawStepScore();
+  }
+
+  // Next steps have their own score. Someone can judge a message correctly
+  // and still do something risky, and one combined number would hide that.
+  function drawStepScore() {
+    var asked = 0, good = 0;
+    var list = $("steps-list");
+    list.textContent = "";
+    answers.forEach(function (a, i) {
+      if (a.step === undefined) { return; }
+      asked += 1;
+      if (scenarios[i].nextSteps[a.step].result === "good") { good += 1; return; }
+      list.appendChild(el("li", "", stepWords(scenarios[i], bestStep(scenarios[i])).label));
+    });
+    $("score-step-row").hidden = !asked;
+    $("score-step").textContent = t("ofN", { a: num(good), b: num(asked) });
+    $("bar-step").style.width = (asked ? good / asked * 100 : 0) + "%";
+    $("steps-review").hidden = good === asked;
   }
 
   /* ---------- Read-aloud on the Learn page ---------- */

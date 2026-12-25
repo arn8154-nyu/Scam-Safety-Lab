@@ -4,7 +4,17 @@ I built this free web app so older adults can practice spotting scam texts, emai
 
 I got the idea from watching my parents struggle with technology, and I wanted to make something they could use on their own. It started as my senior project at NYU School of Professional Studies in Fall 2026. The course is over, and I am now building it further on my own.
 
-## Latest update: more reliable
+## Latest update: what would you do next?
+
+On about one in three practice messages, the app now asks a second question before the feedback: "What would you do next?" You pick from three choices, like opening the store's app, replying, or tapping the link. I added it because spotting a scam is only half of staying safe. Someone who isn't sure about a message is still fine if their next step is a good one.
+
+If the choice is risky or there is a better one, the feedback says so first, in its own box, and tells you what to do instead. Next steps have their own score on the results page, because someone can judge a message correctly and still do something risky. The best answer isn't always to check. Sometimes it's fine to just reply to your daughter, and sometimes there is nothing to do.
+
+I also rewrote parts of 21 practice messages. Some gave away the answer without reading them, because most scam texts came from a (555) number and most real ones didn't. Others taught people to trust something a scammer can fake, like a saved name, a familiar voice, or an email address. The real Chase call used to ask people to press a button, and now it asks them to hang up and call the number on their card. The quiz messages in `quiz.json` are unchanged, but practice is different now, so sessions from before and after this update shouldn't be treated as the same test.
+
+No fluent speaker has reviewed the new Spanish, Bengali, and Chinese text yet.
+
+## Earlier update: more reliable
 
 I fixed three problems. A quick double tap no longer answers two questions at once. If part of the app doesn't load, it now says so instead of opening practice with blank buttons. And the audio for a phone call now stops properly if you stop it and start it again quickly.
 
@@ -111,7 +121,7 @@ I wrote it in plain HTML, CSS, and JavaScript, with no frameworks and no build s
 
 ## Adding a scenario
 
-To add a scenario, add an entry to a set's `scenarios` list in `scenarios.json`. It needs an `id`, a `channel` (`text`, `email`, or `call`), `isScam` (true or false), a `category`, `sender`, `time`, `message`, three `signs` (each with a `title` and `detail`), a `tip`, an optional `context` (the situation the person is in), and a `translations` section with `es`, `bn`, and `zh` versions of the message, signs, tip, and context. Emails also need a `senderAddress` and `subject`. Calls are written with one speaker per paragraph, each starting with a label like `Caller:` or `You:`. The people, phone numbers, and scam websites are all made up. Real company names are only there to show what real and fake messages from them look like.
+To add a scenario, add an entry to a set's `scenarios` list in `scenarios.json`. It needs an `id`, a `channel` (`text`, `email`, or `call`), `isScam` (true or false), a `category`, `sender`, `time`, `message`, three `signs` (each with a `title` and `detail`), a `tip`, an optional `context` (the situation the person is in), optional `nextSteps` (three choices, each with a `label`, a `note`, and a `result` of `good`, `weak`, or `risky`), and a `translations` section with `es`, `bn`, and `zh` versions of the message, signs, tip, context, and next steps. Emails also need a `senderAddress` and `subject`. Calls are written with one speaker per paragraph, each starting with a label like `Caller:` or `You:`. The people, phone numbers, and scam websites are all made up. Real company names are only there to show what real and fake messages from them look like.
 
 ## Privacy and security
 

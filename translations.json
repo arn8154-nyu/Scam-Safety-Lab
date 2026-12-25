@@ -228,7 +228,14 @@
     "type7Text": "Someone you met online or by text promises big, safe returns, often in cryptocurrency, and shows you a website where your money seems to grow. When you try to take it out, there are fees or excuses. Real investments never guarantee a profit. Talk to someone you trust before you invest.",
     "type8Title": "Romance scams",
     "type8Text": "Someone you met online, often on social media or a dating site, builds a close relationship over weeks but never meets you in person. Then they need money for an emergency, a trip, or an investment. Never send money to someone you haven't met in person.",
-    "langNote": ""
+    "langNote": "",
+    "nextStepTitle": "What would you do next?",
+    "stepGoodTitle": "Your next step is a good one.",
+    "stepWeakTitle": "There is a better next step.",
+    "stepRiskyTitle": "Your next step is not safe.",
+    "doInstead": "Do this instead:",
+    "goodSteps": "Good next steps:",
+    "stepsReviewTitle": "Next steps to remember"
   },
   "es": {
     "langName": "Español",
@@ -457,7 +464,14 @@
     "type7Text": "Alguien que conoció por internet o por mensaje le promete ganancias grandes y seguras, muchas veces con criptomonedas, y le muestra un sitio web donde su dinero parece crecer. Cuando intenta sacarlo, aparecen cargos o excusas. Las inversiones reales nunca garantizan ganancias. Hable con alguien de confianza antes de invertir.",
     "type8Title": "Estafas románticas",
     "type8Text": "Alguien que conoció por internet, muchas veces en redes sociales o en un sitio de citas, crea una relación cercana durante semanas, pero nunca se encuentra con usted en persona. Luego necesita dinero para una emergencia, un viaje o una inversión. Nunca le envíe dinero a alguien que no conoce en persona.",
-    "langNote": ""
+    "langNote": "",
+    "nextStepTitle": "¿Qué haría después?",
+    "stepGoodTitle": "Su siguiente paso es bueno.",
+    "stepWeakTitle": "Hay un mejor paso.",
+    "stepRiskyTitle": "Su siguiente paso no es seguro.",
+    "doInstead": "Mejor haga esto:",
+    "goodSteps": "Buenos pasos siguientes:",
+    "stepsReviewTitle": "Pasos para recordar"
   },
   "bn": {
     "langName": "বাংলা",
@@ -686,7 +700,14 @@
     "type7Text": "অনলাইনে বা মেসেজে পরিচয় হওয়া কেউ বড় ও নিশ্চিত লাভের প্রতিশ্রুতি দেয়, প্রায়ই ক্রিপ্টোকারেন্সিতে, এবং একটি ওয়েবসাইট দেখায় যেখানে আপনার টাকা বাড়ছে বলে মনে হয়। টাকা তুলতে গেলে নানা ফি বা অজুহাত আসে। আসল বিনিয়োগে কখনও লাভের নিশ্চয়তা থাকে না। বিনিয়োগের আগে বিশ্বাস করেন এমন কারও সাথে কথা বলুন।",
     "type8Title": "প্রেমের ভান করে প্রতারণা",
     "type8Text": "অনলাইনে, প্রায়ই সোশ্যাল মিডিয়া বা ডেটিং সাইটে পরিচয় হওয়া কেউ সপ্তাহের পর সপ্তাহ ধরে ঘনিষ্ঠ সম্পর্ক গড়ে তোলে, কিন্তু কখনও সামনাসামনি দেখা করে না। তারপর জরুরি অবস্থা, ভ্রমণ বা বিনিয়োগের জন্য তার টাকা দরকার হয়। যার সাথে সামনাসামনি দেখা হয়নি, তাকে কখনও টাকা পাঠাবেন না।",
-    "langNote": ""
+    "langNote": "",
+    "nextStepTitle": "এরপর আপনি কী করবেন?",
+    "stepGoodTitle": "আপনার পরের পদক্ষেপটি ভালো।",
+    "stepWeakTitle": "এর চেয়ে ভালো পদক্ষেপ আছে।",
+    "stepRiskyTitle": "আপনার পরের পদক্ষেপটি নিরাপদ নয়।",
+    "doInstead": "এর বদলে এটি করুন:",
+    "goodSteps": "ভালো পরের পদক্ষেপ:",
+    "stepsReviewTitle": "যে পদক্ষেপগুলো মনে রাখবেন"
   },
   "zh": {
     "langName": "中文",
@@ -915,6 +936,13 @@
     "type7Text": "您在网上或短信里认识的人承诺高额又安全的回报，常常是加密货币，还给您看一个网站，上面您的钱好像在不断增长。等您想把钱取出来时，就会冒出各种费用或借口。真正的投资从来不会保证赚钱。投资之前，先和您信任的人商量。",
     "type8Title": "恋爱诈骗",
     "type8Text": "您在网上认识的人，常常是在社交媒体或交友网站上，花几个星期和您建立亲密关系，却从来不和您见面。然后，对方需要钱应急、旅行或者投资。永远不要给没见过面的人寄钱或转钱。",
-    "langNote": "这里的中文翻译还没有经过以中文为母语的人审核。如果有不清楚的地方，请以英文原文为准。"
+    "langNote": "这里的中文翻译还没有经过以中文为母语的人审核。如果有不清楚的地方，请以英文原文为准。",
+    "nextStepTitle": "接下来您会怎么做？",
+    "stepGoodTitle": "您的下一步做得对。",
+    "stepWeakTitle": "还有更好的下一步。",
+    "stepRiskyTitle": "您的下一步不安全。",
+    "doInstead": "应该这样做：",
+    "goodSteps": "正确的下一步：",
+    "stepsReviewTitle": "请记住这些做法"
   }
 }

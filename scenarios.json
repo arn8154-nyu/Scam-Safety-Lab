@@ -1,6 +1,6 @@
 {
-  "version": 6,
-  "note": "set-1 is the main text-message practice (12). set-2 holds 12 new text messages, offered through the retry button. emails (8) and calls (8) are their own practice sets. The mix draws 4 of each kind, always 6 scams and 6 safe.",
+  "version": 7,
+  "note": "set-1 is the main text-message practice (12). set-2 holds 12 new text messages, offered through the retry button. emails (8) and calls (8) are their own practice sets. The mix draws 4 of each kind, always 6 scams and 6 safe. Items with nextSteps also ask \"What would you do next?\"; each step's result is good, weak, or risky.",
   "sets": [
     {
       "id": "set-1",
@@ -25,7 +25,7 @@
             },
             {
               "title": "You didn't sign up for it.",
-              "detail": "It came from a regular phone number, and delivery companies only text about a problem if you signed up for updates. Expecting a package doesn't make the text real."
+              "detail": "Delivery companies only text about a problem if you signed up for updates. Expecting a package doesn't make the text real."
             },
             {
               "title": "Expecting a package doesn't make it real.",
@@ -33,6 +33,23 @@
             }
           ],
           "tip": "Don't tap the link. Open the delivery company's app, or type its website yourself, and enter your tracking number there.",
+          "nextSteps": [
+            {
+              "result": "risky",
+              "label": "Tap the link and fix the address",
+              "note": "The page would ask for your card number."
+            },
+            {
+              "result": "good",
+              "label": "Check the order in the store's app",
+              "note": "The store knows where your package really is."
+            },
+            {
+              "result": "risky",
+              "label": "Reply and ask what is wrong",
+              "note": "Replying tells the scammer that your number works."
+            }
+          ],
           "translations": {
             "es": {
               "context": "Usted pidió un regalo por internet hace unos días y lo está esperando.",
@@ -48,14 +65,28 @@
                 },
                 {
                   "title": "Usted no lo pidió.",
-                  "detail": "Llegó desde un número de teléfono común, y las empresas de envíos solo envían mensajes sobre un problema si usted se inscribió para recibir avisos. Esperar un paquete no hace que el mensaje sea real."
+                  "detail": "Las empresas de envíos solo envían mensajes sobre un problema si usted se inscribió para recibir avisos. Esperar un paquete no hace que el mensaje sea real."
                 },
                 {
                   "title": "Esperar un paquete no hace que el mensaje sea real.",
                   "detail": "Los estafadores envían mensajes falsos de entrega a muchísimas personas, sabiendo que muchas esperan algo. Revise el número de seguimiento en la aplicación de la tienda o de la empresa de envíos."
                 }
               ],
-              "tip": "No toque el enlace. Abra la aplicación de la empresa de envíos, o escriba usted mismo su sitio web, e ingrese allí su número de seguimiento."
+              "tip": "No toque el enlace. Abra la aplicación de la empresa de envíos, o escriba usted mismo su sitio web, e ingrese allí su número de seguimiento.",
+              "nextSteps": [
+                {
+                  "label": "Tocar el enlace y corregir la dirección",
+                  "note": "La página le pediría el número de su tarjeta."
+                },
+                {
+                  "label": "Revisar el pedido en la aplicación de la tienda",
+                  "note": "La tienda sabe dónde está realmente su paquete."
+                },
+                {
+                  "label": "Responder y preguntar qué pasa",
+                  "note": "Responder le confirma al estafador que su número funciona."
+                }
+              ]
             },
             "bn": {
               "context": "কয়েক দিন আগে আপনি অনলাইনে একটি উপহার অর্ডার করেছেন এবং সেটির অপেক্ষায় আছেন।",
@@ -71,14 +102,28 @@
                 },
                 {
                   "title": "আপনি এটি চাননি।",
-                  "detail": "এটি একটি সাধারণ ফোন নম্বর থেকে এসেছে, আর ডেলিভারি কোম্পানি তখনই সমস্যার কথা মেসেজে জানায়, যখন আপনি আপডেটের জন্য সাইন আপ করেছেন। পার্সেলের অপেক্ষায় থাকলেই মেসেজটি আসল হয়ে যায় না।"
+                  "detail": "ডেলিভারি কোম্পানি তখনই সমস্যার কথা মেসেজে জানায়, যখন আপনি আপডেটের জন্য সাইন আপ করেছেন। পার্সেলের অপেক্ষায় থাকলেই মেসেজটি আসল হয়ে যায় না।"
                 },
                 {
                   "title": "পার্সেলের অপেক্ষায় থাকলেই মেসেজ আসল হয়ে যায় না।",
                   "detail": "প্রতারকেরা অনেক মানুষকে ভুয়া ডেলিভারির মেসেজ পাঠায়, কারণ তারা জানে অনেকেই কিছু না কিছুর অপেক্ষায় আছেন। দোকান বা ডেলিভারি কোম্পানির অ্যাপে ট্র্যাকিং নম্বর দিয়ে যাচাই করুন।"
                 }
               ],
-              "tip": "লিংকে চাপ দেবেন না। ডেলিভারি কোম্পানির অ্যাপ খুলুন, অথবা নিজে তাদের ওয়েবসাইটের ঠিকানা লিখুন, তারপর সেখানে আপনার ট্র্যাকিং নম্বর দিন।"
+              "tip": "লিংকে চাপ দেবেন না। ডেলিভারি কোম্পানির অ্যাপ খুলুন, অথবা নিজে তাদের ওয়েবসাইটের ঠিকানা লিখুন, তারপর সেখানে আপনার ট্র্যাকিং নম্বর দিন।",
+              "nextSteps": [
+                {
+                  "label": "লিংকে চাপ দিয়ে ঠিকানা ঠিক করা",
+                  "note": "পেজটি আপনার কার্ডের নম্বর চাইত।"
+                },
+                {
+                  "label": "দোকানের অ্যাপে অর্ডারটি দেখা",
+                  "note": "আপনার পার্সেল আসলে কোথায় আছে, দোকান তা জানে।"
+                },
+                {
+                  "label": "উত্তর দিয়ে জিজ্ঞেস করা কী সমস্যা",
+                  "note": "উত্তর দিলে প্রতারক জেনে যায় যে আপনার নম্বরটি চালু আছে।"
+                }
+              ]
             },
             "zh": {
               "context": "几天前您在网上订了一份礼物，正在等它送到。",
@@ -94,14 +139,28 @@
                 },
                 {
                   "title": "您并没有订阅过。",
-                  "detail": "它是从一个普通电话号码发来的，而快递公司只有在您订阅了通知后，才会发短信告诉您出了问题。在等包裹，并不代表这条短信是真的。"
+                  "detail": "快递公司只有在您订阅了通知后，才会发短信告诉您出了问题。在等包裹，并不代表这条短信是真的。"
                 },
                 {
                   "title": "在等包裹，并不代表它是真的。",
                   "detail": "骗子会把假的快递短信发给非常多的人，因为他们知道很多人都在等东西。请在商店或快递公司的应用里用追踪号码查询。"
                 }
               ],
-              "tip": "不要点链接。打开快递公司的应用，或者自己输入它的网址，在那里输入您的追踪号码。"
+              "tip": "不要点链接。打开快递公司的应用，或者自己输入它的网址，在那里输入您的追踪号码。",
+              "nextSteps": [
+                {
+                  "label": "点链接，更正地址",
+                  "note": "那个网页会要您的银行卡号。"
+                },
+                {
+                  "label": "在商店的应用里查看订单",
+                  "note": "商店知道您的包裹到底在哪里。"
+                },
+                {
+                  "label": "回复并询问出了什么问题",
+                  "note": "一回复，骗子就知道您的号码有人在用。"
+                }
+              ]
             }
           }
         },
@@ -206,7 +265,7 @@
           "channel": "text",
           "isScam": true,
           "category": "Fake unpaid toll",
-          "sender": "(555) 302-7719",
+          "sender": "MetroPass Tolls",
           "time": "Today, 8:05 AM",
           "message": "MetroPass Tolls: You have an unpaid toll balance of $6.99. Pay by Nov 6 to avoid a $50 late fee and a hold on your driver's license: metropass-tollpay.com",
           "signs": [
@@ -219,8 +278,8 @@
               "detail": "It isn't your toll agency's real website. Real toll bills tell you to log in to your account or use the number on your statement."
             },
             {
-              "title": "You don't know the sender.",
-              "detail": "It came from a regular phone number, not a toll agency you signed up with."
+              "title": "The name at the top can be faked.",
+              "detail": "Scammers can make a text show any name. Check with the toll agency yourself."
             }
           ],
           "tip": "Don't tap the link. If you think you might owe a toll, go to your toll agency's website yourself, or call the number on your toll statement.",
@@ -237,8 +296,8 @@
                   "detail": "No es el sitio web real de su agencia de peaje. Las facturas reales de peaje le piden entrar a su cuenta o usar el número de su estado de cuenta."
                 },
                 {
-                  "title": "No conoce al remitente.",
-                  "detail": "Llegó desde un número de teléfono común, no de una agencia de peaje con la que usted se inscribió."
+                  "title": "El nombre de arriba puede ser falso.",
+                  "detail": "Los estafadores pueden hacer que un mensaje muestre cualquier nombre. Verifique usted mismo con la agencia de peaje."
                 }
               ],
               "tip": "No toque el enlace. Si cree que podría deber un peaje, entre usted mismo al sitio web de su agencia de peaje, o llame al número de su estado de cuenta."
@@ -255,8 +314,8 @@
                   "detail": "এটি আপনার টোল সংস্থার আসল ওয়েবসাইট নয়। আসল টোল বিলে আপনার অ্যাকাউন্টে লগ ইন করতে বা স্টেটমেন্টে থাকা নম্বর ব্যবহার করতে বলা হয়।"
                 },
                 {
-                  "title": "প্রেরককে আপনি চেনেন না।",
-                  "detail": "এটি একটি সাধারণ ফোন নম্বর থেকে এসেছে, এমন কোনো টোল সংস্থা থেকে নয় যেখানে আপনি সাইন আপ করেছেন।"
+                  "title": "উপরের নামটি ভুয়া হতে পারে।",
+                  "detail": "প্রতারকেরা মেসেজে যেকোনো নাম দেখাতে পারে। আপনি নিজে টোল সংস্থার সাথে যোগাযোগ করে যাচাই করুন।"
                 }
               ],
               "tip": "লিংকে চাপ দেবেন না। টোল বকেয়া থাকতে পারে মনে হলে নিজে আপনার টোল সংস্থার ওয়েবসাইটে যান, অথবা টোল স্টেটমেন্টে থাকা নম্বরে ফোন করুন।"
@@ -273,8 +332,8 @@
                   "detail": "这不是收费机构真正的网站。真正的过路费账单会让您登录自己的账户，或者拨打账单上的电话号码。"
                 },
                 {
-                  "title": "您不认识发信人。",
-                  "detail": "它是从一个普通电话号码发来的，不是您登记过的收费机构。"
+                  "title": "上方显示的名字可以伪造。",
+                  "detail": "骗子可以让短信显示任何名字。请您自己联系收费机构核实。"
                 }
               ],
               "tip": "不要点链接。如果您觉得自己可能欠了过路费，请自己去收费机构的网站，或者拨打过路费账单上的电话号码。"
@@ -286,7 +345,7 @@
           "channel": "text",
           "isScam": false,
           "category": "Real delivery update",
-          "sender": "PostTrack (72345)",
+          "sender": "(555) 618-7234",
           "time": "Today, 2:15 PM",
           "context": "You ordered something online and signed up for PostTrack text updates with your tracking number.",
           "message": "PostTrack: Your package 9400 1118 9922 3456 7811 00 was delivered at 2:14 PM in or at your mailbox. Reply STOP to cancel updates.",
@@ -373,11 +432,11 @@
           "sender": "Chase",
           "time": "Today, 7:48 AM",
           "context": "You have a checking account at Chase.",
-          "message": "Chase ALERT: Your account has been locked due to unusual activity. Verify your identity now at chase-account-verify.info to avoid permanent closure.",
+          "message": "Chase ALERT: Your account is locked due to unusual activity. Verify your identity now at chase-account-verify.info",
           "signs": [
             {
               "title": "It scares you.",
-              "detail": "It threatens to close your account so you'll panic."
+              "detail": "It says your account is locked so you'll panic."
             },
             {
               "title": "It pushes you to a link.",
@@ -396,11 +455,11 @@
           "translations": {
             "es": {
               "context": "Usted tiene una cuenta de cheques en Chase.",
-              "message": "ALERTA de Chase: Su cuenta ha sido bloqueada por actividad inusual. Verifique su identidad ahora en chase-account-verify.info para evitar el cierre permanente.",
+              "message": "ALERTA de Chase: Su cuenta está bloqueada por actividad inusual. Verifique su identidad ahora en chase-account-verify.info",
               "signs": [
                 {
                   "title": "Le asusta.",
-                  "detail": "Amenaza con cerrar su cuenta para que entre en pánico."
+                  "detail": "Dice que su cuenta está bloqueada para que entre en pánico."
                 },
                 {
                   "title": "Le empuja hacia un enlace.",
@@ -419,11 +478,11 @@
             },
             "bn": {
               "context": "Chase ব্যাংকে আপনার একটি চেকিং অ্যাকাউন্ট আছে।",
-              "message": "Chase সতর্কবার্তা: অস্বাভাবিক কার্যকলাপের কারণে আপনার অ্যাকাউন্ট লক করা হয়েছে। স্থায়ীভাবে বন্ধ হওয়া এড়াতে এখনই chase-account-verify.info-এ গিয়ে আপনার পরিচয় যাচাই করুন।",
+              "message": "Chase সতর্কবার্তা: অস্বাভাবিক কার্যকলাপের কারণে আপনার অ্যাকাউন্ট লক করা হয়েছে। এখনই chase-account-verify.info-এ গিয়ে আপনার পরিচয় যাচাই করুন।",
               "signs": [
                 {
                   "title": "এটি ভয় দেখায়।",
-                  "detail": "আপনার অ্যাকাউন্ট বন্ধ করে দেওয়ার হুমকি দেয়, যাতে আপনি ঘাবড়ে যান।"
+                  "detail": "বলে যে আপনার অ্যাকাউন্ট লক হয়ে গেছে, যাতে আপনি ঘাবড়ে যান।"
                 },
                 {
                   "title": "এটি লিংকে যেতে চাপ দেয়।",
@@ -442,11 +501,11 @@
             },
             "zh": {
               "context": "您在 Chase 银行有一个支票账户。",
-              "message": "Chase 警报：由于异常活动，您的账户已被锁定。请立即在 chase-account-verify.info 验证身份，以免账户被永久关闭。",
+              "message": "Chase 警报：由于异常活动，您的账户已被锁定。请立即在 chase-account-verify.info 验证身份。",
               "signs": [
                 {
                   "title": "它在吓唬您。",
-                  "detail": "它威胁要关闭您的账户，让您慌张。"
+                  "detail": "它说您的账户被锁定了，好让您慌张。"
                 },
                 {
                   "title": "它逼您去点链接。",
@@ -489,6 +548,23 @@
             }
           ],
           "tip": "Only type the code into the app you opened yourself. If you ever get a code you didn't ask for, don't share it. Someone may be trying to get into your account.",
+          "nextSteps": [
+            {
+              "result": "good",
+              "label": "Type the code into the bank's app",
+              "note": "You asked for this code by signing in. The app you opened is the only place it belongs."
+            },
+            {
+              "result": "risky",
+              "label": "Reply with the code to confirm it",
+              "note": "A bank never needs you to send a code back. Never share a code with anyone."
+            },
+            {
+              "result": "risky",
+              "label": "Read the code to a caller from the bank",
+              "note": "A real bank won't call to ask for it. Anyone who asks for a code is trying to get into your account."
+            }
+          ],
           "translations": {
             "es": {
               "context": "Acaba de abrir la aplicación de su banco y está iniciando sesión.",
@@ -507,7 +583,21 @@
                   "detail": "Un código que vence es una medida de seguridad para algo que usted empezó. No es una presión para hacer algo nuevo."
                 }
               ],
-              "tip": "Escriba el código solo en la aplicación que usted mismo abrió. Si alguna vez recibe un código que no pidió, no lo comparta. Alguien podría estar intentando entrar en su cuenta."
+              "tip": "Escriba el código solo en la aplicación que usted mismo abrió. Si alguna vez recibe un código que no pidió, no lo comparta. Alguien podría estar intentando entrar en su cuenta.",
+              "nextSteps": [
+                {
+                  "label": "Escribir el código en la aplicación del banco",
+                  "note": "Usted pidió este código al iniciar sesión. Solo debe usarlo en la aplicación que usted abrió."
+                },
+                {
+                  "label": "Responder con el código para confirmarlo",
+                  "note": "Un banco nunca necesita que usted le devuelva un código. Nunca comparta un código con nadie."
+                },
+                {
+                  "label": "Leerle el código a alguien que llame del banco",
+                  "note": "Un banco real no llamará para pedirlo. Quien le pide un código intenta entrar en su cuenta."
+                }
+              ]
             },
             "bn": {
               "context": "আপনি এইমাত্র আপনার ব্যাংকের অ্যাপ খুলে লগ ইন করছেন।",
@@ -526,7 +616,21 @@
                   "detail": "কোডের মেয়াদ থাকা আপনার নিজের শুরু করা কাজের জন্য একটি নিরাপত্তা ব্যবস্থা। এটি নতুন কিছু করার চাপ নয়।"
                 }
               ],
-              "tip": "শুধু নিজে খোলা অ্যাপেই কোডটি লিখুন। কখনো না চাওয়া কোড এলে কাউকে দেবেন না। হয়তো কেউ আপনার অ্যাকাউন্টে ঢোকার চেষ্টা করছে।"
+              "tip": "শুধু নিজে খোলা অ্যাপেই কোডটি লিখুন। কখনো না চাওয়া কোড এলে কাউকে দেবেন না। হয়তো কেউ আপনার অ্যাকাউন্টে ঢোকার চেষ্টা করছে।",
+              "nextSteps": [
+                {
+                  "label": "ব্যাংকের অ্যাপে কোডটি লেখা",
+                  "note": "লগ ইন করে আপনিই এই কোড চেয়েছেন। আপনার খোলা অ্যাপটিই কোডটি দেওয়ার একমাত্র জায়গা।"
+                },
+                {
+                  "label": "নিশ্চিত করতে কোডটি লিখে উত্তর দেওয়া",
+                  "note": "ব্যাংকের কখনোই কোড ফেরত পাঠানোর দরকার হয় না। কোড কখনো কাউকে দেবেন না।"
+                },
+                {
+                  "label": "ব্যাংক থেকে কেউ ফোন করলে তাকে কোডটি পড়ে শোনানো",
+                  "note": "আসল ব্যাংক ফোন করে কোড চাইবে না। যে কোড চায়, সে আপনার অ্যাকাউন্টে ঢোকার চেষ্টা করছে।"
+                }
+              ]
             },
             "zh": {
               "context": "您刚刚打开银行的应用，正在登录。",
@@ -545,7 +649,21 @@
                   "detail": "会过期的验证码，是保护您自己发起的操作的安全措施，不是催您去做什么新的事。"
                 }
               ],
-              "tip": "只在您自己打开的应用里输入验证码。如果收到您没有要过的验证码，不要告诉任何人。可能有人正想进入您的账户。"
+              "tip": "只在您自己打开的应用里输入验证码。如果收到您没有要过的验证码，不要告诉任何人。可能有人正想进入您的账户。",
+              "nextSteps": [
+                {
+                  "label": "把验证码输入银行的应用",
+                  "note": "是您登录时要求发送这个验证码的。它只应该输入到您自己打开的应用里。"
+                },
+                {
+                  "label": "回复验证码来确认",
+                  "note": "银行从来不需要您把验证码发回去。永远不要把验证码告诉任何人。"
+                },
+                {
+                  "label": "把验证码念给银行打来的人听",
+                  "note": "真正的银行不会打电话来要。向您要验证码的人，是想进入您的账户。"
+                }
+              ]
             }
           }
         },
@@ -657,6 +775,23 @@
             }
           ],
           "tip": "Don't call the number in the message. Open the store's app or website yourself and look at your orders. If you're still worried, call the number on the back of your card.",
+          "nextSteps": [
+            {
+              "result": "risky",
+              "label": "Call the number to cancel the order",
+              "note": "That number reaches the scammer, who will ask for your card or bank details."
+            },
+            {
+              "result": "risky",
+              "label": "Reply that you didn't order it",
+              "note": "Replying tells the scammer that your number works, and they will keep trying."
+            },
+            {
+              "result": "good",
+              "label": "Look for the order in the ShopNow app",
+              "note": "If the laptop isn't in your orders, nobody bought one on your account."
+            }
+          ],
           "translations": {
             "es": {
               "context": "Usted a veces compra en ShopNow.",
@@ -679,7 +814,21 @@
                   "detail": "Los estafadores usan nombres de tiendas grandes porque mucha gente compra en ellas. Revise sus pedidos en la aplicación, no llamando al número del mensaje."
                 }
               ],
-              "tip": "No llame al número del mensaje. Abra usted mismo la aplicación o el sitio web de la tienda y revise sus pedidos. Si todavía le preocupa, llame al número del reverso de su tarjeta."
+              "tip": "No llame al número del mensaje. Abra usted mismo la aplicación o el sitio web de la tienda y revise sus pedidos. Si todavía le preocupa, llame al número del reverso de su tarjeta.",
+              "nextSteps": [
+                {
+                  "label": "Llamar al número para cancelar el pedido",
+                  "note": "Ese número lleva al estafador, que le pedirá los datos de su tarjeta o de su banco."
+                },
+                {
+                  "label": "Responder que usted no lo pidió",
+                  "note": "Responder le confirma al estafador que su número funciona, y seguirá intentándolo."
+                },
+                {
+                  "label": "Buscar el pedido en la aplicación de ShopNow",
+                  "note": "Si la computadora no aparece en sus pedidos, nadie la compró con su cuenta."
+                }
+              ]
             },
             "bn": {
               "context": "আপনি মাঝে মাঝে ShopNow থেকে কেনাকাটা করেন।",
@@ -702,7 +851,21 @@
                   "detail": "প্রতারকেরা বড় দোকানের নাম ব্যবহার করে, কারণ অনেকেই সেখানে কেনাকাটা করেন। মেসেজের নম্বরে ফোন না করে অ্যাপে আপনার অর্ডারগুলো দেখুন।"
                 }
               ],
-              "tip": "মেসেজের নম্বরে ফোন করবেন না। নিজে দোকানের অ্যাপ বা ওয়েবসাইট খুলে আপনার অর্ডারগুলো দেখুন। তারপরও চিন্তা হলে কার্ডের পেছনে থাকা নম্বরে ফোন করুন।"
+              "tip": "মেসেজের নম্বরে ফোন করবেন না। নিজে দোকানের অ্যাপ বা ওয়েবসাইট খুলে আপনার অর্ডারগুলো দেখুন। তারপরও চিন্তা হলে কার্ডের পেছনে থাকা নম্বরে ফোন করুন।",
+              "nextSteps": [
+                {
+                  "label": "অর্ডার বাতিল করতে ওই নম্বরে ফোন করা",
+                  "note": "ওই নম্বরে প্রতারকই ধরবে, আর আপনার কার্ড বা ব্যাংকের তথ্য চাইবে।"
+                },
+                {
+                  "label": "উত্তরে জানানো যে আপনি এটি অর্ডার করেননি",
+                  "note": "উত্তর দিলে প্রতারক জেনে যায় যে নম্বরটি চালু আছে, আর চেষ্টা চালিয়ে যায়।"
+                },
+                {
+                  "label": "ShopNow অ্যাপে অর্ডারটি খোঁজা",
+                  "note": "আপনার অর্ডারের তালিকায় ল্যাপটপটি না থাকলে, আপনার অ্যাকাউন্ট থেকে কেউ সেটি কেনেনি।"
+                }
+              ]
             },
             "zh": {
               "context": "您有时会在 ShopNow 上买东西。",
@@ -725,7 +888,21 @@
                   "detail": "骗子会用大商店的名字，因为很多人在那里买东西。请在应用里查看您的订单，不要打信息里的电话。"
                 }
               ],
-              "tip": "不要打信息里的电话。自己打开商店的应用或网站，查看您的订单。如果还是不放心，请拨打银行卡背面的电话号码。"
+              "tip": "不要打信息里的电话。自己打开商店的应用或网站，查看您的订单。如果还是不放心，请拨打银行卡背面的电话号码。",
+              "nextSteps": [
+                {
+                  "label": "拨打那个号码取消订单",
+                  "note": "那个号码打过去就是骗子，他会要您的银行卡或银行信息。"
+                },
+                {
+                  "label": "回复说您没有订购",
+                  "note": "一回复，骗子就知道您的号码有人在用，还会继续骗您。"
+                },
+                {
+                  "label": "在 ShopNow 应用里查找这个订单",
+                  "note": "如果您的订单里没有这台笔记本电脑，就说明没有人用您的账户买过。"
+                }
+              ]
             }
           }
         },
@@ -820,76 +997,135 @@
           "message": "Hi Mom, running about 20 minutes late. I'll be at your place around 7:20. Want me to pick up anything on the way?",
           "signs": [
             {
-              "title": "It comes from a saved contact.",
-              "detail": "It shows her name, from the number you already have for her."
+              "title": "It asks for nothing risky.",
+              "detail": "No money, no gift cards, no secrets, and no new phone number. That matters more than the name at the top, which can be faked."
             },
             {
               "title": "It matches your plans.",
               "detail": "You knew she was coming tonight."
             },
             {
-              "title": "It asks for nothing risky.",
-              "detail": "No money, no gift cards, no secrets, and no new phone number."
+              "title": "You can check easily.",
+              "detail": "Call Maya at the number you already have for her."
             }
           ],
-          "tip": "Scam texts can pretend to be family too, but they usually come from an unknown number and ask for money or secrecy. If a family member ever asks for money in a text, call them at the number you already have.",
+          "tip": "If a family member ever asks for money in a text, call them at the number you already have before you do anything.",
+          "nextSteps": [
+            {
+              "result": "good",
+              "label": "Reply to Maya",
+              "note": "It fits your plans and asks for nothing risky, so a normal reply is fine."
+            },
+            {
+              "result": "good",
+              "label": "Call Maya at her saved number",
+              "note": "This always works. You didn't have to call here, but it's a good habit when anything feels off."
+            },
+            {
+              "result": "weak",
+              "label": "Ignore it, in case it's a scam",
+              "note": "It fits your plans and asks for nothing risky. Ignoring every message means missing real ones."
+            }
+          ],
           "translations": {
             "es": {
               "context": "Su hija Maya está guardada en los contactos de su teléfono. Usted quedó en cenar con ella esta noche.",
               "message": "Hola, mamá. Voy unos 20 minutos tarde. Llego a tu casa como a las 7:20. ¿Quieres que pase a comprar algo en el camino?",
               "signs": [
                 {
-                  "title": "Viene de un contacto guardado.",
-                  "detail": "Muestra su nombre, desde el número que usted ya tiene de ella."
+                  "title": "No pide nada riesgoso.",
+                  "detail": "Ni dinero, ni tarjetas de regalo, ni secretos, ni un número de teléfono nuevo. Eso importa más que el nombre de arriba, que puede ser falso."
                 },
                 {
                   "title": "Coincide con sus planes.",
                   "detail": "Usted sabía que ella vendría esta noche."
                 },
                 {
-                  "title": "No pide nada riesgoso.",
-                  "detail": "Ni dinero, ni tarjetas de regalo, ni secretos, ni un número de teléfono nuevo."
+                  "title": "Es fácil de verificar.",
+                  "detail": "Llame a Maya al número que usted ya tiene de ella."
                 }
               ],
-              "tip": "Los mensajes de estafa también pueden hacerse pasar por familiares, pero suelen venir de un número desconocido y pedir dinero o secretos. Si un familiar le pide dinero por mensaje, llámelo al número que usted ya tiene."
+              "tip": "Si un familiar le pide dinero por mensaje, llámelo al número que usted ya tiene antes de hacer nada.",
+              "nextSteps": [
+                {
+                  "label": "Responderle a Maya",
+                  "note": "Coincide con sus planes y no pide nada riesgoso, así que puede responder con normalidad."
+                },
+                {
+                  "label": "Llamar a Maya a su número guardado",
+                  "note": "Esto siempre funciona. Aquí no era necesario, pero es un buen hábito cuando algo le parece raro."
+                },
+                {
+                  "label": "Ignorarlo, por si es una estafa",
+                  "note": "Coincide con sus planes y no pide nada riesgoso. Si ignora todos los mensajes, se perderá los reales."
+                }
+              ]
             },
             "bn": {
               "context": "আপনার মেয়ে মায়ার নম্বর ফোনে সেভ করা আছে। আজ রাতে তার সাথে আপনার খাওয়ার পরিকল্পনা আছে।",
               "message": "হাই মা, প্রায় ২০ মিনিট দেরি হবে। ৭:২০-এর দিকে তোমার বাসায় পৌঁছাব। আসার পথে কিছু নিয়ে আসব?",
               "signs": [
                 {
-                  "title": "এটি সেভ করা নম্বর থেকে এসেছে।",
-                  "detail": "এতে তার নাম দেখা যাচ্ছে, আপনার কাছে আগে থেকে থাকা নম্বর থেকে।"
+                  "title": "এটি ঝুঁকিপূর্ণ কিছু চায় না।",
+                  "detail": "টাকা, গিফট কার্ড, গোপনীয়তা বা নতুন ফোন নম্বর কিছুই নেই। উপরের নামের চেয়ে এটাই বেশি গুরুত্বপূর্ণ, কারণ নাম ভুয়া হতে পারে।"
                 },
                 {
                   "title": "এটি আপনার পরিকল্পনার সাথে মেলে।",
                   "detail": "আপনি জানতেন সে আজ রাতে আসবে।"
                 },
                 {
-                  "title": "এটি ঝুঁকিপূর্ণ কিছু চায় না।",
-                  "detail": "টাকা, গিফট কার্ড, গোপনীয়তা বা নতুন ফোন নম্বর কিছুই চায় না।"
+                  "title": "সহজেই যাচাই করা যায়।",
+                  "detail": "Maya-র যে নম্বর আপনার কাছে আগে থেকে আছে, সেখানে ফোন করুন।"
                 }
               ],
-              "tip": "প্রতারণার মেসেজও পরিবারের কারও ভান করতে পারে, তবে সেগুলো সাধারণত অচেনা নম্বর থেকে আসে এবং টাকা বা গোপনীয়তা চায়। পরিবারের কেউ কখনও টেক্সটে টাকা চাইলে, আপনার কাছে থাকা নম্বরে তাকে ফোন করুন।"
+              "tip": "পরিবারের কেউ কখনও টেক্সটে টাকা চাইলে, কিছু করার আগে আপনার কাছে আগে থেকে থাকা নম্বরে তাকে ফোন করুন।",
+              "nextSteps": [
+                {
+                  "label": "Maya-কে উত্তর দেওয়া",
+                  "note": "এটি আপনার পরিকল্পনার সাথে মেলে এবং ঝুঁকিপূর্ণ কিছু চায় না, তাই স্বাভাবিকভাবে উত্তর দেওয়া ঠিক আছে।"
+                },
+                {
+                  "label": "Maya-র সেভ করা নম্বরে ফোন করা",
+                  "note": "এটি সবসময় কাজ করে। এখানে ফোন করা জরুরি ছিল না, তবে কিছু অস্বাভাবিক লাগলে এটি ভালো অভ্যাস।"
+                },
+                {
+                  "label": "প্রতারণা হতে পারে ভেবে উপেক্ষা করা",
+                  "note": "এটি আপনার পরিকল্পনার সাথে মেলে এবং ঝুঁকিপূর্ণ কিছু চায় না। সব মেসেজ উপেক্ষা করলে আসলগুলোও বাদ পড়ে যাবে।"
+                }
+              ]
             },
             "zh": {
               "context": "您的女儿 Maya 存在您手机的通讯录里。您今晚和她约好了一起吃晚饭。",
               "message": "妈，我大概会晚到 20 分钟，7:20 左右到您那里。要我路上帮您带点什么吗？",
               "signs": [
                 {
-                  "title": "它来自已保存的联系人。",
-                  "detail": "它显示她的名字，来自您本来就存着的她的号码。"
+                  "title": "它没有要求有风险的东西。",
+                  "detail": "不要钱、不要礼品卡、不要保密，也没有新的电话号码。这比上方显示的名字更重要，因为名字可以伪造。"
                 },
                 {
                   "title": "它和您的安排对得上。",
                   "detail": "您知道她今晚要来。"
                 },
                 {
-                  "title": "它没有要求有风险的东西。",
-                  "detail": "不要钱、不要礼品卡、不要保密，也没有新的电话号码。"
+                  "title": "很容易核实。",
+                  "detail": "用您本来就有的号码打给 Maya。"
                 }
               ],
-              "tip": "诈骗短信也会冒充家人，但通常来自陌生号码，并且要钱或要您保密。如果家人在短信里向您要钱，请用您本来就有的号码打给他们。"
+              "tip": "如果家人在短信里向您要钱，先别做任何事，用您本来就有的号码打给他们。",
+              "nextSteps": [
+                {
+                  "label": "回复 Maya",
+                  "note": "它和您的安排相符，也没有要求有风险的东西，正常回复就可以。"
+                },
+                {
+                  "label": "用保存的号码打给 Maya",
+                  "note": "这个办法永远管用。这次不一定要打，但只要觉得不对劲，这就是个好习惯。"
+                },
+                {
+                  "label": "不理它，以防是诈骗",
+                  "note": "它和您的安排相符，也没有要求有风险的东西。什么信息都不理，就会错过真的信息。"
+                }
+              ]
             }
           }
         },
@@ -898,7 +1134,7 @@
           "channel": "text",
           "isScam": true,
           "category": "Fake prize",
-          "sender": "(555) 627-3081",
+          "sender": "FreshMart",
           "time": "Saturday, 11:12 AM",
           "message": "FreshMart: Congratulations! You won a $500 gift card in our customer drawing. Claim it within 48 hours at freshmart-rewards.net. A $4.95 shipping fee applies.",
           "signs": [
@@ -1164,18 +1400,18 @@
           "channel": "text",
           "isScam": false,
           "category": "Real order update",
-          "sender": "ShopNow (88431)",
+          "sender": "(555) 742-0168",
           "time": "Today, 9:10 AM",
           "context": "You ordered a pair of shoes from ShopNow two days ago.",
-          "message": "ShopNow: Your order #4471 is out for delivery and should arrive by 8 PM today. You can track it in the ShopNow app.",
+          "message": "ShopNow: Your order #4471 ($38.50) is out for delivery and should arrive by 8 PM today. To track it, open the ShopNow app or go to shopnow.com and choose Your Orders.",
           "signs": [
             {
               "title": "It matches a real order.",
               "detail": "You did order something from this store."
             },
             {
-              "title": "It points to the app you already use.",
-              "detail": "It tells you to check in the store's own app, which you can open yourself."
+              "title": "You can check it without the text.",
+              "detail": "Open the ShopNow app yourself and look for order #4471. You never need to use the web address in a message."
             },
             {
               "title": "It asks for nothing.",
@@ -1183,63 +1419,122 @@
             }
           ],
           "tip": "Fake ShopNow texts use the same store name, but they're about orders you never placed and ask you to call or tap something. When in doubt, open the app yourself.",
+          "nextSteps": [
+            {
+              "result": "risky",
+              "label": "Reply and ask if it's real",
+              "note": "Asking doesn't check anything. A scammer would say yes too."
+            },
+            {
+              "result": "good",
+              "label": "Open the ShopNow app to track it",
+              "note": "You reach the real store no matter who sent the text."
+            },
+            {
+              "result": "weak",
+              "label": "Tap the web address in the text",
+              "note": "This one happened to be real. A fake text can look the same, so using the app is the safer habit."
+            }
+          ],
           "translations": {
             "es": {
               "context": "Hace dos días usted pidió un par de zapatos a ShopNow.",
-              "message": "ShopNow: Su pedido n.º 4471 está en camino y debería llegar hoy antes de las 8 p. m. Puede seguirlo en la aplicación de ShopNow.",
+              "message": "ShopNow: Su pedido n.º 4471 ($38.50) está en camino y debería llegar hoy antes de las 8 p. m. Para seguirlo, abra la aplicación de ShopNow o vaya a shopnow.com y elija Sus pedidos.",
               "signs": [
                 {
                   "title": "Coincide con un pedido real.",
                   "detail": "Usted sí pidió algo a esta tienda."
                 },
                 {
-                  "title": "Le indica la aplicación que ya usa.",
-                  "detail": "Le dice que revise en la aplicación de la tienda, que usted puede abrir por su cuenta."
+                  "title": "Puede verificarlo sin usar el mensaje.",
+                  "detail": "Abra usted mismo la aplicación de ShopNow y busque el pedido n.º 4471. Nunca necesita usar la dirección web de un mensaje."
                 },
                 {
                   "title": "No pide nada.",
                   "detail": "Ni pagos, ni cargos, ni datos personales."
                 }
               ],
-              "tip": "Los mensajes falsos de ShopNow usan el mismo nombre de tienda, pero hablan de pedidos que usted nunca hizo y le piden llamar o tocar algo. Si tiene dudas, abra la aplicación usted mismo."
+              "tip": "Los mensajes falsos de ShopNow usan el mismo nombre de tienda, pero hablan de pedidos que usted nunca hizo y le piden llamar o tocar algo. Si tiene dudas, abra la aplicación usted mismo.",
+              "nextSteps": [
+                {
+                  "label": "Responder y preguntar si es real",
+                  "note": "Preguntar no comprueba nada. Un estafador también diría que sí."
+                },
+                {
+                  "label": "Abrir la aplicación de ShopNow para seguirlo",
+                  "note": "Llega a la tienda real sin importar quién envió el mensaje."
+                },
+                {
+                  "label": "Tocar la dirección web del mensaje",
+                  "note": "Este resultó ser real. Un mensaje falso puede verse igual, así que usar la aplicación es el hábito más seguro."
+                }
+              ]
             },
             "bn": {
               "context": "দুই দিন আগে আপনি ShopNow থেকে এক জোড়া জুতা অর্ডার করেছেন।",
-              "message": "ShopNow: আপনার অর্ডার #4471 ডেলিভারির পথে আছে এবং আজ রাত ৮টার মধ্যে পৌঁছানোর কথা। ShopNow অ্যাপে এটি ট্র্যাক করতে পারেন।",
+              "message": "ShopNow: আপনার অর্ডার #4471 ($38.50) ডেলিভারির পথে আছে এবং আজ রাত ৮টার মধ্যে পৌঁছানোর কথা। ট্র্যাক করতে ShopNow অ্যাপ খুলুন, অথবা shopnow.com-এ গিয়ে Your Orders বেছে নিন।",
               "signs": [
                 {
                   "title": "এটি একটি আসল অর্ডারের সাথে মেলে।",
                   "detail": "আপনি সত্যিই এই দোকান থেকে কিছু অর্ডার করেছেন।"
                 },
                 {
-                  "title": "এটি আপনার পরিচিত অ্যাপ দেখতে বলে।",
-                  "detail": "দোকানের নিজের অ্যাপে দেখতে বলে, যা আপনি নিজেই খুলতে পারেন।"
+                  "title": "মেসেজটি ব্যবহার না করেই যাচাই করতে পারেন।",
+                  "detail": "নিজে ShopNow অ্যাপ খুলে অর্ডার #4471 খুঁজুন। মেসেজে থাকা ওয়েব ঠিকানা ব্যবহার করার কখনোই দরকার নেই।"
                 },
                 {
                   "title": "এটি কিছুই চায় না।",
                   "detail": "কোনো টাকা, ফি বা ব্যক্তিগত তথ্য চায় না।"
                 }
               ],
-              "tip": "ShopNow-এর ভুয়া মেসেজেও একই দোকানের নাম থাকে, কিন্তু সেগুলো এমন অর্ডারের কথা বলে যা আপনি কখনও দেননি, এবং ফোন করতে বা কিছুতে চাপ দিতে বলে। সন্দেহ হলে নিজে অ্যাপ খুলুন।"
+              "tip": "ShopNow-এর ভুয়া মেসেজেও একই দোকানের নাম থাকে, কিন্তু সেগুলো এমন অর্ডারের কথা বলে যা আপনি কখনও দেননি, এবং ফোন করতে বা কিছুতে চাপ দিতে বলে। সন্দেহ হলে নিজে অ্যাপ খুলুন।",
+              "nextSteps": [
+                {
+                  "label": "উত্তর দিয়ে জিজ্ঞেস করা এটি আসল কি না",
+                  "note": "জিজ্ঞেস করলে কিছুই যাচাই হয় না। প্রতারকও হ্যাঁ বলবে।"
+                },
+                {
+                  "label": "ট্র্যাক করতে ShopNow অ্যাপ খোলা",
+                  "note": "মেসেজ যে-ই পাঠাক, আপনি আসল দোকানের কাছেই পৌঁছান।"
+                },
+                {
+                  "label": "মেসেজের ওয়েব ঠিকানায় চাপ দেওয়া",
+                  "note": "এবারেরটি আসল ছিল। ভুয়া মেসেজও দেখতে একই রকম হতে পারে, তাই অ্যাপ ব্যবহার করাই বেশি নিরাপদ অভ্যাস।"
+                }
+              ]
             },
             "zh": {
               "context": "两天前您在 ShopNow 订了一双鞋。",
-              "message": "ShopNow：您的订单 #4471 正在派送中，预计今天晚上 8 点前送达。您可以在 ShopNow 应用里追踪。",
+              "message": "ShopNow：您的订单 #4471（38.50 美元）正在派送中，预计今天晚上 8 点前送达。如需追踪，请打开 ShopNow 应用，或前往 shopnow.com，选择“我的订单”。",
               "signs": [
                 {
                   "title": "它和真实的订单对得上。",
                   "detail": "您确实在这家商店订了东西。"
                 },
                 {
-                  "title": "它让您用本来就在用的应用。",
-                  "detail": "它让您在商店自己的应用里查看，您可以自己打开。"
+                  "title": "不用这条短信也能核实。",
+                  "detail": "自己打开 ShopNow 应用，查找订单 #4471。您从来不需要使用短信里的网址。"
                 },
                 {
                   "title": "它什么都不要。",
                   "detail": "不用付款、没有费用，也不要个人信息。"
                 }
               ],
-              "tip": "假的 ShopNow 短信也会用同样的店名，但说的是您从没下过的订单，还会让您打电话或点什么东西。拿不准的时候，自己打开应用看看。"
+              "tip": "假的 ShopNow 短信也会用同样的店名，但说的是您从没下过的订单，还会让您打电话或点什么东西。拿不准的时候，自己打开应用看看。",
+              "nextSteps": [
+                {
+                  "label": "回复并询问是不是真的",
+                  "note": "这样问核实不了任何事。骗子也会说是真的。"
+                },
+                {
+                  "label": "打开 ShopNow 应用追踪订单",
+                  "note": "不管短信是谁发的，您联系到的都是真正的商店。"
+                },
+                {
+                  "label": "点短信里的网址",
+                  "note": "这一条碰巧是真的。假短信看起来可能一模一样，所以用应用是更安全的习惯。"
+                }
+              ]
             }
           }
         },
@@ -1266,6 +1561,23 @@
             }
           ],
           "tip": "Don't reply. Delete the message, or block and report the number.",
+          "nextSteps": [
+            {
+              "result": "risky",
+              "label": "Reply that they have the wrong number",
+              "note": "It feels polite, but a reply is what the scammer wants. It starts a conversation."
+            },
+            {
+              "result": "good",
+              "label": "Delete it without replying",
+              "note": "You don't know this person, and you don't owe a stranger an answer."
+            },
+            {
+              "result": "risky",
+              "label": "Ask who gave them your number",
+              "note": "Any reply tells the scammer that your number works, and that you may keep talking."
+            }
+          ],
           "translations": {
             "es": {
               "message": "¡Hola, Linda! Soy Kevin, del centro comunitario. ¿Seguimos con el almuerzo del sábado?",
@@ -1283,7 +1595,21 @@
                   "detail": "Incluso una respuesta amable de «número equivocado» puede traer más mensajes de estafa."
                 }
               ],
-              "tip": "No responda. Borre el mensaje, o bloquee y reporte el número."
+              "tip": "No responda. Borre el mensaje, o bloquee y reporte el número.",
+              "nextSteps": [
+                {
+                  "label": "Responder que se equivocó de número",
+                  "note": "Parece cortés, pero una respuesta es justo lo que quiere el estafador. Así empieza una conversación."
+                },
+                {
+                  "label": "Borrarlo sin responder",
+                  "note": "Usted no conoce a esta persona y no le debe una respuesta a un desconocido."
+                },
+                {
+                  "label": "Preguntar quién le dio su número",
+                  "note": "Cualquier respuesta le confirma al estafador que su número funciona y que usted podría seguir hablando."
+                }
+              ]
             },
             "bn": {
               "message": "হাই লিন্ডা! আমি কেভিন, কমিউনিটি সেন্টার থেকে। শনিবারের লাঞ্চ কি এখনো ঠিক আছে?",
@@ -1301,7 +1627,21 @@
                   "detail": "ভদ্রভাবে “ভুল নম্বর” লিখে উত্তর দিলেও আরও প্রতারণার মেসেজ আসতে পারে।"
                 }
               ],
-              "tip": "উত্তর দেবেন না। মেসেজটি মুছে ফেলুন, অথবা নম্বরটি ব্লক করে রিপোর্ট করুন।"
+              "tip": "উত্তর দেবেন না। মেসেজটি মুছে ফেলুন, অথবা নম্বরটি ব্লক করে রিপোর্ট করুন।",
+              "nextSteps": [
+                {
+                  "label": "উত্তরে জানানো যে নম্বরটি ভুল",
+                  "note": "এটি ভদ্রতা মনে হয়, কিন্তু প্রতারক ঠিক একটি উত্তরই চায়। এভাবেই কথাবার্তা শুরু হয়।"
+                },
+                {
+                  "label": "উত্তর না দিয়ে মুছে ফেলা",
+                  "note": "আপনি এই ব্যক্তিকে চেনেন না, আর অচেনা কাউকে উত্তর দেওয়ার কোনো দায় আপনার নেই।"
+                },
+                {
+                  "label": "জিজ্ঞেস করা কে আপনার নম্বর দিয়েছে",
+                  "note": "যেকোনো উত্তরেই প্রতারক জেনে যায় যে নম্বরটি চালু আছে এবং আপনি হয়তো কথা চালিয়ে যাবেন।"
+                }
+              ]
             },
             "zh": {
               "message": "嗨，Linda！我是社区中心的 Kevin。我们周六的午饭还照常吗？",
@@ -1319,7 +1659,21 @@
                   "detail": "就算客气地回一句“您发错了”，也可能招来更多诈骗信息。"
                 }
               ],
-              "tip": "不要回复。删除这条信息，或者屏蔽并举报这个号码。"
+              "tip": "不要回复。删除这条信息，或者屏蔽并举报这个号码。",
+              "nextSteps": [
+                {
+                  "label": "回复说对方发错号码了",
+                  "note": "这样做看似礼貌，但骗子要的就是您回复，好开始和您聊天。"
+                },
+                {
+                  "label": "不回复，直接删除",
+                  "note": "您不认识这个人，也没有义务回复陌生人。"
+                },
+                {
+                  "label": "问对方是谁给的号码",
+                  "note": "只要回复，骗子就知道您的号码有人在用，而且您可能会继续聊下去。"
+                }
+              ]
             }
           }
         },
@@ -1347,6 +1701,23 @@
             }
           ],
           "tip": "Purchase alerts like this help you catch fraud. If you ever get one for something you didn't buy, call the number on the back of your card, not a number in the text.",
+          "nextSteps": [
+            {
+              "result": "weak",
+              "label": "Cancel your card right away",
+              "note": "You made this purchase, so nothing is wrong. If you hadn't, calling the number on your card would be right."
+            },
+            {
+              "result": "risky",
+              "label": "Reply with your card number to confirm",
+              "note": "Never send a card number by text. The message didn't ask for it, and a real bank won't."
+            },
+            {
+              "result": "good",
+              "label": "Do nothing, since you made the purchase",
+              "note": "The alert matches what you bought, and it says no action is needed."
+            }
+          ],
           "translations": {
             "es": {
               "context": "Acaba de comprar comida en GreenGrocer con su tarjeta de débito de Chase.",
@@ -1365,7 +1736,21 @@
                   "detail": "El número del reverso de su tarjeta es uno en el que puede confiar."
                 }
               ],
-              "tip": "Los avisos de compra como este le ayudan a detectar fraudes. Si alguna vez recibe uno por algo que no compró, llame al número del reverso de su tarjeta, no a un número del mensaje."
+              "tip": "Los avisos de compra como este le ayudan a detectar fraudes. Si alguna vez recibe uno por algo que no compró, llame al número del reverso de su tarjeta, no a un número del mensaje.",
+              "nextSteps": [
+                {
+                  "label": "Cancelar su tarjeta de inmediato",
+                  "note": "Usted hizo esta compra, así que no hay ningún problema. Si no la hubiera hecho, lo correcto sería llamar al número de su tarjeta."
+                },
+                {
+                  "label": "Responder con el número de su tarjeta para confirmar",
+                  "note": "Nunca envíe el número de su tarjeta por mensaje. Este mensaje no lo pidió, y un banco real no lo hará."
+                },
+                {
+                  "label": "No hacer nada, porque usted hizo la compra",
+                  "note": "La alerta coincide con lo que compró y dice que no necesita hacer nada."
+                }
+              ]
             },
             "bn": {
               "context": "আপনি এইমাত্র আপনার Chase ডেবিট কার্ড দিয়ে GreenGrocer থেকে বাজার করেছেন।",
@@ -1384,7 +1769,21 @@
                   "detail": "কার্ডের পেছনের নম্বরটি বিশ্বাস করা যায়।"
                 }
               ],
-              "tip": "এ ধরনের কেনাকাটার নোটিশ জালিয়াতি ধরতে সাহায্য করে। কখনো না কেনা কিছুর নোটিশ পেলে মেসেজের নম্বরে নয়, কার্ডের পেছনে থাকা নম্বরে ফোন করুন।"
+              "tip": "এ ধরনের কেনাকাটার নোটিশ জালিয়াতি ধরতে সাহায্য করে। কখনো না কেনা কিছুর নোটিশ পেলে মেসেজের নম্বরে নয়, কার্ডের পেছনে থাকা নম্বরে ফোন করুন।",
+              "nextSteps": [
+                {
+                  "label": "সাথে সাথে কার্ড বাতিল করা",
+                  "note": "কেনাকাটাটি আপনিই করেছেন, তাই কোনো সমস্যা নেই। আপনি না করে থাকলে কার্ডে লেখা নম্বরে ফোন করাই ঠিক হতো।"
+                },
+                {
+                  "label": "নিশ্চিত করতে কার্ডের নম্বর লিখে উত্তর দেওয়া",
+                  "note": "টেক্সটে কখনো কার্ডের নম্বর পাঠাবেন না। মেসেজটি তা চায়নি, আর আসল ব্যাংকও চাইবে না।"
+                },
+                {
+                  "label": "কিছু না করা, কারণ কেনাকাটাটি আপনিই করেছেন",
+                  "note": "সতর্কবার্তাটি আপনার কেনাকাটার সাথে মেলে, আর বলছে কিছু করার দরকার নেই।"
+                }
+              ]
             },
             "zh": {
               "context": "您刚刚用 Chase 借记卡在 GreenGrocer 买了菜。",
@@ -1403,7 +1802,21 @@
                   "detail": "卡背面的电话号码是您可以信任的。"
                 }
               ],
-              "tip": "像这样的消费提醒能帮您发现盗刷。如果收到一笔您没买过的东西的提醒，请拨打卡背面的电话号码，不要打短信里的号码。"
+              "tip": "像这样的消费提醒能帮您发现盗刷。如果收到一笔您没买过的东西的提醒，请拨打卡背面的电话号码，不要打短信里的号码。",
+              "nextSteps": [
+                {
+                  "label": "马上注销您的卡",
+                  "note": "这笔消费是您自己的，所以没有问题。如果不是您消费的，就应该拨打卡上的电话号码。"
+                },
+                {
+                  "label": "回复您的卡号来确认",
+                  "note": "永远不要用短信发送卡号。这条短信没有要，真正的银行也不会要。"
+                },
+                {
+                  "label": "什么都不用做，因为是您自己消费的",
+                  "note": "这条提醒和您买的东西相符，而且说明无需任何操作。"
+                }
+              ]
             }
           }
         },
@@ -1512,10 +1925,10 @@
           "channel": "text",
           "isScam": false,
           "category": "Real bill reminder",
-          "sender": "BrightGrid Energy (61804)",
+          "sender": "(555) 380-5000",
           "time": "Monday, 9:00 AM",
           "context": "You have an account with BrightGrid Energy and signed up for bill reminders by text.",
-          "message": "BrightGrid Energy: Your November bill of $72.18 is ready and is due Nov 20. Pay in the BrightGrid app or by calling the number on your bill.",
+          "message": "BrightGrid Energy: Your November bill of $72.18 is ready and is due Nov 20. You can pay in the BrightGrid app, by mail, or by calling the number printed on your bill.",
           "signs": [
             {
               "title": "You signed up for it.",
@@ -1534,7 +1947,7 @@
           "translations": {
             "es": {
               "context": "Usted tiene una cuenta con BrightGrid Energy y se inscribió para recibir recordatorios de factura por mensaje de texto.",
-              "message": "BrightGrid Energy: Su factura de noviembre por $72.18 está lista y vence el 20 de noviembre. Pague en la aplicación de BrightGrid o llamando al número que aparece en su factura.",
+              "message": "BrightGrid Energy: Su factura de noviembre por $72.18 está lista y vence el 20 de noviembre. Puede pagar en la aplicación de BrightGrid, por correo o llamando al número impreso en su factura.",
               "signs": [
                 {
                   "title": "Usted lo pidió.",
@@ -1553,7 +1966,7 @@
             },
             "bn": {
               "context": "BrightGrid Energy-তে আপনার অ্যাকাউন্ট আছে এবং আপনি টেক্সটে বিলের রিমাইন্ডার পাওয়ার জন্য সাইন আপ করেছেন।",
-              "message": "BrightGrid Energy: আপনার নভেম্বরের $72.18 বিল তৈরি, পরিশোধের শেষ তারিখ ২০ নভেম্বর। BrightGrid অ্যাপে অথবা বিলে থাকা নম্বরে ফোন করে পরিশোধ করুন।",
+              "message": "BrightGrid Energy: আপনার নভেম্বরের $72.18 বিল তৈরি, পরিশোধের শেষ তারিখ ২০ নভেম্বর। BrightGrid অ্যাপে, ডাকযোগে, অথবা বিলে ছাপা নম্বরে ফোন করে পরিশোধ করতে পারেন।",
               "signs": [
                 {
                   "title": "আপনি এটি চেয়েছিলেন।",
@@ -1572,7 +1985,7 @@
             },
             "zh": {
               "context": "您在 BrightGrid Energy 有一个账户，并订阅了短信账单提醒。",
-              "message": "BrightGrid Energy：您 11 月的账单 72.18 美元已出，付款截止日期为 11 月 20 日。请在 BrightGrid 应用里付款，或拨打账单上的电话号码。",
+              "message": "BrightGrid Energy：您 11 月的账单 72.18 美元已出，付款截止日期为 11 月 20 日。您可以在 BrightGrid 应用里付款、邮寄付款，或拨打账单上印的电话号码付款。",
               "signs": [
                 {
                   "title": "您订阅过。",
@@ -1599,7 +2012,7 @@
           "sender": "(555) 390-2214",
           "time": "Tuesday, 3:30 PM",
           "context": "You signed up for a chair yoga class at the Eastside Community Center.",
-          "message": "Eastside Community Center: This week's chair yoga class moves to Thursday at 10 AM because of the holiday. See you there!",
+          "message": "Eastside Community Center: This week's chair yoga class moves to Thursday at 10 AM because of the holiday. The full December schedule is at eastsidecc.org. See you there!",
           "signs": [
             {
               "title": "It's about something you joined.",
@@ -1607,7 +2020,7 @@
             },
             {
               "title": "It only gives information.",
-              "detail": "A schedule change, with nothing to tap, pay, or reply to."
+              "detail": "It's a schedule change. It mentions the center's website, but you can also call the center or ask at the desk."
             },
             {
               "title": "Nothing is urgent or scary.",
@@ -1622,7 +2035,7 @@
           "translations": {
             "es": {
               "context": "Usted se inscribió en una clase de yoga en silla en el Eastside Community Center.",
-              "message": "Eastside Community Center: La clase de yoga en silla de esta semana se cambia al jueves a las 10 a. m. por el día festivo. ¡Nos vemos allí!",
+              "message": "Eastside Community Center: La clase de yoga en silla de esta semana se cambia al jueves a las 10 a. m. por el día festivo. El horario completo de diciembre está en eastsidecc.org. ¡Nos vemos allí!",
               "signs": [
                 {
                   "title": "Es sobre algo en lo que usted se inscribió.",
@@ -1630,7 +2043,7 @@
                 },
                 {
                   "title": "Solo da información.",
-                  "detail": "Un cambio de horario, sin nada que tocar, pagar ni responder."
+                  "detail": "Es un cambio de horario. Menciona el sitio web del centro, pero también puede llamar al centro o preguntar en la recepción."
                 },
                 {
                   "title": "Nada es urgente ni da miedo.",
@@ -1645,7 +2058,7 @@
             },
             "bn": {
               "context": "আপনি Eastside Community Center-এ একটি চেয়ার যোগব্যায়াম ক্লাসে নাম লিখিয়েছেন।",
-              "message": "Eastside Community Center: ছুটির কারণে এই সপ্তাহের চেয়ার যোগব্যায়াম ক্লাস বৃহস্পতিবার সকাল ১০টায় সরানো হয়েছে। সেখানে দেখা হবে!",
+              "message": "Eastside Community Center: ছুটির কারণে এই সপ্তাহের চেয়ার যোগব্যায়াম ক্লাস বৃহস্পতিবার সকাল ১০টায় সরানো হয়েছে। ডিসেম্বরের পুরো সময়সূচি আছে eastsidecc.org-এ। সেখানে দেখা হবে!",
               "signs": [
                 {
                   "title": "এটি আপনার যোগ দেওয়া কিছু নিয়ে।",
@@ -1653,7 +2066,7 @@
                 },
                 {
                   "title": "এটি শুধু তথ্য দেয়।",
-                  "detail": "শুধু সময় বদলের খবর। চাপ দেওয়া, টাকা দেওয়া বা উত্তর দেওয়ার কিছু নেই।"
+                  "detail": "এটি সময় বদলের খবর। এতে সেন্টারের ওয়েবসাইটের কথা আছে, তবে আপনি সেন্টারে ফোনও করতে পারেন বা ডেস্কে জিজ্ঞেস করতে পারেন।"
                 },
                 {
                   "title": "কোনো তাড়া বা ভয় নেই।",
@@ -1668,7 +2081,7 @@
             },
             "zh": {
               "context": "您报名了 Eastside 社区中心的椅子瑜伽课。",
-              "message": "Eastside 社区中心：因为节假日，本周的椅子瑜伽课改到星期四上午 10 点。到时见！",
+              "message": "Eastside 社区中心：因为节假日，本周的椅子瑜伽课改到星期四上午 10 点。12 月的完整课表在 eastsidecc.org。到时见！",
               "signs": [
                 {
                   "title": "说的是您参加的活动。",
@@ -1676,7 +2089,7 @@
                 },
                 {
                   "title": "它只是告诉您消息。",
-                  "detail": "只是时间调整，没有要点、要付或要回复的东西。"
+                  "detail": "这是时间调整。它提到了中心的网站，但您也可以打电话给中心，或到前台询问。"
                 },
                 {
                   "title": "没有紧急或吓人的内容。",
@@ -1778,7 +2191,7 @@
           "category": "\"New number\" family scam",
           "sender": "(555) 471-8826",
           "time": "Today, 11:54 AM",
-          "message": "Hi Mom, it's me. I dropped my phone and this is my new number. Can you save it? Also I need help paying a bill today, I'll pay you back this weekend.",
+          "message": "Hi Mom, it's me. I dropped my phone and this is my new number. Can you help me pay a bill today? I'll pay you back this weekend.",
           "signs": [
             {
               "title": "A \"new number\" with no name.",
@@ -1794,9 +2207,26 @@
             }
           ],
           "tip": "Don't send money or save the number. Call your child at the number you already have saved and ask if they changed phones.",
+          "nextSteps": [
+            {
+              "result": "weak",
+              "label": "Ask a question only your child could answer",
+              "note": "Scammers can find family details online, so a good answer isn't proof. Calling the old number is."
+            },
+            {
+              "result": "risky",
+              "label": "Save the new number under your child's name",
+              "note": "If it's a scammer, their next messages would show up under your child's name."
+            },
+            {
+              "result": "good",
+              "label": "Call your child at the old number",
+              "note": "If your child answers the old number, you know the text is fake."
+            }
+          ],
           "translations": {
             "es": {
-              "message": "Hola, mamá, soy yo. Se me cayó el teléfono y este es mi número nuevo. ¿Lo puedes guardar? Además, necesito ayuda para pagar una cuenta hoy, te lo devuelvo este fin de semana.",
+              "message": "Hola, mamá, soy yo. Se me cayó el teléfono y este es mi número nuevo. ¿Me puedes ayudar a pagar una cuenta hoy? Te lo devuelvo este fin de semana.",
               "signs": [
                 {
                   "title": "Un «número nuevo» sin nombre.",
@@ -1811,10 +2241,24 @@
                   "detail": "«Hoy» le empuja a pagar antes de poder comprobar con su familiar real."
                 }
               ],
-              "tip": "No envíe dinero ni guarde el número. Llame a su hijo o hija al número que ya tiene guardado y pregúntele si cambió de teléfono."
+              "tip": "No envíe dinero ni guarde el número. Llame a su hijo o hija al número que ya tiene guardado y pregúntele si cambió de teléfono.",
+              "nextSteps": [
+                {
+                  "label": "Hacer una pregunta que solo su hijo o hija sabría responder",
+                  "note": "Los estafadores pueden encontrar datos familiares en internet, así que una buena respuesta no es prueba. Llamar al número de antes es mejor."
+                },
+                {
+                  "label": "Guardar el número nuevo con el nombre de su hijo o hija",
+                  "note": "Si es un estafador, sus próximos mensajes aparecerían con el nombre de su hijo o hija."
+                },
+                {
+                  "label": "Llamar a su hijo o hija al número de antes",
+                  "note": "Si su hijo o hija contesta en el número de antes, usted sabrá que el mensaje es falso."
+                }
+              ]
             },
             "bn": {
-              "message": "হাই মা, আমি। আমার ফোন পড়ে গেছে, এটা আমার নতুন নম্বর। নম্বরটা সেভ করবে? আর আজ একটা বিল দিতে তোমার সাহায্য লাগবে, এই সপ্তাহের শেষে ফেরত দিয়ে দেব।",
+              "message": "হাই মা, আমি। আমার ফোন পড়ে গেছে, এটা আমার নতুন নম্বর। আজ একটা বিল দিতে সাহায্য করতে পারবে? এই সপ্তাহের শেষে ফেরত দিয়ে দেব।",
               "signs": [
                 {
                   "title": "নাম ছাড়া “নতুন নম্বর”।",
@@ -1829,10 +2273,24 @@
                   "detail": "“আজই” কথাটি আপনার আসল আত্মীয়ের সাথে যাচাই করার আগেই টাকা দিতে চাপ দেয়।"
                 }
               ],
-              "tip": "টাকা পাঠাবেন না, নম্বরটিও সেভ করবেন না। আপনার সন্তানের আগে থেকে সেভ করা নম্বরে ফোন করে জিজ্ঞেস করুন সে ফোন বদলেছে কি না।"
+              "tip": "টাকা পাঠাবেন না, নম্বরটিও সেভ করবেন না। আপনার সন্তানের আগে থেকে সেভ করা নম্বরে ফোন করে জিজ্ঞেস করুন সে ফোন বদলেছে কি না।",
+              "nextSteps": [
+                {
+                  "label": "এমন প্রশ্ন করা যার উত্তর শুধু আপনার সন্তানই জানে",
+                  "note": "প্রতারকেরা ইন্টারনেটে পরিবারের তথ্য খুঁজে পেতে পারে, তাই ঠিক উত্তর পেলেও তা প্রমাণ নয়। পুরোনো নম্বরে ফোন করা বেশি ভালো।"
+                },
+                {
+                  "label": "নতুন নম্বরটি সন্তানের নামে সেভ করা",
+                  "note": "এটি প্রতারক হলে তার পরের মেসেজগুলো আপনার সন্তানের নামে দেখাবে।"
+                },
+                {
+                  "label": "সন্তানের পুরোনো নম্বরে ফোন করা",
+                  "note": "পুরোনো নম্বরে সন্তান ফোন ধরলে বুঝবেন মেসেজটি ভুয়া।"
+                }
+              ]
             },
             "zh": {
-              "message": "妈，是我。我手机摔坏了，这是我的新号码。您能存一下吗？还有，我今天需要您帮我付一笔账单，周末就还您。",
+              "message": "妈，是我。我手机摔坏了，这是我的新号码。您今天能帮我付一笔账单吗？周末就还您。",
               "signs": [
                 {
                   "title": "一个没有名字的“新号码”。",
@@ -1847,7 +2305,21 @@
                   "detail": "“今天”是逼您在还没向真正的家人核实之前就付钱。"
                 }
               ],
-              "tip": "不要寄钱，也不要存这个号码。用您本来存着的号码打给您的孩子，问问他们是不是换了手机。"
+              "tip": "不要寄钱，也不要存这个号码。用您本来存着的号码打给您的孩子，问问他们是不是换了手机。",
+              "nextSteps": [
+                {
+                  "label": "问一个只有您孩子才答得出的问题",
+                  "note": "骗子可以在网上找到家庭信息，所以答对了也不能证明什么。打原来的号码更可靠。"
+                },
+                {
+                  "label": "把新号码存成您孩子的名字",
+                  "note": "如果对方是骗子，以后他的短信就会显示您孩子的名字。"
+                },
+                {
+                  "label": "拨打您孩子原来的号码",
+                  "note": "如果您的孩子接了原来的号码，您就知道这条短信是假的。"
+                }
+              ]
             }
           }
         },
@@ -1861,8 +2333,8 @@
           "message": "Hey Mom, call me when you get a chance. No rush. I want to talk about plans for Thanksgiving.",
           "signs": [
             {
-              "title": "It's from a saved contact.",
-              "detail": "It shows his name, from the number you already have."
+              "title": "You can check by calling him.",
+              "detail": "A name on the screen can be faked, but calling Daniel yourself, at the number you have saved, reaches him."
             },
             {
               "title": "It says \"no rush.\"",
@@ -1873,14 +2345,14 @@
               "detail": "No money, no gift cards, no codes, and no secrets."
             }
           ],
-          "tip": "Scammers sometimes text from an unknown number, saying they're your child with a new phone. This one comes from his saved number and asks for nothing. Calling back on a saved number is always safe.",
+          "tip": "Call Daniel at the number you have saved. That works even if a message turns out to be fake, because you reach the real person.",
           "translations": {
             "es": {
               "message": "Hola, mamá, llámame cuando puedas. Sin prisa. Quiero hablar de los planes para el Día de Acción de Gracias.",
               "signs": [
                 {
-                  "title": "Viene de un contacto guardado.",
-                  "detail": "Muestra su nombre, desde el número que usted ya tiene."
+                  "title": "Puede verificarlo llamándolo.",
+                  "detail": "Un nombre en la pantalla puede ser falso, pero si usted llama a Daniel al número que tiene guardado, habla con él."
                 },
                 {
                   "title": "Dice «sin prisa».",
@@ -1891,14 +2363,14 @@
                   "detail": "Ni dinero, ni tarjetas de regalo, ni códigos, ni secretos."
                 }
               ],
-              "tip": "A veces los estafadores escriben desde un número desconocido diciendo que son su hijo con un teléfono nuevo. Este mensaje viene del número guardado de su hijo y no pide nada. Devolver la llamada a un número guardado siempre es seguro."
+              "tip": "Llame a Daniel al número que usted tiene guardado. Eso funciona aunque un mensaje resulte ser falso, porque usted llega a la persona real."
             },
             "bn": {
               "message": "মা, সময় পেলে আমাকে ফোন দিও। তাড়া নেই। থ্যাংকসগিভিংয়ের পরিকল্পনা নিয়ে কথা বলতে চাই।",
               "signs": [
                 {
-                  "title": "এটি সেভ করা নম্বর থেকে এসেছে।",
-                  "detail": "এতে তার নাম দেখা যাচ্ছে, আপনার কাছে আগে থেকে থাকা নম্বর থেকে।"
+                  "title": "তাকে ফোন করে যাচাই করতে পারেন।",
+                  "detail": "পর্দার নাম ভুয়া হতে পারে, কিন্তু আপনি নিজে সেভ করা নম্বরে Daniel-কে ফোন করলে তার কাছেই পৌঁছাবেন।"
                 },
                 {
                   "title": "এতে লেখা “তাড়া নেই”।",
@@ -1909,14 +2381,14 @@
                   "detail": "টাকা, গিফট কার্ড, কোড বা গোপনীয়তা কিছুই চায় না।"
                 }
               ],
-              "tip": "প্রতারকেরা কখনও কখনও অচেনা নম্বর থেকে মেসেজ পাঠিয়ে বলে যে তারা নতুন ফোন নেওয়া আপনার সন্তান। এই মেসেজটি আপনার ছেলের সেভ করা নম্বর থেকে এসেছে এবং কিছুই চায় না। সেভ করা নম্বরে ফিরে ফোন করা সবসময় নিরাপদ।"
+              "tip": "আপনার সেভ করা নম্বরে Daniel-কে ফোন করুন। কোনো মেসেজ ভুয়া হলেও এতে কাজ হয়, কারণ আপনি আসল মানুষটির কাছেই পৌঁছান।"
             },
             "zh": {
               "message": "妈，有空的时候给我打个电话。不着急。我想和您商量一下感恩节的安排。",
               "signs": [
                 {
-                  "title": "它来自已保存的联系人。",
-                  "detail": "它显示他的名字，来自您本来就有的号码。"
+                  "title": "打给他就能核实。",
+                  "detail": "屏幕上的名字可以伪造，但您自己用保存的号码打给 Daniel，联系到的就是他本人。"
                 },
                 {
                   "title": "它说“不着急”。",
@@ -1927,7 +2399,7 @@
                   "detail": "不要钱、不要礼品卡、不要验证码，也不要您保密。"
                 }
               ],
-              "tip": "骗子有时会用陌生号码发短信，说自己是您换了新手机的孩子。这条来自您儿子已保存的号码，而且什么都不要。回拨已保存的号码，永远是安全的。"
+              "tip": "用您保存的号码打给 Daniel。即使短信是假的，这个办法也管用，因为您联系到的是他本人。"
             }
           }
         },
@@ -1936,10 +2408,10 @@
           "channel": "text",
           "isScam": true,
           "category": "Fake government notice",
-          "sender": "(555) 902-3317",
+          "sender": "Benefits Office",
           "time": "Thursday, 10:05 AM",
           "context": "You have Medicare.",
-          "message": "U.S. Benefits Office: Your Medicare card will be deactivated in 24 hours due to a records error. Call 1-555-207-4410 now and verify your Social Security number to keep your benefits.",
+          "message": "U.S. Benefits Office: Your Medicare card will be deactivated in 24 hours. Call 1-555-207-4410 now and verify your Social Security number.",
           "signs": [
             {
               "title": "It pretends to be the government.",
@@ -1962,7 +2434,7 @@
           "translations": {
             "es": {
               "context": "Usted tiene Medicare.",
-              "message": "U.S. Benefits Office: Su tarjeta de Medicare será desactivada en 24 horas por un error en los registros. Llame ahora al 1-555-207-4410 y verifique su número de Seguro Social para conservar sus beneficios.",
+              "message": "U.S. Benefits Office: Su tarjeta de Medicare será desactivada en 24 horas. Llame ahora al 1-555-207-4410 y verifique su número de Seguro Social.",
               "signs": [
                 {
                   "title": "Se hace pasar por el gobierno.",
@@ -1985,7 +2457,7 @@
             },
             "bn": {
               "context": "আপনার মেডিকেয়ার আছে।",
-              "message": "U.S. Benefits Office: রেকর্ডে ভুলের কারণে ২৪ ঘণ্টার মধ্যে আপনার Medicare কার্ড বন্ধ করে দেওয়া হবে। আপনার সুবিধা চালু রাখতে এখনই 1-555-207-4410 নম্বরে ফোন করে আপনার সোশ্যাল সিকিউরিটি নম্বর যাচাই করুন।",
+              "message": "U.S. Benefits Office: ২৪ ঘণ্টার মধ্যে আপনার Medicare কার্ড বন্ধ করে দেওয়া হবে। এখনই 1-555-207-4410 নম্বরে ফোন করে আপনার সোশ্যাল সিকিউরিটি নম্বর যাচাই করুন।",
               "signs": [
                 {
                   "title": "এটি সরকারি অফিস সেজে আসে।",
@@ -2008,7 +2480,7 @@
             },
             "zh": {
               "context": "您有 Medicare。",
-              "message": "美国福利办公室：由于记录错误，您的 Medicare 卡将在 24 小时内被停用。请立即拨打 1-555-207-4410 并核实您的社会安全号码，以保留您的福利。",
+              "message": "美国福利办公室：您的 Medicare 卡将在 24 小时内被停用。请立即拨打 1-555-207-4410 并核实您的社会安全号码。",
               "signs": [
                 {
                   "title": "它冒充政府。",
@@ -2039,7 +2511,7 @@
           "sender": "Walgreens",
           "time": "Friday, 10:00 AM",
           "context": "You get your prescriptions at Walgreens and agreed to receive its texts.",
-          "message": "Walgreens: Flu shots are now available at your Main St store. No appointment needed. Reply STOP to opt out.",
+          "message": "Walgreens: Flu shots are now available at your Main St store. Walk in any day, or book a time at walgreens.com or by calling the store. Reply STOP to opt out.",
           "signs": [
             {
               "title": "It's from a store you use.",
@@ -2047,7 +2519,7 @@
             },
             {
               "title": "It's just an announcement.",
-              "detail": "No link, no payment, and no deadline."
+              "detail": "No payment and no deadline. You don't have to use the web address. You can walk in or call."
             },
             {
               "title": "You decide what to do.",
@@ -2058,7 +2530,7 @@
           "translations": {
             "es": {
               "context": "Usted recoge sus medicamentos en Walgreens y aceptó recibir sus mensajes.",
-              "message": "Walgreens: Ya hay vacunas contra la gripe en su tienda de Main St. No necesita cita. Responda STOP para dejar de recibir mensajes.",
+              "message": "Walgreens: Ya hay vacunas contra la gripe en su tienda de Main St. Vaya cualquier día sin cita, o reserve una hora en walgreens.com o llamando a la tienda. Responda STOP para dejar de recibir mensajes.",
               "signs": [
                 {
                   "title": "Viene de una tienda que usted usa.",
@@ -2066,7 +2538,7 @@
                 },
                 {
                   "title": "Es solo un anuncio.",
-                  "detail": "Sin enlace, sin pago y sin fecha límite."
+                  "detail": "Sin pago y sin fecha límite. No tiene que usar la dirección web. Puede ir en persona o llamar."
                 },
                 {
                   "title": "Usted decide qué hacer.",
@@ -2077,7 +2549,7 @@
             },
             "bn": {
               "context": "আপনি Walgreens থেকে ওষুধ নেন এবং তাদের মেসেজ পেতে রাজি হয়েছেন।",
-              "message": "Walgreens: আপনার Main St শাখায় এখন ফ্লুর টিকা পাওয়া যাচ্ছে। অ্যাপয়েন্টমেন্ট লাগবে না। মেসেজ বন্ধ করতে STOP লিখে উত্তর দিন।",
+              "message": "Walgreens: আপনার Main St শাখায় এখন ফ্লুর টিকা পাওয়া যাচ্ছে। যেকোনো দিন চলে আসুন, অথবা walgreens.com-এ বা দোকানে ফোন করে সময় ঠিক করুন। মেসেজ বন্ধ করতে STOP লিখে উত্তর দিন।",
               "signs": [
                 {
                   "title": "এটি আপনার পরিচিত দোকান থেকে এসেছে।",
@@ -2085,7 +2557,7 @@
                 },
                 {
                   "title": "এটি শুধু একটি ঘোষণা।",
-                  "detail": "কোনো লিংক, টাকা বা সময়সীমা নেই।"
+                  "detail": "কোনো টাকা বা সময়সীমা নেই। ওয়েব ঠিকানাটি ব্যবহার করতেই হবে এমন নয়। আপনি নিজে যেতে পারেন বা ফোন করতে পারেন।"
                 },
                 {
                   "title": "কী করবেন, তা আপনিই ঠিক করবেন।",
@@ -2096,7 +2568,7 @@
             },
             "zh": {
               "context": "您在 Walgreens 取处方药，并同意接收它的短信。",
-              "message": "Walgreens：您所在的 Main St 门店现已提供流感疫苗接种，无需预约。回复 STOP 退订。",
+              "message": "Walgreens：您所在的 Main St 门店现已提供流感疫苗接种。任何一天都可以直接前往，也可以在 walgreens.com 或打电话给门店预约时间。回复 STOP 退订。",
               "signs": [
                 {
                   "title": "它来自您常去的商店。",
@@ -2104,7 +2576,7 @@
                 },
                 {
                   "title": "它只是一则通知。",
-                  "detail": "没有链接，不用付款，也没有期限。"
+                  "detail": "不用付款，也没有期限。您不必使用那个网址，可以直接去门店或打电话。"
                 },
                 {
                   "title": "怎么做由您决定。",
@@ -2152,6 +2624,23 @@
             }
           ],
           "tip": "Don't call the number in the email. Check your bank or card statement yourself. If there's a charge you don't know, call the number on the back of your card.",
+          "nextSteps": [
+            {
+              "result": "good",
+              "label": "Check your card statement for the charge",
+              "note": "If the charge isn't there, the email made it up. If it is, call the number on your card."
+            },
+            {
+              "result": "risky",
+              "label": "Call the refund department in the email",
+              "note": "That number reaches the scammer, who will try to get into your computer or bank account."
+            },
+            {
+              "result": "risky",
+              "label": "Reply and ask for your money back",
+              "note": "Your reply goes to the scammer, who will ask for your bank details to send a \"refund.\""
+            }
+          ],
           "translations": {
             "es": {
               "context": "Usted tiene un programa antivirus en su computadora.",
@@ -2175,7 +2664,21 @@
                   "detail": "Los correos falsos de renovación se envían a muchas personas, y algunas sí tienen un programa de seguridad. Revise el estado de cuenta de su tarjeta, no el número del correo."
                 }
               ],
-              "tip": "No llame al número del correo. Revise usted mismo el estado de cuenta de su banco o tarjeta. Si hay un cobro que no reconoce, llame al número que aparece detrás de su tarjeta."
+              "tip": "No llame al número del correo. Revise usted mismo el estado de cuenta de su banco o tarjeta. Si hay un cobro que no reconoce, llame al número que aparece detrás de su tarjeta.",
+              "nextSteps": [
+                {
+                  "label": "Buscar el cargo en el estado de cuenta de su tarjeta",
+                  "note": "Si el cargo no aparece, el correo lo inventó. Si aparece, llame al número de su tarjeta."
+                },
+                {
+                  "label": "Llamar al departamento de reembolsos del correo",
+                  "note": "Ese número lleva al estafador, que intentará entrar en su computadora o en su cuenta bancaria."
+                },
+                {
+                  "label": "Responder y pedir que le devuelvan el dinero",
+                  "note": "Su respuesta le llega al estafador, que le pedirá sus datos bancarios para enviarle un \"reembolso\"."
+                }
+              ]
             },
             "bn": {
               "context": "আপনার কম্পিউটারে অ্যান্টিভাইরাস সফটওয়্যার আছে।",
@@ -2199,7 +2702,21 @@
                   "detail": "ভুয়া নবায়নের ইমেইল অনেক মানুষকে পাঠানো হয়, আর তাদের কারও কারও সত্যিই নিরাপত্তা সফটওয়্যার আছে। ইমেইলের নম্বরে নয়, আপনার কার্ডের স্টেটমেন্ট দেখে যাচাই করুন।"
                 }
               ],
-              "tip": "ইমেইলের নম্বরে ফোন করবেন না। নিজে আপনার ব্যাংক বা কার্ডের স্টেটমেন্ট দেখুন। অচেনা কোনো চার্জ থাকলে কার্ডের পেছনে লেখা নম্বরে ফোন করুন।"
+              "tip": "ইমেইলের নম্বরে ফোন করবেন না। নিজে আপনার ব্যাংক বা কার্ডের স্টেটমেন্ট দেখুন। অচেনা কোনো চার্জ থাকলে কার্ডের পেছনে লেখা নম্বরে ফোন করুন।",
+              "nextSteps": [
+                {
+                  "label": "কার্ডের স্টেটমেন্টে টাকা কাটা হয়েছে কি না দেখা",
+                  "note": "সেখানে না থাকলে ইমেইলের কথা বানানো। থাকলে কার্ডে লেখা নম্বরে ফোন করুন।"
+                },
+                {
+                  "label": "ইমেইলে দেওয়া রিফান্ড বিভাগে ফোন করা",
+                  "note": "ওই নম্বরে প্রতারকই ধরবে, আর আপনার কম্পিউটার বা ব্যাংক অ্যাকাউন্টে ঢোকার চেষ্টা করবে।"
+                },
+                {
+                  "label": "উত্তর দিয়ে টাকা ফেরত চাওয়া",
+                  "note": "আপনার উত্তর প্রতারকের কাছেই যাবে, আর সে \"রিফান্ড\" পাঠানোর কথা বলে ব্যাংকের তথ্য চাইবে।"
+                }
+              ]
             },
             "zh": {
               "context": "您的电脑上装了杀毒软件。",
@@ -2223,7 +2740,21 @@
                   "detail": "假的续费邮件会发给很多人，其中有些人确实装了安全软件。请查看您的银行卡对账单，而不是打邮件里的电话。"
                 }
               ],
-              "tip": "不要打邮件里的电话。自己查看您的银行或信用卡对账单。如果有您不认识的扣款，请拨打卡背面的电话号码。"
+              "tip": "不要打邮件里的电话。自己查看您的银行或信用卡对账单。如果有您不认识的扣款，请拨打卡背面的电话号码。",
+              "nextSteps": [
+                {
+                  "label": "在卡的账单里查这笔扣款",
+                  "note": "如果账单上没有，就是邮件编造的。如果有，请拨打卡上的电话号码。"
+                },
+                {
+                  "label": "拨打邮件里的退款部门电话",
+                  "note": "那个号码打过去就是骗子，他会想办法进入您的电脑或银行账户。"
+                },
+                {
+                  "label": "回复并要求退钱",
+                  "note": "您的回复会发到骗子那里，他会以“退款”为由要您的银行信息。"
+                }
+              ]
             }
           }
         },
@@ -2358,6 +2889,23 @@
             }
           ],
           "tip": "Don't buy anything or reply. Call Linda or the community center using a number you already have, and ask if she really sent it.",
+          "nextSteps": [
+            {
+              "result": "risky",
+              "label": "Reply to ask if it's really Linda",
+              "note": "Your reply goes to whoever sent the email, and they will say yes."
+            },
+            {
+              "result": "risky",
+              "label": "Buy the cards, since it's for a good cause",
+              "note": "Once someone has the numbers from the cards, the money is gone."
+            },
+            {
+              "result": "good",
+              "label": "Call the center and ask for Linda",
+              "note": "You reach the real Linda, using a number you already have."
+            }
+          ],
           "translations": {
             "es": {
               "context": "Usted toma una clase en Eastside Community Center. Linda Park es la directora del centro.",
@@ -2377,7 +2925,21 @@
                   "detail": "Usa el nombre de Linda, pero viene de una cuenta gratuita de Gmail que cualquiera puede abrir, no del correo del centro."
                 }
               ],
-              "tip": "No compre nada ni responda. Llame a Linda o al centro comunitario a un número que ya tenga y pregunte si de verdad ella lo envió."
+              "tip": "No compre nada ni responda. Llame a Linda o al centro comunitario a un número que ya tenga y pregunte si de verdad ella lo envió.",
+              "nextSteps": [
+                {
+                  "label": "Responder para preguntar si de verdad es Linda",
+                  "note": "Su respuesta le llega a quien envió el correo, y le dirá que sí."
+                },
+                {
+                  "label": "Comprar las tarjetas, porque es por una buena causa",
+                  "note": "Cuando alguien tiene los números de las tarjetas, el dinero ya se perdió."
+                },
+                {
+                  "label": "Llamar al centro y preguntar por Linda",
+                  "note": "Habla con la verdadera Linda, usando un número que usted ya tiene."
+                }
+              ]
             },
             "bn": {
               "context": "আপনি Eastside Community Center-এ একটি ক্লাস করেন। Linda Park সেখানকার পরিচালক।",
@@ -2397,7 +2959,21 @@
                   "detail": "এতে Linda-র নাম আছে, কিন্তু এটি এসেছে বিনামূল্যের একটি Gmail অ্যাকাউন্ট থেকে, যা যে কেউ খুলতে পারে। সেন্টারের নিজস্ব ইমেইল থেকে নয়।"
                 }
               ],
-              "tip": "কিছু কিনবেন না, উত্তরও দেবেন না। আপনার কাছে আগে থেকে থাকা নম্বরে Linda বা কমিউনিটি সেন্টারে ফোন করে জিজ্ঞেস করুন, সত্যিই তিনি পাঠিয়েছেন কি না।"
+              "tip": "কিছু কিনবেন না, উত্তরও দেবেন না। আপনার কাছে আগে থেকে থাকা নম্বরে Linda বা কমিউনিটি সেন্টারে ফোন করে জিজ্ঞেস করুন, সত্যিই তিনি পাঠিয়েছেন কি না।",
+              "nextSteps": [
+                {
+                  "label": "উত্তর দিয়ে জিজ্ঞেস করা তিনি সত্যিই Linda কি না",
+                  "note": "যে ইমেইলটি পাঠিয়েছে, আপনার উত্তর তার কাছেই যাবে, আর সে হ্যাঁ বলবে।"
+                },
+                {
+                  "label": "ভালো কাজের জন্য বলে কার্ডগুলো কেনা",
+                  "note": "কার্ডের নম্বর কারও হাতে গেলে টাকাটা আর থাকে না।"
+                },
+                {
+                  "label": "সেন্টারে ফোন করে Linda-কে চাওয়া",
+                  "note": "আপনার কাছে আগে থেকে থাকা নম্বর দিয়ে আসল Linda-র কাছে পৌঁছান।"
+                }
+              ]
             },
             "zh": {
               "context": "您在 Eastside 社区中心上课。Linda Park 是中心的主任。",
@@ -2417,7 +2993,21 @@
                   "detail": "它用了 Linda 的名字，但来自一个谁都能注册的免费 Gmail 邮箱，而不是中心自己的邮箱。"
                 }
               ],
-              "tip": "什么都不要买，也不要回复。用您本来就有的号码打给 Linda 或社区中心，问问是不是她真的发的。"
+              "tip": "什么都不要买，也不要回复。用您本来就有的号码打给 Linda 或社区中心，问问是不是她真的发的。",
+              "nextSteps": [
+                {
+                  "label": "回复询问是不是真的 Linda",
+                  "note": "您的回复会发给写这封邮件的人，而他会说是。"
+                },
+                {
+                  "label": "买礼品卡，毕竟是做好事",
+                  "note": "一旦别人拿到卡上的号码，钱就没了。"
+                },
+                {
+                  "label": "打电话到中心找 Linda",
+                  "note": "用您本来就有的号码，联系到的是真正的 Linda。"
+                }
+              ]
             }
           }
         },
@@ -2516,15 +3106,15 @@
           "subject": "Your ShopNow order has shipped",
           "time": "Today, 8:40 AM",
           "context": "Yesterday you ordered reading glasses from ShopNow.",
-          "message": "Hello,\n\nGood news! Your order of 2 pairs of reading glasses has shipped and should arrive Thursday.\n\nTo track or change your order, open the ShopNow app or sign in at shopnow.com and go to Your Orders.\n\nThanks for shopping with us,\nShopNow",
+          "message": "Hello,\n\nGood news! Your order of 2 pairs of reading glasses ($24.90) has shipped and should arrive Thursday.\n\nTo track or change your order, open the ShopNow app or sign in at shopnow.com and go to Your Orders.\n\nThanks for shopping with us,\nShopNow",
           "signs": [
             {
               "title": "It matches what you did.",
               "detail": "You really did order reading glasses yesterday."
             },
             {
-              "title": "It comes from the store's own address.",
-              "detail": "The email ends in @shopnow.com, the store's real website."
+              "title": "You can check it without the email.",
+              "detail": "The order will show in the ShopNow app. The sender's address looks right too, but an address can be faked, so it isn't proof."
             },
             {
               "title": "It doesn't rush you or ask for anything.",
@@ -2536,15 +3126,15 @@
             "es": {
               "context": "Ayer usted pidió anteojos para leer en ShopNow.",
               "subject": "Su pedido de ShopNow fue enviado",
-              "message": "Hola:\n\n¡Buenas noticias! Su pedido de 2 pares de anteojos para leer fue enviado y debería llegar el jueves.\n\nPara seguir o cambiar su pedido, abra la aplicación de ShopNow o inicie sesión en shopnow.com y vaya a Sus pedidos.\n\nGracias por comprar con nosotros,\nShopNow",
+              "message": "Hola:\n\n¡Buenas noticias! Su pedido de 2 pares de anteojos para leer ($24.90) fue enviado y debería llegar el jueves.\n\nPara seguir o cambiar su pedido, abra la aplicación de ShopNow o inicie sesión en shopnow.com y vaya a Sus pedidos.\n\nGracias por comprar con nosotros,\nShopNow",
               "signs": [
                 {
                   "title": "Coincide con lo que usted hizo.",
                   "detail": "Usted de verdad pidió anteojos para leer ayer."
                 },
                 {
-                  "title": "Viene de la dirección de la tienda.",
-                  "detail": "El correo termina en @shopnow.com, el sitio web real de la tienda."
+                  "title": "Puede verificarlo sin usar el correo.",
+                  "detail": "El pedido aparecerá en la aplicación de ShopNow. La dirección del remitente también parece correcta, pero una dirección se puede falsificar, así que no es una prueba."
                 },
                 {
                   "title": "No le apura ni le pide nada.",
@@ -2556,15 +3146,15 @@
             "bn": {
               "context": "গতকাল আপনি ShopNow থেকে পড়ার চশমা অর্ডার করেছেন।",
               "subject": "আপনার ShopNow অর্ডার পাঠানো হয়েছে",
-              "message": "হ্যালো,\n\nসুখবর! আপনার ২ জোড়া পড়ার চশমার অর্ডার পাঠানো হয়েছে, বৃহস্পতিবার পৌঁছানোর কথা।\n\nঅর্ডার ট্র্যাক বা পরিবর্তন করতে ShopNow অ্যাপ খুলুন, অথবা shopnow.com-এ লগ ইন করে Your Orders-এ যান।\n\nআমাদের সাথে কেনাকাটার জন্য ধন্যবাদ,\nShopNow",
+              "message": "হ্যালো,\n\nসুখবর! আপনার ২ জোড়া পড়ার চশমার অর্ডার ($24.90) পাঠানো হয়েছে, বৃহস্পতিবার পৌঁছানোর কথা।\n\nঅর্ডার ট্র্যাক বা পরিবর্তন করতে ShopNow অ্যাপ খুলুন, অথবা shopnow.com-এ লগ ইন করে Your Orders-এ যান।\n\nআমাদের সাথে কেনাকাটার জন্য ধন্যবাদ,\nShopNow",
               "signs": [
                 {
                   "title": "আপনি যা করেছেন, তার সাথে মেলে।",
                   "detail": "আপনি সত্যিই গতকাল পড়ার চশমা অর্ডার করেছেন।"
                 },
                 {
-                  "title": "এটি দোকানের নিজস্ব ঠিকানা থেকে এসেছে।",
-                  "detail": "ইমেইলটির শেষে আছে @shopnow.com, যা দোকানের আসল ওয়েবসাইট।"
+                  "title": "ইমেইলটি ব্যবহার না করেই যাচাই করতে পারেন।",
+                  "detail": "ShopNow অ্যাপে অর্ডারটি দেখা যাবে। প্রেরকের ঠিকানাও ঠিক মনে হচ্ছে, তবে ঠিকানা নকল করা যায়, তাই এটি প্রমাণ নয়।"
                 },
                 {
                   "title": "তাড়াহুড়া করায় না, কিছু চায়ও না।",
@@ -2576,15 +3166,15 @@
             "zh": {
               "context": "昨天您在 ShopNow 订了老花镜。",
               "subject": "您的 ShopNow 订单已发货",
-              "message": "您好：\n\n好消息！您订购的 2 副老花镜已经发货，预计星期四送达。\n\n如需追踪或修改订单，请打开 ShopNow 应用，或登录 shopnow.com，进入“我的订单”。\n\n感谢您的惠顾，\nShopNow",
+              "message": "您好：\n\n好消息！您订购的 2 副老花镜（24.90 美元）已经发货，预计星期四送达。\n\n如需追踪或修改订单，请打开 ShopNow 应用，或登录 shopnow.com，进入“我的订单”。\n\n感谢您的惠顾，\nShopNow",
               "signs": [
                 {
                   "title": "它和您做过的事对得上。",
                   "detail": "您昨天确实订了老花镜。"
                 },
                 {
-                  "title": "它来自商店自己的地址。",
-                  "detail": "这封邮件的地址以 @shopnow.com 结尾，是这家商店真正的网站。"
+                  "title": "不用这封邮件也能核实。",
+                  "detail": "ShopNow 应用里会显示这个订单。发件人的地址看起来也对，但地址可以伪造，所以不能当作证据。"
                 },
                 {
                   "title": "它不催您，也什么都不要。",
@@ -2690,7 +3280,7 @@
           "subject": "December classes and holiday hours",
           "time": "Wednesday, 9:00 AM",
           "context": "You take a class at Eastside Community Center and signed up for its emails.",
-          "message": "Hello neighbors,\n\nHere's what's happening in December:\n• Chair yoga: Mondays and Wednesdays, 10 AM\n• Computer help: Thursdays, 1 PM (bring your phone or tablet)\n• Holiday lunch: Friday, December 18, at noon\n\nThe center will be closed December 24 and 25.\n\nSee you soon,\nLinda Park, Director\n\nTo stop getting these emails, reply UNSUBSCRIBE.",
+          "message": "Hello neighbors,\n\nHere's what's happening in December:\n• Chair yoga: Mondays and Wednesdays, 10 AM\n• Computer help: Thursdays, 1 PM (bring your phone or tablet)\n• Holiday lunch: Friday, December 18, at noon ($5 at the door)\n\nThe center will be closed December 24 and 25.\n\nSee you soon,\nLinda Park, Director\n\nTo stop getting these emails, reply UNSUBSCRIBE.",
           "signs": [
             {
               "title": "You signed up for it.",
@@ -2701,8 +3291,8 @@
               "detail": "No money, no passwords, and no link you have to click."
             },
             {
-              "title": "It comes from the center's own address.",
-              "detail": "It's from news@eastsidecc.org, not a free Gmail account that anyone could open."
+              "title": "You can check it with the center.",
+              "detail": "The address matches the center's website, but an address can be faked. The front desk can confirm anything in it."
             }
           ],
           "tip": "If something in a newsletter surprises you, call the center using a number you already have.",
@@ -2710,7 +3300,7 @@
             "es": {
               "context": "Usted toma una clase en Eastside Community Center y se inscribió para recibir sus correos.",
               "subject": "Clases de diciembre y horario de fiestas",
-              "message": "Hola, vecinos:\n\nEsto es lo que habrá en diciembre:\n• Yoga en silla: lunes y miércoles, 10 AM\n• Ayuda con la computadora: jueves, 1 PM (traiga su teléfono o tableta)\n• Almuerzo de fiestas: viernes 18 de diciembre, al mediodía\n\nEl centro estará cerrado el 24 y el 25 de diciembre.\n\nHasta pronto,\nLinda Park, directora\n\nPara dejar de recibir estos correos, responda UNSUBSCRIBE.",
+              "message": "Hola, vecinos:\n\nEsto es lo que habrá en diciembre:\n• Yoga en silla: lunes y miércoles, 10 AM\n• Ayuda con la computadora: jueves, 1 PM (traiga su teléfono o tableta)\n• Almuerzo de fiestas: viernes 18 de diciembre, al mediodía ($5 en la entrada)\n\nEl centro estará cerrado el 24 y el 25 de diciembre.\n\nHasta pronto,\nLinda Park, directora\n\nPara dejar de recibir estos correos, responda UNSUBSCRIBE.",
               "signs": [
                 {
                   "title": "Usted se inscribió.",
@@ -2721,8 +3311,8 @@
                   "detail": "Ni dinero, ni contraseñas, ni un enlace en el que tenga que hacer clic."
                 },
                 {
-                  "title": "Viene de la dirección del centro.",
-                  "detail": "Viene de news@eastsidecc.org, no de una cuenta gratuita de Gmail que cualquiera puede abrir."
+                  "title": "Puede verificarlo con el centro.",
+                  "detail": "La dirección coincide con el sitio web del centro, pero una dirección se puede falsificar. En la recepción pueden confirmarle todo lo que dice."
                 }
               ],
               "tip": "Si algo de un boletín le sorprende, llame al centro a un número que ya tenga."
@@ -2730,7 +3320,7 @@
             "bn": {
               "context": "আপনি Eastside Community Center-এ একটি ক্লাস করেন এবং তাদের ইমেইল পেতে সাইন আপ করেছেন।",
               "subject": "ডিসেম্বরের ক্লাস ও ছুটির সময়সূচি",
-              "message": "প্রিয় প্রতিবেশীরা,\n\nডিসেম্বরে যা যা হচ্ছে:\n• চেয়ার যোগব্যায়াম: সোম ও বুধবার, সকাল ১০টা\n• কম্পিউটার সাহায্য: বৃহস্পতিবার, দুপুর ১টা (আপনার ফোন বা ট্যাবলেট সাথে আনুন)\n• ছুটির দুপুরের খাবার: শুক্রবার, ১৮ ডিসেম্বর, দুপুর ১২টা\n\n২৪ ও ২৫ ডিসেম্বর সেন্টার বন্ধ থাকবে।\n\nশিগগিরই দেখা হবে,\nLinda Park, পরিচালক\n\nএই ইমেইল আর না পেতে চাইলে UNSUBSCRIBE লিখে উত্তর দিন।",
+              "message": "প্রিয় প্রতিবেশীরা,\n\nডিসেম্বরে যা যা হচ্ছে:\n• চেয়ার যোগব্যায়াম: সোম ও বুধবার, সকাল ১০টা\n• কম্পিউটার সাহায্য: বৃহস্পতিবার, দুপুর ১টা (আপনার ফোন বা ট্যাবলেট সাথে আনুন)\n• ছুটির দুপুরের খাবার: শুক্রবার, ১৮ ডিসেম্বর, দুপুর ১২টা (প্রবেশের সময় $5)\n\n২৪ ও ২৫ ডিসেম্বর সেন্টার বন্ধ থাকবে।\n\nশিগগিরই দেখা হবে,\nLinda Park, পরিচালক\n\nএই ইমেইল আর না পেতে চাইলে UNSUBSCRIBE লিখে উত্তর দিন।",
               "signs": [
                 {
                   "title": "আপনি এর জন্য সাইন আপ করেছেন।",
@@ -2741,8 +3331,8 @@
                   "detail": "টাকা, পাসওয়ার্ড বা জরুরি কোনো লিংক কিছুই নেই।"
                 },
                 {
-                  "title": "এটি সেন্টারের নিজস্ব ঠিকানা থেকে এসেছে।",
-                  "detail": "এটি এসেছে news@eastsidecc.org থেকে, যে কেউ খুলতে পারে এমন বিনামূল্যের Gmail অ্যাকাউন্ট থেকে নয়।"
+                  "title": "সেন্টারের সাথে যাচাই করতে পারেন।",
+                  "detail": "ঠিকানাটি সেন্টারের ওয়েবসাইটের সাথে মেলে, তবে ঠিকানা নকল করা যায়। এতে যা আছে, সেন্টারের ডেস্ক থেকে তা নিশ্চিত করা যাবে।"
                 }
               ],
               "tip": "নিউজলেটারের কোনো কিছু অবাক লাগলে, আগে থেকে থাকা নম্বরে সেন্টারে ফোন করুন।"
@@ -2750,7 +3340,7 @@
             "zh": {
               "context": "您在 Eastside 社区中心上课，并订阅了它的电子邮件。",
               "subject": "12 月课程和节假日开放时间",
-              "message": "各位邻居好：\n\n12 月的活动安排如下：\n• 椅子瑜伽：每周一、周三，上午 10 点\n• 电脑帮助：每周四，下午 1 点（请带上您的手机或平板电脑）\n• 节日午餐：12 月 18 日（周五）中午\n\n中心 12 月 24 日和 25 日不开放。\n\n期待见到您，\nLinda Park，主任\n\n如不想再收到这些邮件，请回复 UNSUBSCRIBE。",
+              "message": "各位邻居好：\n\n12 月的活动安排如下：\n• 椅子瑜伽：每周一、周三，上午 10 点\n• 电脑帮助：每周四，下午 1 点（请带上您的手机或平板电脑）\n• 节日午餐：12 月 18 日（周五）中午（入场时付 5 美元）\n\n中心 12 月 24 日和 25 日不开放。\n\n期待见到您，\nLinda Park，主任\n\n如不想再收到这些邮件，请回复 UNSUBSCRIBE。",
               "signs": [
                 {
                   "title": "您订阅过。",
@@ -2761,8 +3351,8 @@
                   "detail": "不要钱、不要密码，也没有非点不可的链接。"
                 },
                 {
-                  "title": "它来自中心自己的地址。",
-                  "detail": "它来自 news@eastsidecc.org，而不是谁都能注册的免费 Gmail 邮箱。"
+                  "title": "您可以向中心核实。",
+                  "detail": "这个地址和中心的网站一致，但地址可以伪造。邮件里的任何内容，中心前台都能帮您确认。"
                 }
               ],
               "tip": "如果通讯里有什么让您感到意外，请用您本来就有的号码打给社区中心。"
@@ -2795,6 +3385,23 @@
             }
           ],
           "tip": "Sign in to the portal the way you usually do, or call the office using the number on your appointment card.",
+          "nextSteps": [
+            {
+              "result": "weak",
+              "label": "Ignore it, in case it's a scam",
+              "note": "The message could be about your health. Signing in the usual way lets you check it safely."
+            },
+            {
+              "result": "good",
+              "label": "Sign in to the portal the way you usually do",
+              "note": "If there is a real message, you will see it there. You don't need anything from the email."
+            },
+            {
+              "result": "weak",
+              "label": "Reply and ask what the message says",
+              "note": "The email says not to reply, and email isn't a private place for health details."
+            }
+          ],
           "translations": {
             "es": {
               "context": "La semana pasada tuvo un chequeo con el Dr. Patel y usa el portal de pacientes del consultorio.",
@@ -2814,7 +3421,21 @@
                   "detail": "Le pide usar el portal como lo hace siempre, no un enlace ni un formulario nuevo."
                 }
               ],
-              "tip": "Inicie sesión en el portal como lo hace normalmente, o llame al consultorio al número de su tarjeta de citas."
+              "tip": "Inicie sesión en el portal como lo hace normalmente, o llame al consultorio al número de su tarjeta de citas.",
+              "nextSteps": [
+                {
+                  "label": "Ignorarlo, por si es una estafa",
+                  "note": "El mensaje podría ser sobre su salud. Si entra como siempre, puede verificarlo con seguridad."
+                },
+                {
+                  "label": "Entrar al portal como lo hace siempre",
+                  "note": "Si hay un mensaje real, lo verá allí. No necesita nada del correo."
+                },
+                {
+                  "label": "Responder y preguntar qué dice el mensaje",
+                  "note": "El correo dice que no responda, y el correo no es un lugar privado para datos de salud."
+                }
+              ]
             },
             "bn": {
               "context": "গত সপ্তাহে আপনি Dr. Patel-এর কাছে চেকআপ করিয়েছেন এবং তাঁর অফিসের পেশেন্ট পোর্টাল ব্যবহার করেন।",
@@ -2834,7 +3455,21 @@
                   "detail": "নতুন কোনো লিংক বা ফর্ম নয়, যেভাবে সবসময় পোর্টাল ব্যবহার করেন সেভাবেই যেতে বলে।"
                 }
               ],
-              "tip": "যেভাবে সাধারণত করেন সেভাবে পোর্টালে লগ ইন করুন, অথবা অ্যাপয়েন্টমেন্ট কার্ডে লেখা নম্বরে অফিসে ফোন করুন।"
+              "tip": "যেভাবে সাধারণত করেন সেভাবে পোর্টালে লগ ইন করুন, অথবা অ্যাপয়েন্টমেন্ট কার্ডে লেখা নম্বরে অফিসে ফোন করুন।",
+              "nextSteps": [
+                {
+                  "label": "প্রতারণা হতে পারে ভেবে উপেক্ষা করা",
+                  "note": "মেসেজটি আপনার স্বাস্থ্য নিয়ে হতে পারে। সবসময় যেভাবে লগ ইন করেন, সেভাবে করলে নিরাপদে যাচাই করা যায়।"
+                },
+                {
+                  "label": "সবসময় যেভাবে করেন, সেভাবে পোর্টালে লগ ইন করা",
+                  "note": "আসল মেসেজ থাকলে সেখানেই দেখতে পাবেন। ইমেইল থেকে আপনার কিছুই লাগবে না।"
+                },
+                {
+                  "label": "উত্তর দিয়ে জিজ্ঞেস করা মেসেজে কী আছে",
+                  "note": "ইমেইলেই উত্তর দিতে মানা করা আছে, আর স্বাস্থ্যের তথ্যের জন্য ইমেইল গোপনীয় জায়গা নয়।"
+                }
+              ]
             },
             "zh": {
               "context": "上周您在 Patel 医生那里做了检查，并在使用诊所的病人门户网站。",
@@ -2854,7 +3489,21 @@
                   "detail": "它让您像平时一样使用门户网站，而不是用新的链接或表格。"
                 }
               ],
-              "tip": "像平时一样登录门户网站，或者用预约卡上的电话号码打给诊所。"
+              "tip": "像平时一样登录门户网站，或者用预约卡上的电话号码打给诊所。",
+              "nextSteps": [
+                {
+                  "label": "不理它，以防是诈骗",
+                  "note": "这条消息可能和您的健康有关。用平时的方式登录，就能安全地核实。"
+                },
+                {
+                  "label": "用平时的方式登录门户",
+                  "note": "如果真的有消息，您会在那里看到。您不需要用到邮件里的任何东西。"
+                },
+                {
+                  "label": "回复并询问消息内容",
+                  "note": "邮件里说了不要回复，而且电子邮件不适合谈健康隐私。"
+                }
+              ]
             }
           }
         }
@@ -2972,6 +3621,23 @@
             }
           ],
           "tip": "Hang up, even if the caller sounds real. Call the number on the back of your card and ask if there's a problem.",
+          "nextSteps": [
+            {
+              "result": "risky",
+              "label": "Read the caller the code",
+              "note": "That code lets the scammer into your account."
+            },
+            {
+              "result": "risky",
+              "label": "Ask the caller for a number to call back",
+              "note": "The number they give you would reach the scammer again."
+            },
+            {
+              "result": "good",
+              "label": "Hang up and call the number on your card",
+              "note": "You reach the real bank, and the scammer gets nothing."
+            }
+          ],
           "translations": {
             "es": {
               "context": "Usted tiene una tarjeta de débito de Chase.",
@@ -2994,7 +3660,21 @@
                   "detail": "Los estafadores llaman a personas al azar usando el nombre de un banco. Un banco real no le pedirá que le lea un código."
                 }
               ],
-              "tip": "Cuelgue, aunque la persona suene real. Llame al número que aparece detrás de su tarjeta y pregunte si hay algún problema."
+              "tip": "Cuelgue, aunque la persona suene real. Llame al número que aparece detrás de su tarjeta y pregunte si hay algún problema.",
+              "nextSteps": [
+                {
+                  "label": "Leerle el código a quien llama",
+                  "note": "Ese código le permite al estafador entrar en su cuenta."
+                },
+                {
+                  "label": "Pedirle a quien llama un número para devolver la llamada",
+                  "note": "El número que le den lo llevaría otra vez al estafador."
+                },
+                {
+                  "label": "Colgar y llamar al número de su tarjeta",
+                  "note": "Habla con el banco real, y el estafador no consigue nada."
+                }
+              ]
             },
             "bn": {
               "context": "আপনার একটি Chase ডেবিট কার্ড আছে।",
@@ -3017,7 +3697,21 @@
                   "detail": "প্রতারকেরা ব্যাংকের নাম ব্যবহার করে এলোমেলোভাবে মানুষকে ফোন করে। আসল ব্যাংক আপনাকে কোনো কোড পড়ে শোনাতে বলবে না।"
                 }
               ],
-              "tip": "ফোন রেখে দিন, ফোনকারীকে যতই আসল মনে হোক। কার্ডের পেছনে লেখা নম্বরে ফোন করে জিজ্ঞেস করুন কোনো সমস্যা আছে কি না।"
+              "tip": "ফোন রেখে দিন, ফোনকারীকে যতই আসল মনে হোক। কার্ডের পেছনে লেখা নম্বরে ফোন করে জিজ্ঞেস করুন কোনো সমস্যা আছে কি না।",
+              "nextSteps": [
+                {
+                  "label": "যিনি ফোন করেছেন তাকে কোডটি পড়ে শোনানো",
+                  "note": "ওই কোড দিয়ে প্রতারক আপনার অ্যাকাউন্টে ঢুকতে পারে।"
+                },
+                {
+                  "label": "যিনি ফোন করেছেন তার কাছে ফিরে ফোন করার নম্বর চাওয়া",
+                  "note": "তারা যে নম্বর দেবে, সেখানেও প্রতারকই ধরবে।"
+                },
+                {
+                  "label": "ফোন রেখে কার্ডে লেখা নম্বরে ফোন করা",
+                  "note": "আপনি আসল ব্যাংকের কাছে পৌঁছান, আর প্রতারক কিছুই পায় না।"
+                }
+              ]
             },
             "zh": {
               "context": "您有一张 Chase 借记卡。",
@@ -3040,7 +3734,21 @@
                   "detail": "骗子会用银行的名字随便给人打电话。真正的银行不会让您把验证码念给他们听。"
                 }
               ],
-              "tip": "挂断电话，即使对方听起来很真。拨打卡背面的电话号码，问问是否有问题。"
+              "tip": "挂断电话，即使对方听起来很真。拨打卡背面的电话号码，问问是否有问题。",
+              "nextSteps": [
+                {
+                  "label": "把验证码念给来电者听",
+                  "note": "有了这个验证码，骗子就能进入您的账户。"
+                },
+                {
+                  "label": "向来电者要一个回拨号码",
+                  "note": "他们给的号码，打过去还是骗子。"
+                },
+                {
+                  "label": "挂断电话，拨打卡上的号码",
+                  "note": "您联系到的是真正的银行，骗子什么也得不到。"
+                }
+              ]
             }
           }
         },
@@ -3051,7 +3759,8 @@
           "category": "Fake tech support call",
           "sender": "(555) 640-1187",
           "time": "Today, 11:20 AM",
-          "message": "Caller: Hello, this is David from the computer security department. Our system shows your computer has been sending us error messages, and it has a dangerous virus. Hackers can see your bank information right now. Please go to your computer. I'll help you install a free program so I can connect to it and fix the problem.",
+          "context": "You have a computer at home, and it has been running slowly.",
+          "message": "Caller: Hello, this is David from the computer security department. Our system shows your computer has a dangerous virus, and hackers can see your bank information. Please go to your computer, and I'll help you install a free program to fix it.",
           "signs": [
             {
               "title": "You didn't ask for help.",
@@ -3069,7 +3778,8 @@
           "tip": "Hang up. Never let a caller connect to your computer. If you're worried about a virus, ask a family member or a store you trust to look at it.",
           "translations": {
             "es": {
-              "message": "Persona que llama: Hola, habla David del departamento de seguridad informática. Nuestro sistema muestra que su computadora nos ha estado enviando mensajes de error y que tiene un virus peligroso. Ahora mismo, unos hackers pueden ver su información bancaria. Por favor, vaya a su computadora. Le ayudaré a instalar un programa gratuito para que yo pueda conectarme y arreglar el problema.",
+              "context": "Tiene una computadora en casa y últimamente funciona lento.",
+              "message": "Persona que llama: Hola, habla David del departamento de seguridad informática. Nuestro sistema muestra que su computadora tiene un virus peligroso y que unos hackers pueden ver su información bancaria. Por favor, vaya a su computadora y le ayudaré a instalar un programa gratuito para arreglarlo.",
               "signs": [
                 {
                   "title": "Usted no pidió ayuda.",
@@ -3087,7 +3797,8 @@
               "tip": "Cuelgue. Nunca deje que alguien que le llamó se conecte a su computadora. Si le preocupa un virus, pida a un familiar o a una tienda de confianza que la revise."
             },
             "bn": {
-              "message": "যিনি ফোন করেছেন: হ্যালো, আমি কম্পিউটার নিরাপত্তা বিভাগ থেকে David বলছি। আমাদের সিস্টেম দেখাচ্ছে আপনার কম্পিউটার থেকে আমাদের কাছে এরর মেসেজ আসছে, আর এতে একটা বিপজ্জনক ভাইরাস আছে। হ্যাকাররা এই মুহূর্তে আপনার ব্যাংকের তথ্য দেখতে পাচ্ছে। দয়া করে কম্পিউটারের কাছে যান। আমি একটা ফ্রি প্রোগ্রাম ইনস্টল করতে সাহায্য করব, যাতে আমি কম্পিউটারে ঢুকে সমস্যাটা ঠিক করতে পারি।",
+              "context": "আপনার বাড়িতে একটি কম্পিউটার আছে, আর সেটি কিছুদিন ধরে ধীরে চলছে।",
+              "message": "যিনি ফোন করেছেন: হ্যালো, আমি কম্পিউটার নিরাপত্তা বিভাগ থেকে David বলছি। আমাদের সিস্টেম দেখাচ্ছে আপনার কম্পিউটারে একটা বিপজ্জনক ভাইরাস আছে, আর হ্যাকাররা আপনার ব্যাংকের তথ্য দেখতে পাচ্ছে। দয়া করে কম্পিউটারের কাছে যান, আমি এটা ঠিক করতে একটা ফ্রি প্রোগ্রাম ইনস্টল করতে সাহায্য করব।",
               "signs": [
                 {
                   "title": "আপনি সাহায্য চাননি।",
@@ -3105,7 +3816,8 @@
               "tip": "ফোন রেখে দিন। যে আপনাকে ফোন করেছে, তাকে কখনোই কম্পিউটারে ঢুকতে দেবেন না। ভাইরাস নিয়ে চিন্তা হলে পরিবারের কাউকে বা বিশ্বস্ত কোনো দোকানে দেখিয়ে নিন।"
             },
             "zh": {
-              "message": "来电者: 您好，我是电脑安全部门的 David。我们的系统显示，您的电脑一直在给我们发送错误信息，而且中了一种很危险的病毒。黑客现在就能看到您的银行信息。请到电脑前面来。我会帮您安装一个免费程序，这样我就能连上您的电脑，帮您解决问题。",
+              "context": "您家里有一台电脑，最近运行得很慢。",
+              "message": "来电者: 您好，我是电脑安全部门的 David。我们的系统显示，您的电脑中了一种很危险的病毒，黑客能看到您的银行信息。请到电脑前面来，我会帮您安装一个免费程序来解决问题。",
               "signs": [
                 {
                   "title": "您并没有求助。",
@@ -3129,8 +3841,9 @@
           "channel": "call",
           "isScam": true,
           "category": "Fake government robocall",
-          "sender": "(555) 772-0390",
+          "sender": "Social Security",
           "time": "Thursday, 1:05 PM",
+          "context": "You get Social Security benefits.",
           "message": "Recorded voice: This is an urgent message from the Social Security Administration. Your Social Security number has been suspended because of suspicious activity, and a warrant has been issued for your arrest. To speak with an officer and resolve this today, press 1 now.",
           "signs": [
             {
@@ -3138,8 +3851,8 @@
               "detail": "Arrest and a \"suspended\" number are scary on purpose. Social Security numbers don't get suspended."
             },
             {
-              "title": "It pretends to be the government.",
-              "detail": "Social Security won't call to threaten you with arrest or demand money."
+              "title": "The name on your screen can be faked.",
+              "detail": "It says Social Security, but caller ID proves nothing. Social Security won't call to threaten you with arrest or demand money."
             },
             {
               "title": "It wants you to press 1.",
@@ -3149,6 +3862,7 @@
           "tip": "Hang up without pressing anything. If you're worried, call Social Security yourself at 1-800-772-1213.",
           "translations": {
             "es": {
+              "context": "Usted recibe beneficios del Seguro Social.",
               "message": "Voz grabada: Este es un mensaje urgente de la Administración del Seguro Social. Su número de Seguro Social ha sido suspendido por actividad sospechosa, y se ha emitido una orden de arresto contra usted. Para hablar con un agente y resolverlo hoy, oprima 1 ahora.",
               "signs": [
                 {
@@ -3156,8 +3870,8 @@
                   "detail": "El arresto y un número \"suspendido\" asustan a propósito. Los números de Seguro Social no se suspenden."
                 },
                 {
-                  "title": "Finge ser del gobierno.",
-                  "detail": "El Seguro Social no le llamará para amenazarle con arrestarle ni para exigirle dinero."
+                  "title": "El nombre en su pantalla puede ser falso.",
+                  "detail": "Dice Social Security, pero el identificador de llamadas no prueba nada. El Seguro Social no le llamará para amenazarle con arrestarle ni para exigirle dinero."
                 },
                 {
                   "title": "Quiere que oprima 1.",
@@ -3167,6 +3881,7 @@
               "tip": "Cuelgue sin oprimir nada. Si le preocupa, llame usted mismo al Seguro Social al 1-800-772-1213."
             },
             "bn": {
+              "context": "আপনি সোশ্যাল সিকিউরিটির ভাতা পান।",
               "message": "রেকর্ড করা কণ্ঠ: এটি সোশ্যাল সিকিউরিটি অ্যাডমিনিস্ট্রেশন থেকে একটি জরুরি বার্তা। সন্দেহজনক কার্যকলাপের কারণে আপনার সোশ্যাল সিকিউরিটি নম্বর স্থগিত করা হয়েছে, এবং আপনার বিরুদ্ধে গ্রেপ্তারি পরোয়ানা জারি হয়েছে। একজন কর্মকর্তার সাথে কথা বলে আজই এর সমাধান করতে এখনই ১ চাপুন।",
               "signs": [
                 {
@@ -3174,8 +3889,8 @@
                   "detail": "গ্রেপ্তার আর \"স্থগিত\" নম্বরের কথা ইচ্ছা করেই ভয় দেখাতে বলা হয়। সোশ্যাল সিকিউরিটি নম্বর স্থগিত হয় না।"
                 },
                 {
-                  "title": "এটি সরকার সেজে আসে।",
-                  "detail": "সোশ্যাল সিকিউরিটি ফোন করে গ্রেপ্তারের হুমকি দেয় না, টাকাও দাবি করে না।"
+                  "title": "পর্দার নামটি ভুয়া হতে পারে।",
+                  "detail": "সেখানে Social Security লেখা, কিন্তু কলার আইডি কিছুই প্রমাণ করে না। সোশ্যাল সিকিউরিটি ফোন করে গ্রেপ্তারের হুমকি দেয় না, টাকাও দাবি করে না।"
                 },
                 {
                   "title": "এটি আপনাকে ১ চাপতে বলে।",
@@ -3185,6 +3900,7 @@
               "tip": "কিছু না চেপে ফোন রেখে দিন। চিন্তা হলে নিজে সোশ্যাল সিকিউরিটিতে 1-800-772-1213 নম্বরে ফোন করুন।"
             },
             "zh": {
+              "context": "您在领取社会安全福利金。",
               "message": "录音: 这是来自社会安全局的紧急通知。由于可疑活动，您的社会安全号码已被暂停，并且已经签发了对您的逮捕令。要和工作人员通话，今天就解决这个问题，请现在按 1。",
               "signs": [
                 {
@@ -3192,8 +3908,8 @@
                   "detail": "逮捕和号码被“暂停”都是故意吓人的。社会安全号码是不会被暂停的。"
                 },
                 {
-                  "title": "它冒充政府。",
-                  "detail": "社会安全局不会打电话用逮捕来威胁您，也不会要钱。"
+                  "title": "屏幕上的名字可以伪造。",
+                  "detail": "上面显示 Social Security，但来电显示证明不了什么。社会安全局不会打电话用逮捕来威胁您，也不会要钱。"
                 },
                 {
                   "title": "它要您按 1。",
@@ -3212,7 +3928,7 @@
           "sender": "Walgreens",
           "time": "Today, 10:30 AM",
           "context": "You get your prescriptions at Walgreens.",
-          "message": "Recorded voice: Hello, this is Walgreens Pharmacy calling with a message for you. Your prescription is ready for pickup at your Main Street store. No action is needed. Thank you for choosing Walgreens.",
+          "message": "Recorded voice: Hello, this is Walgreens Pharmacy calling with a message for you. Your prescription is ready for pickup at your Main Street store. The pharmacy counter is open until 9 PM on weekdays and until 6 PM on weekends. If you have questions, ask the pharmacist when you come in. No action is needed. Thank you for choosing Walgreens.",
           "signs": [
             {
               "title": "It matches something you expect.",
@@ -3231,7 +3947,7 @@
           "translations": {
             "es": {
               "context": "Usted recoge sus medicamentos recetados en Walgreens.",
-              "message": "Voz grabada: Hola, le llama la farmacia Walgreens con un mensaje para usted. Su medicamento recetado está listo para recoger en su tienda de Main Street. No necesita hacer nada. Gracias por elegir Walgreens.",
+              "message": "Voz grabada: Hola, le llama la farmacia Walgreens con un mensaje para usted. Su medicamento recetado está listo para recoger en su tienda de Main Street. El mostrador de la farmacia está abierto hasta las 9 PM entre semana y hasta las 6 PM los fines de semana. Si tiene preguntas, hágaselas al farmacéutico cuando venga. No necesita hacer nada. Gracias por elegir Walgreens.",
               "signs": [
                 {
                   "title": "Coincide con algo que espera.",
@@ -3250,7 +3966,7 @@
             },
             "bn": {
               "context": "আপনি Walgreens থেকে প্রেসক্রিপশনের ওষুধ নেন।",
-              "message": "রেকর্ড করা কণ্ঠ: হ্যালো, Walgreens ফার্মেসি থেকে আপনার জন্য একটি বার্তা। আপনার প্রেসক্রিপশনের ওষুধ Main Street-এর দোকানে নেওয়ার জন্য তৈরি। আপনাকে কিছু করতে হবে না। Walgreens বেছে নেওয়ার জন্য ধন্যবাদ।",
+              "message": "রেকর্ড করা কণ্ঠ: হ্যালো, Walgreens ফার্মেসি থেকে আপনার জন্য একটি বার্তা। আপনার প্রেসক্রিপশনের ওষুধ Main Street-এর দোকানে নেওয়ার জন্য তৈরি। ফার্মেসি কাউন্টার সপ্তাহের কাজের দিনে রাত ৯টা এবং সপ্তাহান্তে সন্ধ্যা ৬টা পর্যন্ত খোলা। কোনো প্রশ্ন থাকলে এসে ফার্মাসিস্টকে জিজ্ঞেস করুন। আপনাকে কিছু করতে হবে না। Walgreens বেছে নেওয়ার জন্য ধন্যবাদ।",
               "signs": [
                 {
                   "title": "আপনি যা আশা করছেন, তার সাথে মেলে।",
@@ -3269,7 +3985,7 @@
             },
             "zh": {
               "context": "您在 Walgreens 取处方药。",
-              "message": "录音: 您好，这里是 Walgreens 药房，有一条消息给您。您的处方药已可在您的 Main Street 门店领取。无需任何操作。感谢您选择 Walgreens。",
+              "message": "录音: 您好，这里是 Walgreens 药房，有一条消息给您。您的处方药已可在您的 Main Street 门店领取。药房柜台平日营业到晚上 9 点，周末营业到晚上 6 点。如有问题，来取药时可以询问药剂师。无需任何操作。感谢您选择 Walgreens。",
               "signs": [
                 {
                   "title": "它和您预料的事情对得上。",
@@ -3293,10 +4009,10 @@
           "channel": "call",
           "isScam": false,
           "category": "Appointment reminder",
-          "sender": "Dr. Patel's Office",
+          "sender": "(555) 214-6600",
           "time": "Monday, 9:15 AM",
           "context": "You have an appointment with Dr. Patel on Tuesday at 10 AM.",
-          "message": "Caller: Hi, this is Maria from Dr. Patel's office. I'm calling to confirm your appointment this Tuesday at 10 AM. If you need to reschedule, please call us at the number on your appointment card. See you Tuesday!",
+          "message": "Caller: Hi, this is Maria from Dr. Patel's office. I'm calling to confirm your appointment this Tuesday at 10 AM. Please bring a list of the medicines you take, and plan to arrive about ten minutes early. If you need to reschedule, please call us at the number on your appointment card. See you Tuesday!",
           "signs": [
             {
               "title": "It matches something real.",
@@ -3312,10 +4028,27 @@
             }
           ],
           "tip": "If you're unsure, call the office using the number on your appointment card.",
+          "nextSteps": [
+            {
+              "result": "good",
+              "label": "Thank her and plan to be there",
+              "note": "The call matches your appointment and asks for nothing, so you don't need to do more."
+            },
+            {
+              "result": "risky",
+              "label": "Offer your birth date and insurance number",
+              "note": "She didn't ask for them. Don't give personal details to someone who calls you."
+            },
+            {
+              "result": "weak",
+              "label": "Hang up and skip the appointment",
+              "note": "You really did book this visit. If you're unsure, call the number on your appointment card."
+            }
+          ],
           "translations": {
             "es": {
               "context": "Usted tiene una cita con el Dr. Patel el martes a las 10 AM.",
-              "message": "Persona que llama: Hola, habla María del consultorio del Dr. Patel. Le llamo para confirmar su cita de este martes a las 10 AM. Si necesita cambiarla, llámenos al número de su tarjeta de citas. ¡Nos vemos el martes!",
+              "message": "Persona que llama: Hola, habla María del consultorio del Dr. Patel. Le llamo para confirmar su cita de este martes a las 10 AM. Por favor, traiga una lista de los medicamentos que toma y trate de llegar unos diez minutos antes. Si necesita cambiar la cita, llámenos al número de su tarjeta de citas. ¡Nos vemos el martes!",
               "signs": [
                 {
                   "title": "Coincide con algo real.",
@@ -3330,11 +4063,25 @@
                   "detail": "Le pide usar el número de su tarjeta de citas, no un número nuevo."
                 }
               ],
-              "tip": "Si tiene dudas, llame al consultorio al número de su tarjeta de citas."
+              "tip": "Si tiene dudas, llame al consultorio al número de su tarjeta de citas.",
+              "nextSteps": [
+                {
+                  "label": "Darle las gracias y prepararse para ir",
+                  "note": "La llamada coincide con su cita y no pide nada, así que no necesita hacer más."
+                },
+                {
+                  "label": "Darle su fecha de nacimiento y su número de seguro médico",
+                  "note": "Ella no se los pidió. No dé datos personales a alguien que le llama."
+                },
+                {
+                  "label": "Colgar y no ir a la cita",
+                  "note": "Usted sí pidió esta cita. Si tiene dudas, llame al número de su tarjeta de citas."
+                }
+              ]
             },
             "bn": {
               "context": "মঙ্গলবার সকাল ১০টায় Dr. Patel-এর সাথে আপনার অ্যাপয়েন্টমেন্ট আছে।",
-              "message": "যিনি ফোন করেছেন: হাই, আমি Dr. Patel-এর অফিস থেকে Maria বলছি। এই মঙ্গলবার সকাল ১০টায় আপনার অ্যাপয়েন্টমেন্ট নিশ্চিত করতে ফোন করেছি। সময় বদলাতে চাইলে আপনার অ্যাপয়েন্টমেন্ট কার্ডে লেখা নম্বরে আমাদের ফোন করুন। মঙ্গলবার দেখা হবে!",
+              "message": "যিনি ফোন করেছেন: হাই, আমি Dr. Patel-এর অফিস থেকে Maria বলছি। এই মঙ্গলবার সকাল ১০টায় আপনার অ্যাপয়েন্টমেন্ট নিশ্চিত করতে ফোন করেছি। আপনি যেসব ওষুধ খান তার একটি তালিকা সাথে আনবেন, আর প্রায় দশ মিনিট আগে আসার চেষ্টা করবেন। সময় বদলাতে চাইলে আপনার অ্যাপয়েন্টমেন্ট কার্ডে লেখা নম্বরে আমাদের ফোন করুন। মঙ্গলবার দেখা হবে!",
               "signs": [
                 {
                   "title": "এটি বাস্তব ঘটনার সাথে মেলে।",
@@ -3349,11 +4096,25 @@
                   "detail": "নতুন কোনো নম্বর নয়, অ্যাপয়েন্টমেন্ট কার্ডে লেখা নম্বরটি ব্যবহার করতে বলে।"
                 }
               ],
-              "tip": "সন্দেহ হলে অ্যাপয়েন্টমেন্ট কার্ডে লেখা নম্বরে অফিসে ফোন করুন।"
+              "tip": "সন্দেহ হলে অ্যাপয়েন্টমেন্ট কার্ডে লেখা নম্বরে অফিসে ফোন করুন।",
+              "nextSteps": [
+                {
+                  "label": "ধন্যবাদ জানিয়ে যাওয়ার প্রস্তুতি নেওয়া",
+                  "note": "ফোনটি আপনার অ্যাপয়েন্টমেন্টের সাথে মেলে এবং কিছুই চায় না, তাই আর কিছু করার দরকার নেই।"
+                },
+                {
+                  "label": "নিজে থেকে জন্মতারিখ ও বীমার নম্বর জানানো",
+                  "note": "তিনি এগুলো চাননি। যে আপনাকে ফোন করে, তাকে ব্যক্তিগত তথ্য দেবেন না।"
+                },
+                {
+                  "label": "ফোন রেখে দেওয়া এবং অ্যাপয়েন্টমেন্টে না যাওয়া",
+                  "note": "অ্যাপয়েন্টমেন্টটি আপনি সত্যিই নিয়েছেন। সন্দেহ হলে আপনার অ্যাপয়েন্টমেন্ট কার্ডের নম্বরে ফোন করুন।"
+                }
+              ]
             },
             "zh": {
               "context": "您星期二上午 10 点约了 Patel 医生。",
-              "message": "来电者: 您好，我是 Patel 医生诊所的 Maria。我打电话是想确认您这个星期二上午 10 点的预约。如果需要改时间，请拨打您预约卡上的电话号码。星期二见！",
+              "message": "来电者: 您好，我是 Patel 医生诊所的 Maria。我打电话是想确认您这个星期二上午 10 点的预约。请带上您正在服用的药物清单，并提前大约十分钟到。如果需要改时间，请拨打您预约卡上的电话号码。星期二见！",
               "signs": [
                 {
                   "title": "它和真实的事情对得上。",
@@ -3368,7 +4129,21 @@
                   "detail": "它让您用预约卡上的电话号码，而不是一个新号码。"
                 }
               ],
-              "tip": "如果拿不准，请用预约卡上的电话号码打给诊所。"
+              "tip": "如果拿不准，请用预约卡上的电话号码打给诊所。",
+              "nextSteps": [
+                {
+                  "label": "谢谢她，准备按时去",
+                  "note": "这通电话和您的预约相符，也没有要任何东西，所以不用再做什么。"
+                },
+                {
+                  "label": "主动告诉她您的出生日期和保险号码",
+                  "note": "她并没有要。不要把个人信息告诉打电话给您的人。"
+                },
+                {
+                  "label": "挂断电话，不去看病了",
+                  "note": "这次预约确实是您约的。如果拿不准，请拨打预约卡上的号码。"
+                }
+              ]
             }
           }
         },
@@ -3380,79 +4155,138 @@
           "sender": "Chase",
           "time": "Today, 2:48 PM",
           "context": "You just bought groceries at Corner Market with your Chase debit card.",
-          "message": "Recorded voice: This is Chase calling about possible fraud on your debit card ending in 4417. Did you make a purchase of $54.20 at Corner Market today? Press 1 if yes. Press 2 if no. Chase will never ask for your PIN, your password, or a one-time code.",
+          "message": "Recorded voice: This is Chase, with a message about your debit card ending in 4417. We have a question about a purchase of $54.20 at Corner Market today. We won't ask you for anything on this call. To answer, hang up and call the number on the back of your card, or open the Chase app. Thank you. Goodbye.",
           "signs": [
             {
               "title": "It matches what you just did.",
               "detail": "You really did buy groceries at Corner Market."
             },
             {
-              "title": "It only asks yes or no.",
-              "detail": "No codes, no passwords, and no account numbers."
+              "title": "It asks for nothing on the call.",
+              "detail": "No codes, no passwords, and no buttons to press."
             },
             {
-              "title": "It tells you what the bank won't ask for.",
-              "detail": "Real alerts remind you never to share your PIN, password, or codes."
+              "title": "It sends you to a number you already have.",
+              "detail": "The name Chase on your screen can be faked. The number on the back of your card can't be changed by a caller."
             }
           ],
-          "tip": "Answering yes or no is fine here. If you're ever unsure, hang up and call the number on the back of your card. A real alert will be on record.",
+          "tip": "Hang up and call the number on the back of your card. That is the right move whether a call like this is real or fake.",
+          "nextSteps": [
+            {
+              "result": "weak",
+              "label": "Forget about it, in case it's a scam",
+              "note": "This one had a real question about your card. When a message might matter, check it yourself."
+            },
+            {
+              "result": "good",
+              "label": "Call the number on your card",
+              "note": "You reach the real bank, whether the call was real or fake."
+            },
+            {
+              "result": "weak",
+              "label": "Call back the number that called you",
+              "note": "This time it was the bank. A faked caller ID would look the same, so use the number on your card."
+            }
+          ],
           "translations": {
             "es": {
               "context": "Usted acaba de comprar comida en Corner Market con su tarjeta de débito de Chase.",
-              "message": "Voz grabada: Le llama Chase por un posible fraude en su tarjeta de débito que termina en 4417. ¿Hizo usted una compra de $54.20 en Corner Market hoy? Oprima 1 si la respuesta es sí. Oprima 2 si es no. Chase nunca le pedirá su PIN, su contraseña ni un código de un solo uso.",
+              "message": "Voz grabada: Le llama Chase con un mensaje sobre su tarjeta de débito que termina en 4417. Tenemos una pregunta sobre una compra de $54.20 en Corner Market hoy. No le pediremos nada en esta llamada. Para responder, cuelgue y llame al número que aparece detrás de su tarjeta, o abra la aplicación de Chase. Gracias. Adiós.",
               "signs": [
                 {
                   "title": "Coincide con lo que acaba de hacer.",
                   "detail": "Usted de verdad compró comida en Corner Market."
                 },
                 {
-                  "title": "Solo pregunta sí o no.",
-                  "detail": "Ni códigos, ni contraseñas, ni números de cuenta."
+                  "title": "No pide nada en la llamada.",
+                  "detail": "Ni códigos, ni contraseñas, ni botones que oprimir."
                 },
                 {
-                  "title": "Le dice lo que el banco no le pedirá.",
-                  "detail": "Las alertas reales le recuerdan que nunca comparta su PIN, contraseña ni códigos."
+                  "title": "Le indica un número que usted ya tiene.",
+                  "detail": "El nombre Chase en su pantalla puede ser falso. Quien llama no puede cambiar el número que está detrás de su tarjeta."
                 }
               ],
-              "tip": "Aquí está bien responder sí o no. Si alguna vez tiene dudas, cuelgue y llame al número que aparece detrás de su tarjeta. Una alerta real quedará registrada."
+              "tip": "Cuelgue y llame al número que aparece detrás de su tarjeta. Eso es lo correcto, sea real o falsa una llamada como esta.",
+              "nextSteps": [
+                {
+                  "label": "Olvidarse de la llamada, por si es una estafa",
+                  "note": "Esta tenía una pregunta real sobre su tarjeta. Cuando un mensaje pueda ser importante, verifíquelo usted mismo."
+                },
+                {
+                  "label": "Llamar al número de su tarjeta",
+                  "note": "Habla con el banco real, tanto si la llamada era real como si era falsa."
+                },
+                {
+                  "label": "Devolver la llamada al número que le llamó",
+                  "note": "Esta vez era el banco. Un identificador falso se vería igual, así que use el número de su tarjeta."
+                }
+              ]
             },
             "bn": {
               "context": "একটু আগে আপনি Chase ডেবিট কার্ড দিয়ে Corner Market থেকে বাজার করেছেন।",
-              "message": "রেকর্ড করা কণ্ঠ: Chase থেকে ফোন করা হচ্ছে, 4417 দিয়ে শেষ হওয়া আপনার ডেবিট কার্ডে সম্ভাব্য জালিয়াতির বিষয়ে। আজ কি আপনি Corner Market-এ ৫৪.২০ ডলারের কেনাকাটা করেছেন? হ্যাঁ হলে ১ চাপুন। না হলে ২ চাপুন। Chase কখনোই আপনার পিন, পাসওয়ার্ড বা ওয়ান-টাইম কোড চাইবে না।",
+              "message": "রেকর্ড করা কণ্ঠ: Chase থেকে বলা হচ্ছে, 4417 দিয়ে শেষ হওয়া আপনার ডেবিট কার্ড নিয়ে একটি বার্তা আছে। আজ Corner Market-এ ৫৪.২০ ডলারের একটি কেনাকাটা নিয়ে আমাদের একটি প্রশ্ন আছে। এই ফোনে আমরা আপনার কাছে কিছুই চাইব না। উত্তর দিতে ফোন রেখে আপনার কার্ডের পেছনে লেখা নম্বরে ফোন করুন, অথবা Chase অ্যাপ খুলুন। ধন্যবাদ। বিদায়।",
               "signs": [
                 {
                   "title": "আপনি এইমাত্র যা করেছেন, তার সাথে মেলে।",
                   "detail": "আপনি সত্যিই Corner Market থেকে বাজার করেছেন।"
                 },
                 {
-                  "title": "শুধু হ্যাঁ বা না জানতে চায়।",
-                  "detail": "কোনো কোড, পাসওয়ার্ড বা অ্যাকাউন্ট নম্বর চাওয়া হয়নি।"
+                  "title": "ফোনে কিছুই চায় না।",
+                  "detail": "কোনো কোড, পাসওয়ার্ড বা চাপার মতো বোতাম নেই।"
                 },
                 {
-                  "title": "ব্যাংক কী চাইবে না, তা মনে করিয়ে দেয়।",
-                  "detail": "আসল সতর্কবার্তা মনে করিয়ে দেয় যে পিন, পাসওয়ার্ড বা কোড কখনো কাউকে দেবেন না।"
+                  "title": "আপনার কাছে থাকা নম্বরেই ফোন করতে বলে।",
+                  "detail": "পর্দায় Chase নামটি ভুয়া হতে পারে। কিন্তু কার্ডের পেছনের নম্বর কোনো কলার বদলাতে পারে না।"
                 }
               ],
-              "tip": "এখানে হ্যাঁ বা না চাপা ঠিক আছে। কখনো সন্দেহ হলে ফোন রেখে কার্ডের পেছনে লেখা নম্বরে ফোন করুন। আসল সতর্কবার্তা হলে সেটা তাদের রেকর্ডে থাকবে।"
+              "tip": "ফোন রেখে কার্ডের পেছনে লেখা নম্বরে ফোন করুন। এ ধরনের ফোন আসল হোক বা ভুয়া, এটাই সঠিক কাজ।",
+              "nextSteps": [
+                {
+                  "label": "প্রতারণা হতে পারে ভেবে ভুলে যাওয়া",
+                  "note": "এতে আপনার কার্ড নিয়ে সত্যিকারের একটি প্রশ্ন ছিল। কোনো বার্তা জরুরি হতে পারে মনে হলে নিজে যাচাই করুন।"
+                },
+                {
+                  "label": "কার্ডে লেখা নম্বরে ফোন করা",
+                  "note": "ফোনটি আসল হোক বা ভুয়া, আপনি আসল ব্যাংকের কাছেই পৌঁছান।"
+                },
+                {
+                  "label": "যে নম্বর থেকে ফোন এসেছে সেখানে ফিরে ফোন করা",
+                  "note": "এবার ব্যাংকই ছিল। নকল কলার আইডিও দেখতে একই রকম হতো, তাই কার্ডে লেখা নম্বর ব্যবহার করুন।"
+                }
+              ]
             },
             "zh": {
               "context": "您刚刚用 Chase 借记卡在 Corner Market 买了菜。",
-              "message": "录音: 这里是 Chase，打电话来是关于您尾号 4417 的借记卡可能存在的欺诈。您今天在 Corner Market 消费了 54.20 美元吗？是请按 1，不是请按 2。Chase 绝不会向您索要 PIN 码、密码或一次性验证码。",
+              "message": "录音: 这里是 Chase，有一条关于您尾号 4417 的借记卡的消息。我们想就今天在 Corner Market 的一笔 54.20 美元的消费向您确认。我们不会在这通电话里向您索要任何东西。如需答复，请挂断电话，拨打卡背面的电话号码，或打开 Chase 应用。谢谢，再见。",
               "signs": [
                 {
                   "title": "它和您刚做的事对得上。",
                   "detail": "您确实在 Corner Market 买了菜。"
                 },
                 {
-                  "title": "它只问是或不是。",
-                  "detail": "不要验证码、不要密码，也不要账号。"
+                  "title": "它在电话里什么都不要。",
+                  "detail": "不要验证码、不要密码，也不用按任何键。"
                 },
                 {
-                  "title": "它告诉您银行不会要什么。",
-                  "detail": "真正的提醒会提醒您永远不要说出 PIN 码、密码或验证码。"
+                  "title": "它让您拨打您本来就有的号码。",
+                  "detail": "屏幕上的 Chase 这个名字可以伪造，但打电话的人改不了您卡背面的号码。"
                 }
               ],
-              "tip": "在这里回答是或不是没有问题。如果拿不准，就挂断电话，拨打卡背面的电话号码。真正的提醒会有记录。"
+              "tip": "挂断电话，拨打卡背面的电话号码。不管这样的电话是真是假，这样做都是对的。",
+              "nextSteps": [
+                {
+                  "label": "当它没发生过，以防是诈骗",
+                  "note": "这通电话确实有关于您银行卡的问题。如果消息可能重要，请自己去核实。"
+                },
+                {
+                  "label": "拨打卡上的电话号码",
+                  "note": "不管那通电话是真是假，您联系到的都是真正的银行。"
+                },
+                {
+                  "label": "回拨打给您的那个号码",
+                  "note": "这次确实是银行。但伪造的来电显示看起来一样，所以请用卡上的号码。"
+                }
+              ]
             }
           }
         },
@@ -3466,16 +4300,16 @@
           "message": "Caller: Hi Mom, it's Maya. I'm at the grocery store. Do you still need milk and eggs? I can drop them off on my way home. Call me back when you get a chance.",
           "signs": [
             {
-              "title": "It's her saved number.",
-              "detail": "The call comes from the number you have saved for Maya."
+              "title": "It asks for nothing risky.",
+              "detail": "No emergency, no payment, and no secrets. That matters more than the name on the screen or the voice, because both can be faked."
             },
             {
               "title": "It's an everyday errand.",
               "detail": "Picking up groceries is a normal thing for her to offer."
             },
             {
-              "title": "It doesn't ask for money or secrets.",
-              "detail": "No emergency, no payment, and no \"don't tell anyone.\""
+              "title": "You can call her back.",
+              "detail": "Calling Maya at the number you have saved reaches the real Maya."
             }
           ],
           "tip": "If a call from a family member ever feels wrong, hang up and call them back on the number you have saved.",
@@ -3484,16 +4318,16 @@
               "message": "Persona que llama: Hola, mamá, soy Maya. Estoy en el supermercado. ¿Todavía necesitas leche y huevos? Te los puedo dejar de camino a casa. Llámame cuando puedas.",
               "signs": [
                 {
-                  "title": "Es su número guardado.",
-                  "detail": "La llamada viene del número que usted tiene guardado para Maya."
+                  "title": "No pide nada riesgoso.",
+                  "detail": "No hay emergencia, ni pagos, ni secretos. Eso importa más que el nombre en la pantalla o la voz, porque ambos se pueden falsificar."
                 },
                 {
                   "title": "Es un mandado cotidiano.",
                   "detail": "Ofrecerse a traer comida es algo normal para ella."
                 },
                 {
-                  "title": "No pide dinero ni secretos.",
-                  "detail": "No hay emergencia, ni pagos, ni \"no se lo digas a nadie\"."
+                  "title": "Puede devolverle la llamada.",
+                  "detail": "Si llama a Maya al número que tiene guardado, habla con la verdadera Maya."
                 }
               ],
               "tip": "Si alguna vez una llamada de un familiar le parece extraña, cuelgue y llámele al número que tiene guardado."
@@ -3502,16 +4336,16 @@
               "message": "যিনি ফোন করেছেন: হাই আম্মু, আমি Maya। আমি মুদির দোকানে আছি। তোমার কি এখনো দুধ আর ডিম লাগবে? বাসায় ফেরার পথে দিয়ে যেতে পারি। সময় পেলে আমাকে ফোন দিও।",
               "signs": [
                 {
-                  "title": "এটি তার সেভ করা নম্বর।",
-                  "detail": "ফোনটি এসেছে Maya-র নামে সেভ করা নম্বর থেকে।"
+                  "title": "এটি ঝুঁকিপূর্ণ কিছু চায় না।",
+                  "detail": "কোনো জরুরি অবস্থা, টাকা বা গোপনীয়তার কথা নেই। পর্দার নাম বা গলার স্বরের চেয়ে এটাই বেশি গুরুত্বপূর্ণ, কারণ দুটোই নকল করা যায়।"
                 },
                 {
                   "title": "এটি প্রতিদিনের সাধারণ কাজ।",
                   "detail": "বাজার এনে দেওয়ার প্রস্তাব তার জন্য স্বাভাবিক ব্যাপার।"
                 },
                 {
-                  "title": "টাকা বা গোপনীয়তা চায় না।",
-                  "detail": "কোনো জরুরি অবস্থা, টাকা বা \"কাউকে বোলো না\" কিছুই নেই।"
+                  "title": "তাকে ফিরে ফোন করতে পারেন।",
+                  "detail": "আপনার সেভ করা নম্বরে Maya-কে ফোন করলে আসল Maya-র কাছেই পৌঁছাবেন।"
                 }
               ],
               "tip": "পরিবারের কারও ফোন কখনো অস্বাভাবিক মনে হলে ফোন রেখে সেভ করা নম্বরে তাকে আবার ফোন করুন।"
@@ -3520,16 +4354,16 @@
               "message": "来电者: 妈，是 Maya。我在超市。您还需要牛奶和鸡蛋吗？我回家路上可以给您送过去。有空给我回个电话。",
               "signs": [
                 {
-                  "title": "是她已保存的号码。",
-                  "detail": "这通电话来自您为 Maya 保存的号码。"
+                  "title": "它没有要求有风险的东西。",
+                  "detail": "没有紧急情况、不用付款，也不要保密。这比屏幕上的名字或声音更重要，因为两者都可以伪造。"
                 },
                 {
                   "title": "这是日常小事。",
                   "detail": "帮忙买菜是她平常就会做的事。"
                 },
                 {
-                  "title": "它不要钱，也不要保密。",
-                  "detail": "没有紧急情况、不用付款，也没有“别告诉任何人”。"
+                  "title": "您可以给她回电话。",
+                  "detail": "用您保存的号码打给 Maya，联系到的就是她本人。"
                 }
               ],
               "tip": "如果家人的电话让您觉得不对劲，就挂断电话，用您保存的号码打回去。"
