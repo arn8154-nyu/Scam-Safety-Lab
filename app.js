@@ -754,13 +754,12 @@
   var STEP_TITLES = { good: "stepGoodTitle", weak: "stepWeakTitle", risky: "stepRiskyTitle" };
 
   // The next step gets a result box as large as the one for safe or
-  // suspicious. A poor step matters most, so it goes first and takes focus.
+  // suspicious, just below it, in the order the questions were asked.
   function drawStepResult(scenario, chosen) {
     var box = $("step-result");
     var asked = chosen !== undefined;
     var good = asked && scenario.nextSteps[chosen].result === "good";
     box.hidden = !asked;
-    headings.feedback = asked && !good ? "step-result-title" : "feedback-title";
     if (!asked) { return; }
     var step = stepWords(scenario, chosen);
     box.classList.toggle("is-wrong", !good);
@@ -769,8 +768,6 @@
     $("step-result-note").textContent = step.note;
     $("step-better").hidden = good;
     $("step-better-text").textContent = stepWords(scenario, bestStep(scenario)).label;
-    var verdict = $("result-box");
-    verdict.parentNode.insertBefore(box, good ? verdict.nextSibling : verdict);
   }
 
   /* ---------- Feedback ---------- */
