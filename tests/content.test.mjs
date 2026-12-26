@@ -67,6 +67,17 @@ test("next steps have three choices, one good answer or more, and full translati
   }
 });
 
+test("every highlight marks words that are in the message and belongs to a sign", () => {
+  for (const m of practice) {
+    assert.ok(Array.isArray(m.highlights), m.id);
+    for (const { sign, text } of m.highlights) {
+      assert.ok(m.signs[sign - 1], `${m.id}: no sign ${sign}`);
+      const parts = [m.sender, m.senderAddress, m.subject, m.message];
+      assert.ok(text && parts.some((part) => part?.includes(text)), `${m.id}: "${text}" is not in the message`);
+    }
+  }
+});
+
 test("interface text matches across languages, including {placeholders}", () => {
   for (const code of OTHER_LANGUAGES) {
     assert.deepEqual(Object.keys(words[code]).sort(), Object.keys(words.en).sort(), code);

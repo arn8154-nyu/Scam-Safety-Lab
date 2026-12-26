@@ -162,7 +162,17 @@
                 }
               ]
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 1,
+              "text": "within 24 hours"
+            },
+            {
+              "sign": 2,
+              "text": "posttrack-redeliver.info"
+            }
+          ]
         },
         {
           "id": "doctor-reminder",
@@ -258,7 +268,21 @@
               ],
               "tip": "用预约卡上的电话号码打给诊所，不要用信息里的号码。"
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 4,
+              "text": "(555) 214-6600"
+            },
+            {
+              "sign": 1,
+              "text": "appointment with Dr. Patel"
+            },
+            {
+              "sign": 3,
+              "text": "the number on your appointment card"
+            }
+          ]
         },
         {
           "id": "toll-unpaid",
@@ -338,7 +362,21 @@
               ],
               "tip": "不要点链接。如果您觉得自己可能欠了过路费，请自己去收费机构的网站，或者拨打过路费账单上的电话号码。"
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 3,
+              "text": "MetroPass Tolls"
+            },
+            {
+              "sign": 1,
+              "text": "a $50 late fee and a hold on your driver's license"
+            },
+            {
+              "sign": 2,
+              "text": "metropass-tollpay.com"
+            }
+          ]
         },
         {
           "id": "package-delivered",
@@ -422,7 +460,17 @@
               ],
               "tip": "假的快递短信可能和这条很像。区别在于：这条是您预料之中的，显示了您的追踪号码，而且什么都不要。如果不确定，请在公司的应用里查询追踪号码。"
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 1,
+              "text": "9400 1118 9922 3456 7811 00"
+            },
+            {
+              "sign": 2,
+              "text": "was delivered at 2:14 PM"
+            }
+          ]
         },
         {
           "id": "bank-locked",
@@ -522,7 +570,25 @@
               ],
               "tip": "不要点链接。拨打银行卡背面的电话号码，或者自己打开银行的应用，问问是否有问题。"
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 4,
+              "text": "Chase"
+            },
+            {
+              "sign": 1,
+              "text": "Your account is locked"
+            },
+            {
+              "sign": 2,
+              "text": "Verify your identity now"
+            },
+            {
+              "sign": 3,
+              "text": "chase-account-verify.info"
+            }
+          ]
         },
         {
           "id": "signin-code",
@@ -665,7 +731,21 @@
                 }
               ]
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 1,
+              "text": "Your sign-in code"
+            },
+            {
+              "sign": 3,
+              "text": "expires in 10 minutes"
+            },
+            {
+              "sign": 2,
+              "text": "Don't share this code with anyone"
+            }
+          ]
         },
         {
           "id": "pharmacy-pickup",
@@ -745,7 +825,17 @@
               ],
               "tip": "用药瓶上的电话号码打给药房。"
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 1,
+              "text": "Your prescription is ready"
+            },
+            {
+              "sign": 3,
+              "text": "Call your store"
+            }
+          ]
         },
         {
           "id": "fake-order",
@@ -904,7 +994,17 @@
                 }
               ]
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 1,
+              "text": "$1,249.99"
+            },
+            {
+              "sign": 2,
+              "text": "call our fraud team now at (555) 410-2286"
+            }
+          ]
         },
         {
           "id": "grandchild-bail",
@@ -984,7 +1084,21 @@
               ],
               "tip": "不要回复，也不要寄任何东西。用您本来就有的号码，打给您的孙子孙女或其他家人。"
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 1,
+              "text": "need $900 for bail"
+            },
+            {
+              "sign": 2,
+              "text": "Please don't tell Mom"
+            },
+            {
+              "sign": 3,
+              "text": "buy Target gift cards"
+            }
+          ]
         },
         {
           "id": "daughter-late",
@@ -1127,7 +1241,17 @@
                 }
               ]
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 2,
+              "text": "running about 20 minutes late"
+            },
+            {
+              "sign": 1,
+              "text": "Want me to pick up anything"
+            }
+          ]
         },
         {
           "id": "prize-giftcard",
@@ -1207,7 +1331,21 @@
               ],
               "tip": "不要点链接，也不要付任何费用。如果想知道这家商店是否在搞抽奖活动，请查看它的官方网站，或者到店里问问。"
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 1,
+              "text": "You won a $500 gift card"
+            },
+            {
+              "sign": 3,
+              "text": "within 48 hours"
+            },
+            {
+              "sign": 2,
+              "text": "$4.95 shipping fee"
+            }
+          ]
         },
         {
           "id": "bank-statement",
@@ -1287,7 +1425,17 @@
               ],
               "tip": "自己打开银行的应用，或者拨打银行卡背面的电话号码。"
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 1,
+              "text": "Your monthly statement is ready"
+            },
+            {
+              "sign": 2,
+              "text": "Log in to the Chase app"
+            }
+          ]
         }
       ],
       "channel": "text"
@@ -1393,7 +1541,21 @@
               ],
               "tip": "不要点链接，也不要付钱。在商店或快递公司的应用里查询您的追踪号码，或者看看家门口有没有纸质通知单。"
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 3,
+              "text": "parcelpoint.alerts@usa-notice.com"
+            },
+            {
+              "sign": 1,
+              "text": "$1.99 redelivery fee"
+            },
+            {
+              "sign": 2,
+              "text": "parcelpoint-redelivery.co"
+            }
+          ]
         },
         {
           "id": "shopnow-delivery",
@@ -1536,7 +1698,17 @@
                 }
               ]
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 1,
+              "text": "Your order #4471"
+            },
+            {
+              "sign": 2,
+              "text": "open the ShopNow app"
+            }
+          ]
         },
         {
           "id": "wrong-number",
@@ -1675,7 +1847,17 @@
                 }
               ]
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 1,
+              "text": "Hi Linda! It's Kevin"
+            },
+            {
+              "sign": 2,
+              "text": "Are we still on for lunch"
+            }
+          ]
         },
         {
           "id": "bank-purchase",
@@ -1818,7 +2000,21 @@
                 }
               ]
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 1,
+              "text": "$86.12 at GreenGrocer"
+            },
+            {
+              "sign": 2,
+              "text": "No action is needed"
+            },
+            {
+              "sign": 3,
+              "text": "the number on the back of your card"
+            }
+          ]
         },
         {
           "id": "utility-shutoff",
@@ -1918,7 +2114,21 @@
               ],
               "tip": "不要打短信里的电话。看看您上一期的账单或公司的应用，拨打上面列出的号码来查询您的账户。"
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 1,
+              "text": "shut off TODAY"
+            },
+            {
+              "sign": 2,
+              "text": "pay now with a gift card"
+            },
+            {
+              "sign": 3,
+              "text": "Call (555) 380-9142"
+            }
+          ]
         },
         {
           "id": "utility-bill",
@@ -2002,7 +2212,21 @@
               ],
               "tip": "同一家公司的假账单可能会威胁今天就停电，或者要礼品卡。这张真的账单给您时间，并让您去看自己的应用或账单。"
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 1,
+              "text": "Your November bill"
+            },
+            {
+              "sign": 2,
+              "text": "due Nov 20"
+            },
+            {
+              "sign": 3,
+              "text": "the number printed on your bill"
+            }
+          ]
         },
         {
           "id": "class-change",
@@ -2102,7 +2326,21 @@
               ],
               "tip": "如果对这样的信息拿不准，请用传单或网站上的电话号码打给社区中心。"
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 4,
+              "text": "(555) 390-2214"
+            },
+            {
+              "sign": 1,
+              "text": "chair yoga class"
+            },
+            {
+              "sign": 2,
+              "text": "moves to Thursday at 10 AM"
+            }
+          ]
         },
         {
           "id": "job-offer",
@@ -2182,7 +2420,21 @@
               ],
               "tip": "不要回复。如果您在找工作，请通过公司的官方网站，或者您信任的招聘网站申请。"
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 1,
+              "text": "We have a part-time remote job for you"
+            },
+            {
+              "sign": 2,
+              "text": "earn $300 to $500 a day"
+            },
+            {
+              "sign": 3,
+              "text": "Reply YES"
+            }
+          ]
         },
         {
           "id": "new-number",
@@ -2321,7 +2573,21 @@
                 }
               ]
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 1,
+              "text": "it's me"
+            },
+            {
+              "sign": 2,
+              "text": "help me pay a bill"
+            },
+            {
+              "sign": 3,
+              "text": "today"
+            }
+          ]
         },
         {
           "id": "son-call",
@@ -2401,7 +2667,17 @@
               ],
               "tip": "用您保存的号码打给 Daniel。即使短信是假的，这个办法也管用，因为您联系到的是他本人。"
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 1,
+              "text": "call me"
+            },
+            {
+              "sign": 2,
+              "text": "No rush"
+            }
+          ]
         },
         {
           "id": "benefits-threat",
@@ -2501,7 +2777,21 @@
               ],
               "tip": "不要打短信里的电话。如果不放心，请自己拨打 Medicare 的电话 1-800-MEDICARE（1-800-633-4227）。"
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 1,
+              "text": "U.S. Benefits Office"
+            },
+            {
+              "sign": 3,
+              "text": "deactivated in 24 hours"
+            },
+            {
+              "sign": 2,
+              "text": "verify your Social Security number"
+            }
+          ]
         },
         {
           "id": "pharmacy-flu",
@@ -2585,7 +2875,17 @@
               ],
               "tip": "给您熟悉的商店回复 STOP 是没问题的。如果拿不准，请用药瓶上的电话号码打给药房。"
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 2,
+              "text": "Flu shots are now available"
+            },
+            {
+              "sign": 3,
+              "text": "Walk in any day"
+            }
+          ]
         }
       ],
       "channel": "text"
@@ -2756,7 +3056,21 @@
                 }
               ]
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 3,
+              "text": "shieldpro.billing.dept@gmail.com"
+            },
+            {
+              "sign": 1,
+              "text": "$399.99 has been charged"
+            },
+            {
+              "sign": 2,
+              "text": "call our refund department"
+            }
+          ]
         },
         {
           "id": "email-account-suspend",
@@ -2861,7 +3175,21 @@
               ],
               "tip": "不要点链接。打开 ShopNow 应用，或者自己输入 shopnow.com 并登录。如果真的有问题，您会在那里看到。"
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 3,
+              "text": "confirm your card details"
+            },
+            {
+              "sign": 1,
+              "text": "within 48 hours"
+            },
+            {
+              "sign": 2,
+              "text": "shopnow-accounts-verify.com/login"
+            }
+          ]
         },
         {
           "id": "email-giftcard-favor",
@@ -3009,7 +3337,25 @@
                 }
               ]
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 3,
+              "text": "lindapark.eastside@gmail.com"
+            },
+            {
+              "sign": 2,
+              "text": "can't take calls"
+            },
+            {
+              "sign": 1,
+              "text": "pick up 4 Apple gift cards"
+            },
+            {
+              "sign": 2,
+              "text": "keep this between us"
+            }
+          ]
         },
         {
           "id": "email-tax-refund",
@@ -3094,7 +3440,21 @@
               ],
               "tip": "不要点链接，也不要回复。自己到 irs.gov 查询退税情况，或者拨打国税局电话 1-800-829-1040。"
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 1,
+              "text": "refunds@irs-taxrefund-center.com"
+            },
+            {
+              "sign": 2,
+              "text": "submit your bank account and routing numbers"
+            },
+            {
+              "sign": 3,
+              "text": "within 3 days"
+            }
+          ]
         },
         {
           "id": "email-order-shipped",
@@ -3183,7 +3543,17 @@
               ],
               "tip": "拿不准的时候，不要点邮件里的任何东西。打开 ShopNow 应用，或者自己输入 shopnow.com，查看“我的订单”。"
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 1,
+              "text": "2 pairs of reading glasses"
+            },
+            {
+              "sign": 2,
+              "text": "open the ShopNow app"
+            }
+          ]
         },
         {
           "id": "email-bank-statement",
@@ -3268,7 +3638,17 @@
               ],
               "tip": "自己打开 Capital One 应用，或者拨打卡背面的电话号码。"
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 1,
+              "text": "Your monthly statement"
+            },
+            {
+              "sign": 2,
+              "text": "open the Capital One app"
+            }
+          ]
         },
         {
           "id": "email-community-newsletter",
@@ -3357,7 +3737,8 @@
               ],
               "tip": "如果通讯里有什么让您感到意外，请用您本来就有的号码打给社区中心。"
             }
-          }
+          },
+          "highlights": []
         },
         {
           "id": "email-patient-portal",
@@ -3505,7 +3886,21 @@
                 }
               ]
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 1,
+              "text": "your care team"
+            },
+            {
+              "sign": 2,
+              "text": "we don't include health details in email"
+            },
+            {
+              "sign": 3,
+              "text": "sign in to the patient portal the way you usually do"
+            }
+          ]
         }
       ]
     },
@@ -3591,7 +3986,25 @@
               ],
               "tip": "挂断电话。用您本来就有的号码，打给您的孙子孙女或他们的父母。很多家庭会约定一个暗号，遇到紧急情况时用来确认。"
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 3,
+              "text": "Grandma? It's me"
+            },
+            {
+              "sign": 1,
+              "text": "car accident"
+            },
+            {
+              "sign": 2,
+              "text": "Please don't tell Mom and Dad"
+            },
+            {
+              "sign": 2,
+              "text": "A courier will come to your home"
+            }
+          ]
         },
         {
           "id": "call-bank-code",
@@ -3750,7 +4163,21 @@
                 }
               ]
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 1,
+              "text": "Chase"
+            },
+            {
+              "sign": 3,
+              "text": "$950 purchase"
+            },
+            {
+              "sign": 2,
+              "text": "Please read me that code"
+            }
+          ]
         },
         {
           "id": "call-tech-support",
@@ -3834,7 +4261,21 @@
               ],
               "tip": "挂断电话。永远不要让打电话的人连接您的电脑。如果担心电脑有病毒，请家人或您信任的商店帮您看看。"
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 1,
+              "text": "from the computer security department"
+            },
+            {
+              "sign": 2,
+              "text": "hackers can see your bank information"
+            },
+            {
+              "sign": 3,
+              "text": "install a free program"
+            }
+          ]
         },
         {
           "id": "call-social-security",
@@ -3918,7 +4359,21 @@
               ],
               "tip": "什么都不要按，直接挂断。如果不放心，请自己拨打社会安全局的电话 1-800-772-1213。"
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 2,
+              "text": "Social Security"
+            },
+            {
+              "sign": 1,
+              "text": "a warrant has been issued for your arrest"
+            },
+            {
+              "sign": 3,
+              "text": "press 1 now"
+            }
+          ]
         },
         {
           "id": "call-pharmacy-ready",
@@ -4002,7 +4457,17 @@
               ],
               "tip": "如果拿不准，请用药瓶上的电话号码打给药房。"
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 1,
+              "text": "Your prescription is ready"
+            },
+            {
+              "sign": 3,
+              "text": "No action is needed"
+            }
+          ]
         },
         {
           "id": "call-doctor-confirm",
@@ -4145,7 +4610,17 @@
                 }
               ]
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 1,
+              "text": "your appointment this Tuesday at 10 AM"
+            },
+            {
+              "sign": 3,
+              "text": "the number on your appointment card"
+            }
+          ]
         },
         {
           "id": "call-bank-alert",
@@ -4288,7 +4763,17 @@
                 }
               ]
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 1,
+              "text": "$54.20 at Corner Market"
+            },
+            {
+              "sign": 3,
+              "text": "call the number on the back of your card"
+            }
+          ]
         },
         {
           "id": "call-daughter-store",
@@ -4368,7 +4853,17 @@
               ],
               "tip": "如果家人的电话让您觉得不对劲，就挂断电话，用您保存的号码打回去。"
             }
-          }
+          },
+          "highlights": [
+            {
+              "sign": 2,
+              "text": "Do you still need milk and eggs"
+            },
+            {
+              "sign": 3,
+              "text": "Call me back"
+            }
+          ]
         }
       ]
     }

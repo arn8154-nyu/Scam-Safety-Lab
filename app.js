@@ -344,6 +344,7 @@
 
     // Everything inside the message card stays in English, like a real phone.
     container.lang = "en";
+    container.setAttribute("data-channel", scenario.channel || "text");
 
     if (scenario.channel === "email") {
       var efrom = el("p", "message-from");
@@ -397,6 +398,90 @@
     container.appendChild(from);
     container.appendChild(bubble);
     container.appendChild(time);
+  }
+
+  /* ---------- Marking the signs on the message ---------- */
+
+  // Where a note can go after a marked phrase: the end of its sentence or
+  // line, so a note never splits a sentence. "Dr." and "U.S." don't count.
+  function sentenceEnd(text, from) {
+    var ends = /[.!?]+(?=\s|$)|\n|$/g;
+    ends.lastIndex = from;
+    var m = ends.exec(text);
+    while (m[0] && /(Dr|U\.S)$/.test(text.slice(0, m.index))) { m = ends.exec(text); }
+    return m[0] === "\n" ? m.index : m.index + m[0].length;
+  }
+
+  function signNumber(n) {
+    var badge = el("span", "sign-number", num(n));
+    badge.setAttribute("aria-hidden", "true");
+    return badge;
+  }
+
+  // The note shows the sign's title. The full reason is in the list below,
+  // under the same number.
+  function signNote(n, signs) {
+    var note = el("span", "sign-note");
+    note.lang = HTML_LANG[lang];
+    note.appendChild(signNumber(n));
+    note.appendChild(el("span", "", signs[n - 1].title));
+    return note;
+  }
+
+  // Rebuilds one piece of text with its phrases marked and its notes added.
+  function markText(node, found, signs, noted) {
+    var text = node.nodeValue;
+    var parts = document.createDocumentFragment();
+    var at = 0;
+    found.forEach(function (h, i) {
+      parts.appendChild(document.createTextNode(text.slice(at, h.start)));
+      var mark = el("mark", "sign-mark", h.text);
+      parts.appendChild(mark);
+      parts.appendChild(signNumber(h.sign));
+      at = h.start + h.text.length;
+      if (noted.indexOf(h.sign) === -1) { h.note = true; noted.push(h.sign); }
+      var end = sentenceEnd(text, at);
+      if (found[i + 1] && found[i + 1].start < end) { found[i + 1].before = (h.before || []).concat(h); return; }
+      parts.appendChild(document.createTextNode(text.slice(at, end)));
+      (h.before || []).concat(h).forEach(function (f) {
+        if (f.note) { parts.appendChild(signNote(f.sign, signs)); }
+      });
+      // A note already starts a new line, so drop the line break after it.
+      at = text.charAt(end) === "\n" ? end + 1 : end;
+    });
+    parts.appendChild(document.createTextNode(text.slice(at)));
+    node.parentNode.replaceChild(parts, node);
+  }
+
+  // Each phrase is marked where it first appears. Signs are numbered from the
+  // top of the message down, and any sign with no words to mark comes last.
+  // Returns the signs in that order, so the list below can match.
+  function markSigns(container, scenario, signs) {
+    container.classList.toggle("is-safe", !scenario.isScam);
+    var walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT);
+    var nodes = [], noted = [];
+    while (walker.nextNode()) { nodes.push({ node: walker.currentNode, found: [] }); }
+    (scenario.highlights || []).forEach(function (h) {
+      nodes.some(function (n) {
+        var start = n.node.nodeValue.indexOf(h.text);
+        if (start === -1) { return false; }
+        n.found.push({ sign: h.sign, text: h.text, start: start });
+        return true;
+      });
+    });
+    var order = [];
+    nodes.forEach(function (n) {
+      n.found.sort(function (a, b) { return a.start - b.start; });
+      n.found.forEach(function (h) {
+        if (order.indexOf(signs[h.sign - 1]) === -1) { order.push(signs[h.sign - 1]); }
+      });
+    });
+    signs.forEach(function (sign) { if (order.indexOf(sign) === -1) { order.push(sign); } });
+    nodes.forEach(function (n) {
+      n.found.forEach(function (h) { h.sign = order.indexOf(signs[h.sign - 1]) + 1; });
+      if (n.found.length) { markText(n.node, n.found, order, noted); }
+    });
+    return order;
   }
 
   /* ---------- Which messages to practice ---------- */
@@ -791,9 +876,11 @@
     drawContext(scenario, "feedback-context", "contextRecall");
 
     $("signs-title").textContent = t(scenario.isScam ? "warningSigns" : "howYouCanTell");
+    fillMessage($("feedback-message"), scenario);
+    var signs = markSigns($("feedback-message"), scenario, info.signs);
     var list = $("signs-list");
     list.textContent = "";
-    info.signs.forEach(function (sign) {
+    signs.forEach(function (sign) {
       var item = document.createElement("li");
       var text = document.createElement("p");
       var strong = document.createElement("strong");
@@ -807,7 +894,6 @@
     $("tip-title").textContent = t(scenario.isScam ? "whatToDo" : "stillNotSure");
     $("tip-text").textContent = info.tip;
 
-    fillMessage($("feedback-message"), scenario);
     drawListen("feedback-listen", scenario);
     drawTranslation("feedback-translate", "feedback", scenario);
     var last = current === scenarios.length - 1;
@@ -816,8 +902,6 @@
 
   function next() {
     stopSpeaking();
-    var again = screens.feedback.querySelector(".again");
-    if (again) { again.open = false; }
     if (current < scenarios.length - 1) {
       current += 1;
       showPractice();
