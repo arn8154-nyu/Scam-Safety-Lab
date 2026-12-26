@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<meta name="description" content="Practice spotting scam texts, emails, and phone calls in a safe place. Free, no account needed. Instructions in English, Spanish, Bengali, and Chinese.">
+<meta name="description" content="Practice spotting scam texts, emails, and phone calls in a safe place. Free, no account needed. Instructions in 13 languages.">
 <title>Scam-Safety Practice Lab</title>
 <link rel="icon" href="data:,">
 <script src="theme.js"></script>
@@ -38,24 +38,47 @@
         <button type="button" id="size-normal" class="size-btn" data-size="normal" aria-pressed="true">A</button>
         <button type="button" id="size-large" class="size-btn size-btn-large" data-size="large" aria-pressed="false">A+</button>
       </div>
-      <div class="langs" role="group" aria-label="Language" id="lang-group">
-        <button type="button" class="lang-btn" data-lang="en" lang="en" aria-pressed="true">English</button>
-        <button type="button" class="lang-btn" data-lang="es" lang="es" aria-pressed="false">Español</button>
-        <button type="button" class="lang-btn" data-lang="bn" lang="bn" aria-pressed="false">বাংলা</button>
-        <button type="button" class="lang-btn" data-lang="zh" lang="zh-Hans" aria-pressed="false">中文</button>
+      <div class="langs">
+        <label class="lang-label" for="lang-select" data-i18n="language">Language</label>
+        <svg class="lang-globe" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c3.3 3 4.6 6 4.6 9.500s-1.300 6.500-4.600 9.500c-3.300-3-4.600-6-4.600-9.500s1.300-6.500 4.600-9.500z"/></svg>
+        <select id="lang-select" autocomplete="off">
+          <option value="en" lang="en">English</option>
+          <option value="id" lang="id">Bahasa Indonesia</option>
+          <option value="es" lang="es">Español</option>
+          <option value="fr" lang="fr">Français</option>
+          <option value="pt" lang="pt-BR">Português</option>
+          <option value="tl" lang="fil">Tagalog</option>
+          <option value="vi" lang="vi">Tiếng Việt</option>
+          <option value="ru" lang="ru">Русский</option>
+          <option value="ar" lang="ar">العربية</option>
+          <option value="hi" lang="hi">हिन्दी</option>
+          <option value="bn" lang="bn">বাংলা</option>
+          <option value="zh" lang="zh-Hans">中文</option>
+          <option value="ko" lang="ko">한국어</option>
+        </select>
       </div>
     </div>
   </header>
 
   <main class="wrap">
     <p class="lang-note" id="lang-note" role="note" data-i18n="langNote"></p>
+    <p class="status" id="lang-status" role="status"></p>
     <p class="status" id="load-status" role="status"></p>
     <!-- Appears by itself if app.js hasn't started after a few seconds. app.js removes it. -->
     <div class="status not-started" id="not-started">
       <p lang="en">The practice didn't load. Check your internet connection, then refresh the page.</p>
+      <p lang="id">Latihan tidak dapat dimuat. Periksa koneksi internet Anda, lalu muat ulang halaman ini.</p>
       <p lang="es">La práctica no se cargó. Revise su conexión a internet y vuelva a cargar la página.</p>
+      <p lang="fr">L'entraînement ne s'est pas chargé. Vérifiez votre connexion internet, puis actualisez la page.</p>
+      <p lang="pt-BR">A prática não carregou. Verifique sua conexão com a internet e atualize a página.</p>
+      <p lang="fil">Hindi na-load ang pagsasanay. Tingnan ang koneksyon ninyo sa internet, saka i-refresh ang page.</p>
+      <p lang="vi">Không tải được phần luyện tập. Hãy kiểm tra kết nối internet, rồi tải lại trang.</p>
+      <p lang="ru">Практика не загрузилась. Проверьте подключение к интернету и обновите страницу.</p>
+      <p lang="ar" dir="rtl">لم يتم تحميل التدريب. تحقق من اتصالك بالإنترنت، ثم أعد تحميل الصفحة.</p>
+      <p lang="hi">अभ्यास लोड नहीं हुआ। अपना इंटरनेट कनेक्शन जाँचें, फिर पेज को रीफ़्रेश करें।</p>
       <p lang="bn">অনুশীলন লোড হয়নি। ইন্টারনেট সংযোগ দেখে পেজটি রিফ্রেশ করুন।</p>
       <p lang="zh-Hans">练习内容没有加载出来。请检查网络连接，然后刷新页面。</p>
+      <p lang="ko">연습을 불러오지 못했습니다. 인터넷 연결을 확인한 뒤 페이지를 새로고침하세요.</p>
     </div>
     <!-- Home -->
     <section id="screen-home" class="screen" aria-labelledby="home-title">

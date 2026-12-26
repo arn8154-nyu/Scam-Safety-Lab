@@ -9,8 +9,9 @@
    Scenarios live in scenarios.json and the app's words live in
    translations.json, both separate from this code, so messages and
    translations can be changed without touching the app.
-   Language: instructions and feedback can be shown in English, Spanish,
-   Bengali, or Simplified Chinese. The practice messages themselves always
+   Language: instructions and feedback can be shown in 13 languages. Each
+   one besides English has a file in the languages folder, which loads only
+   when someone picks that language. The practice messages themselves always
    stay in English, the way they would arrive on a real phone. People
    reading in another language can choose to see a translation of the
    message underneath the English, but it never replaces the English text.
@@ -30,10 +31,25 @@
   var SIZE_KEY = "ssl-text-size";
   var THEME_KEY = "ssl-theme"; // theme.js reads this too
   var LANG_KEY = "ssl-language";
-  var LANGS = ["en", "es", "bn", "zh"];
-  // The language tag the page uses for each language. Chinese is Simplified
-  // Chinese, so screen readers and fonts pick the right characters.
-  var HTML_LANG = { en: "en", es: "es", bn: "bn", zh: "zh-Hans" };
+  // tag: the language tag for the page, so screen readers and fonts pick the
+  // right voice and characters. speech: the voice to prefer for reading aloud.
+  var LANGUAGES = {
+    en: { tag: "en", speech: "en-US" },
+    es: { tag: "es", speech: "es-US" },
+    bn: { tag: "bn", speech: "bn-BD" },
+    zh: { tag: "zh-Hans", speech: "zh-CN" },
+    fr: { tag: "fr", speech: "fr-FR" },
+    pt: { tag: "pt-BR", speech: "pt-BR" },
+    ru: { tag: "ru", speech: "ru-RU" },
+    id: { tag: "id", speech: "id-ID" },
+    hi: { tag: "hi", speech: "hi-IN" },
+    ar: { tag: "ar", speech: "ar-SA", rightToLeft: true },
+    vi: { tag: "vi", speech: "vi-VN" },
+    tl: { tag: "fil", speech: "fil-PH" },
+    ko: { tag: "ko", speech: "ko-KR" }
+  };
+  // The tester quiz is only translated into these.
+  var TESTER_LANGS = ["en", "es", "bn", "zh"];
 
   var sets = [];           // all sets from scenarios.json
   var textSets = [];       // texts: the main 12, then 12 new ones for a retry
@@ -45,7 +61,10 @@
   // "email", "call", or "mix" (all three kinds)
   var mode = "main";
   var scenarios = [];      // the messages in the current practice
-  var words = null;        // everything in translations.json
+  var words = null;        // the app's words by language: English, plus any language loaded since
+  var packs = {};          // each loaded language's practice translations, by message id
+  var wordsReady = null;   // settles when the English words have loaded
+  var langRequest = 0;     // ignores a slow language file if another was chosen since
   var lang = "en";
   var current = 0;
   var answers = [];        // one entry per message: { isScam, correct, step }
@@ -83,17 +102,25 @@
     return s.replace(/[0-9]/g, function (d) { return BN_DIGITS[Number(d)]; });
   }
 
+  // A message's translation in the current language, or null in English.
+  // Quiz messages carry their own translations.
+  function translated(scenario) {
+    if (lang === "en") { return null; }
+    var pack = packs[lang] || {};
+    return pack[scenario.id] || (scenario.translations && scenario.translations[lang]) || null;
+  }
+
   // The parts of a scenario that get translated: the signs and the tip.
   function explain(scenario) {
-    var tr = scenario.translations && scenario.translations[lang];
-    if (lang !== "en" && tr) { return { signs: tr.signs, tip: tr.tip }; }
+    var tr = translated(scenario);
+    if (tr) { return { signs: tr.signs, tip: tr.tip }; }
     return { signs: scenario.signs, tip: scenario.tip };
   }
 
   // One next step ({ label, note }) in the current language.
   function stepWords(scenario, index) {
-    var tr = scenario.translations && scenario.translations[lang];
-    if (lang !== "en" && tr && tr.nextSteps) { return tr.nextSteps[index]; }
+    var tr = translated(scenario);
+    if (tr && tr.nextSteps) { return tr.nextSteps[index]; }
     return scenario.nextSteps[index];
   }
 
@@ -239,29 +266,57 @@
 
   /* ---------- Language ---------- */
 
+  function isOffered(code) {
+    if (studyMode) { return TESTER_LANGS.indexOf(code) !== -1; }
+    return Object.prototype.hasOwnProperty.call(LANGUAGES, code);
+  }
+
   // First visit: use the device's language if we have it, otherwise English.
   function startingLanguage() {
     var saved = null;
     try { saved = localStorage.getItem(LANG_KEY); } catch (e) { saved = null; }
-    if (LANGS.indexOf(saved) !== -1) { return saved; }
+    if (isOffered(saved)) { return saved; }
     var device = (navigator.languages && navigator.languages[0]) || navigator.language || "en";
-    var code = String(device).toLowerCase().slice(0, 2);
-    return LANGS.indexOf(code) !== -1 ? code : "en";
+    var code = String(device).toLowerCase().split(/[-_]/)[0];
+    if (code === "fil") { code = "tl"; }  // devices call Tagalog "Filipino"
+    return isOffered(code) ? code : "en";
   }
 
-  function setLanguage(code, remember) {
-    // The words didn't load, so only the English already in the page exists.
-    if (loadFailed && !words) { return; }
-    lang = LANGS.indexOf(code) !== -1 ? code : "en";
-    // Tells screen readers and the browser which language the page is in.
-    document.documentElement.lang = HTML_LANG[lang];
-    Array.prototype.forEach.call(document.querySelectorAll(".lang-btn"), function (btn) {
-      btn.setAttribute("aria-pressed", String(btn.getAttribute("data-lang") === lang));
+  // Loads a language's file the first time it is needed.
+  function loadLanguage(code) {
+    if (words[code]) { return Promise.resolve(); }
+    return getJSON("languages/" + code + ".json").then(function (data) {
+      packs[code] = data.items;
+      words[code] = data.words;
     });
-    if (remember) {
-      try { localStorage.setItem(LANG_KEY, lang); } catch (e) { /* storage blocked: fine */ }
-    }
-    applyWords();
+  }
+
+  // Switches the page once the language has loaded. If it can't load, the
+  // page stays in the language it was in and says so.
+  function setLanguage(code, remember) {
+    langRequest += 1;
+    var request = langRequest;
+    $("lang-select").value = code;
+    $("lang-status").textContent = "";
+    return wordsReady
+      .then(function () { return loadLanguage(code); })
+      .then(function () {
+        if (request !== langRequest) { return; }
+        lang = code;
+        // Tells screen readers and the browser which language the page is in.
+        document.documentElement.lang = LANGUAGES[code].tag;
+        document.documentElement.dir = LANGUAGES[code].rightToLeft ? "rtl" : "ltr";
+        if (remember) {
+          try { localStorage.setItem(LANG_KEY, lang); } catch (e) { /* storage blocked: fine */ }
+        }
+        applyWords();
+      })
+      .catch(function () {
+        if (request !== langRequest) { return; }
+        $("lang-select").value = lang;
+        // Without the English words, loadData shows its own message.
+        if (words) { $("lang-status").textContent = t("langLoadError"); }
+      });
   }
 
   // Put the current language's words into every element marked data-i18n,
@@ -276,7 +331,6 @@
       var url = t(el.getAttribute("data-href"));
       if (/^https:\/\//.test(url)) { el.setAttribute("href", url); }
     });
-    $("lang-group").setAttribute("aria-label", t("language"));
     $("size-group").setAttribute("aria-label", t("textSize"));
     $("tabs").setAttribute("aria-label", t("tabsLabel"));
     stopReading();
@@ -447,9 +501,12 @@
   // under the same number.
   function signNote(n, signs) {
     var note = el("span", "sign-note");
-    note.lang = HTML_LANG[lang];
+    note.lang = LANGUAGES[lang].tag;
     note.appendChild(signNumber(n));
-    note.appendChild(el("span", "", signs[n - 1].title));
+    var title = el("span", "", signs[n - 1].title);
+    // The card is laid out left to right, so an Arabic title needs its own direction.
+    title.dir = "auto";
+    note.appendChild(title);
     return note;
   }
 
@@ -548,8 +605,8 @@
 
   function drawContext(scenario, boxId, labelKey) {
     var box = $(boxId || "practice-context");
-    var tr = scenario.translations && scenario.translations[lang];
-    var text = (lang !== "en" && tr && tr.context) ? tr.context : scenario.context;
+    var tr = translated(scenario);
+    var text = (tr && tr.context) ? tr.context : scenario.context;
     box.textContent = "";
     if (!text) { box.hidden = true; return; }
     // A blue card with its own label so it stands out from the message.
@@ -582,8 +639,8 @@
   function drawTranslation(slotId, which, scenario) {
     var slot = $(slotId);
     slot.textContent = "";
-    var tr = scenario.translations && scenario.translations[lang];
-    if (lang === "en" || !tr || !tr.message) {
+    var tr = translated(scenario);
+    if (!tr || !tr.message) {
       slot.hidden = true;
       return;
     }
@@ -618,16 +675,16 @@
     panel.appendChild(label);
     if (scenario.channel === "email" && tr.subject) {
       var subject = el("p", "translated");
-      subject.lang = HTML_LANG[lang];
+      subject.lang = LANGUAGES[lang].tag;
       subject.appendChild(el("strong", "", t("subjectLabel") + " "));
       subject.appendChild(document.createTextNode(tr.subject));
       panel.appendChild(subject);
     }
     if (scenario.channel === "call") {
-      addLines(panel, tr.message, HTML_LANG[lang]);
+      addLines(panel, tr.message, LANGUAGES[lang].tag);
     } else {
       var text = el("p", "translated", tr.message);
-      text.lang = HTML_LANG[lang];
+      text.lang = LANGUAGES[lang].tag;
       panel.appendChild(text);
     }
 
@@ -1010,17 +1067,16 @@
   // for that language, so Spanish or Bengali text is never read by an
   // English voice. Each paragraph is spoken separately, which keeps some
   // browsers from cutting off long speech.
-  var SPEECH_LANG = { en: "en-US", es: "es-US", bn: "bn-BD", zh: "zh-CN" };
   var readingSection = null;   // the Learn section being read, if any
   var readToken = 0;           // ignores "ended" events from speech that was stopped
 
   function voiceFor(code) {
     var voices = [];
     try { voices = window.speechSynthesis.getVoices() || []; } catch (e) { voices = []; }
-    var re = new RegExp("^" + code + "([-_]|$)", "i");
+    var want = LANGUAGES[code].speech.toLowerCase();
+    var re = new RegExp("^" + want.split("-")[0] + "([-_]|$)", "i");
     var all = voices.filter(function (v) { return re.test(v.lang); });
-    // Prefer the exact voice (en-US, es-US, bn-BD, zh-CN), then any voice for the language.
-    var want = (SPEECH_LANG[code] || "").toLowerCase().replace("_", "-");
+    // Prefer the exact voice (es-US, for example), then any voice for the language.
     var exact = all.filter(function (v) { return String(v.lang).toLowerCase().replace("_", "-") === want; });
     return exact[0] || all[0] || null;
   }
@@ -1057,7 +1113,7 @@
     var parts = readParts(section);
     parts.forEach(function (text, index) {
       var u = new window.SpeechSynthesisUtterance(text);
-      u.lang = SPEECH_LANG[lang] || "en-US";
+      u.lang = LANGUAGES[lang].speech;
       if (voice) { u.voice = voice; }
       u.rate = 0.9;
       if (index === parts.length - 1) {
@@ -1548,12 +1604,14 @@
     // Words load first so the page switches language as early as possible.
     // Practice can't run without them (the questions, results, and buttons
     // would be blank), so if either file fails the choices stay disabled.
-    getJSON(WORDS_URL)
-      .then(function (data) {
-        words = data;
-        applyWords();
-      })
-      .then(function () { return getJSON(DATA_URL); })
+    wordsReady = getJSON(WORDS_URL).then(function (data) {
+      words = { en: data.en };
+      applyWords();
+    });
+    var languageReady = setLanguage(startingLanguage());
+    wordsReady
+      .then(function () { return Promise.all([getJSON(DATA_URL), languageReady]); })
+      .then(function (loaded) { return loaded[0]; })
       .then(function (data) {
         sets = (data && data.sets) || [];
         textSets = sets.filter(function (s) { return (s.channel || "text") === "text"; })
@@ -1575,14 +1633,7 @@
       })
       .catch(function () {
         loadFailed = true;
-        if (!words) {
-          // The page is showing its built-in English text.
-          lang = "en";
-          document.documentElement.lang = "en";
-          Array.prototype.forEach.call(document.querySelectorAll(".lang-btn"), function (btn) {
-            btn.setAttribute("aria-pressed", String(btn.getAttribute("data-lang") === "en"));
-          });
-        }
+        // Without words, the page keeps showing its built-in English text.
         status.textContent = words ? t("loadError") :
           "The practice messages didn't load. Check your internet connection, then refresh the page.";
       });
@@ -1595,12 +1646,10 @@
     $("not-started").remove();
     loadTextSize();
     document.querySelector("main").addEventListener("click", ignoreExtraTaps, true);
-    lang = startingLanguage();
-    document.documentElement.lang = HTML_LANG[lang];
-    Array.prototype.forEach.call(document.querySelectorAll(".lang-btn"), function (btn) {
-      btn.setAttribute("aria-pressed", String(btn.getAttribute("data-lang") === lang));
-      btn.addEventListener("click", function () { setLanguage(btn.getAttribute("data-lang"), true); });
+    Array.prototype.forEach.call($("lang-select").querySelectorAll("option"), function (option) {
+      if (!isOffered(option.value)) { option.remove(); }
     });
+    $("lang-select").addEventListener("change", function () { setLanguage(this.value, true); });
 
     $("theme-btn").setAttribute("aria-checked", String(isDark()));
     $("theme-btn").addEventListener("click", function () { setTheme(!isDark()); });

@@ -1,11 +1,17 @@
 // Shared helpers for the tests and tools: reads the site's data files.
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 
 const root = new URL("../", import.meta.url);
 export const read = (name) => readFileSync(new URL(name, root), "utf8").replace(/\r\n/g, "\n");
 export const indexFile = new URL("index.html", root);
 
-export const words = JSON.parse(read("translations.json"));
+export const english = JSON.parse(read("translations.json")).en;
+// Every other language has its own file: { words, items: { message id: text } }.
+export const languages = Object.fromEntries(
+  readdirSync(new URL("languages/", root))
+    .filter((name) => name.endsWith(".json"))
+    .map((name) => [name.replace(".json", ""), JSON.parse(read(`languages/${name}`))])
+);
 const sets = JSON.parse(read("scenarios.json")).sets;
 export const practiceSets = sets.map((set) => ({
   id: set.id,

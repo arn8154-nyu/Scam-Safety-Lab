@@ -1,0 +1,1180 @@
+{
+ "words": {
+  "langName": "Bahasa Indonesia",
+  "textSize": "Ukuran teks",
+  "darkMode": "Mode gelap",
+  "language": "Bahasa",
+  "homeTitle": "Berlatih mengenali penipuan di tempat yang aman",
+  "homeLead": "Pesan dan panggilan ini hanya rekaan, jadi apa pun yang Anda ketuk di sini tidak akan merugikan Anda. Tentukan apakah masing-masing aman atau mencurigakan, dan lihat apa yang perlu diperhatikan.",
+  "englishNote": "Pesan, email, dan panggilan latihan ditulis dalam bahasa Inggris, karena di Amerika Serikat penipuan biasanya datang dalam bahasa Inggris. Ada baiknya membiasakan diri dengan bentuk dan bunyinya dalam bahasa Inggris. Untuk sekarang, Anda bisa memakai tombol \"Terjemahkan\" untuk memahaminya. Jika Anda sulit membaca bahasa Inggris, gunakan fitur terjemahan di ponsel atau komputer, atau aplikasi atau situs penerjemah, untuk memahami pesan asli yang Anda terima. Salin teksnya saja: jangan ketuk tautan apa pun di dalam pesan.",
+  "start": "Mulai berlatih",
+  "howSummary": "Bagaimana caranya?",
+  "how1": "Baca SMS atau email, atau dengarkan panggilan telepon, seperti yang asli.",
+  "how2": "Pilih {safe} atau {suspicious}.",
+  "how3": "Lihat tanda-tandanya, dan apa yang harus dilakukan jika Anda menerima yang serupa.",
+  "howNote": "Tidak ada batas waktu, dan pilihan Anda tidak disimpan atau dibagikan.",
+  "safeOrSuspicious": "Aman atau mencurigakan?",
+  "home": "Beranda",
+  "messageCount": "Pesan {i} dari {n}",
+  "chipText": "SMS",
+  "practiceNote": "Pesan ini dalam bahasa Inggris, seperti yang akan masuk ke ponsel Anda.",
+  "question": "Apakah pesan ini aman atau mencurigakan?",
+  "looksSafe": "Tampak aman",
+  "seemsSuspicious": "Mencurigakan",
+  "noTimer": "Tidak perlu terburu-buru. Tidak ada batas waktu.",
+  "from": "Dari:",
+  "scamRightTitle": "Bagus. Ini penipuan.",
+  "scamRightNote": "",
+  "scamWrongTitle": "Hati-hati. Yang ini penipuan.",
+  "scamWrongNote": "Penipuan seperti ini bisa tampak asli. Inilah tanda-tandanya.",
+  "safeRightTitle": "Benar. Yang ini aman.",
+  "safeRightNote": "",
+  "safeWrongTitle": "Kurang tepat. Yang ini aman.",
+  "safeWrongNote": "Berhati-hati adalah kebiasaan baik. Beginilah cara mengetahui bahwa pesan ini asli.",
+  "youChose": "Pilihan Anda: {choice}",
+  "warningSigns": "Tanda peringatan",
+  "howYouCanTell": "Cara mengetahuinya",
+  "whatToDo": "Yang sebaiknya dilakukan",
+  "stillNotSure": "Masih ragu?",
+  "next": "Berikutnya",
+  "seeResults": "Lihat hasil saya",
+  "doneTitle": "Bagus. Anda telah menyelesaikan latihan.",
+  "scoreTotal": "Jawaban benar: {right} dari {total}",
+  "scamsCaught": "Penipuan yang Anda kenali:",
+  "safeRecognized": "Pesan aman yang Anda kenali:",
+  "ofN": "{a} dari {b}",
+  "rememberTitle": "Satu hal yang perlu diingat",
+  "rememberText": "Jika sebuah pesan atau panggilan mendesak Anda, meminta Anda mengetuk tautan, atau meminta uang atau kode, berhentilah. Hubungi sendiri perusahaannya lewat nomor atau situs web yang sudah Anda percaya.",
+  "backHome": "Kembali ke beranda",
+  "loadError": "Latihan tidak dapat dimuat. Periksa koneksi internet Anda, lalu muat ulang halaman ini.",
+  "langLoadError": "Bahasa itu tidak dapat dimuat. Periksa koneksi internet Anda, lalu pilih lagi.",
+  "translateMessage": "Terjemahkan pesan ini",
+  "hideTranslation": "Sembunyikan terjemahan",
+  "translationLabel": "Terjemahan bahasa Indonesia",
+  "translationNote": "Ingat: pesan, email, atau panggilan asli akan datang dalam bahasa Inggris. Jika sulit memahaminya, gunakan fitur terjemahan di ponsel, atau aplikasi atau situs penerjemah. Salin teksnya saja dan jangan ketuk tautan apa pun.",
+  "whyTitle": "Mengapa berlatih?",
+  "why1": "Penipu mengirim SMS dan email, serta menelepon, dengan berpura-pura menjadi bank, perusahaan pengiriman, pemerintah, atau bahkan anggota keluarga. Mereka ingin mengelabui Anda agar mengirim uang atau informasi pribadi.",
+  "why2": "Penipuan sangat umum. Pada 2024, email adalah cara paling umum penipu pertama kali menghubungi orang di Amerika Serikat, disusul panggilan telepon dan SMS. Penipuan yang berawal dari SMS saja merugikan masyarakat 470 juta dolar.",
+  "why3": "Berlatih di sini dengan contoh rekaan membantu Anda mengenali tanda peringatan dan memeriksa pesan atau panggilan dengan aman sebelum yang sungguhan sampai kepada Anda.",
+  "whySource": "Sumber: Federal Trade Commission (FTC, badan perlindungan konsumen Amerika Serikat), 2025.",
+  "lessonTitle": "Sebelum mulai: 4 tanda peringatan",
+  "lessonLead": "SMS, email, dan panggilan penipuan biasanya memiliki setidaknya satu dari tanda ini. Carilah setiap kali.",
+  "sign1Title": "Mendesak atau menakuti Anda.",
+  "sign1Text": "\"Bertindak dalam 24 jam\", \"Rekening Anda terkunci\", atau \"Saya sedang dalam masalah\". Penipu ingin Anda bertindak sebelum sempat berpikir.",
+  "sign2Title": "Meminta Anda mengetuk tautan atau menelepon nomor.",
+  "sign2Text": "Perusahaan asli biasanya menyarankan aplikasi mereka atau nomor yang sudah Anda punya. Tautan atau nomor telepon dalam SMS atau email yang tidak terduga adalah tanda bahaya.",
+  "sign3Title": "Anda tidak pernah mendaftar.",
+  "sign3Text": "Apakah Anda meminta perusahaan ini menghubungi Anda? Misalnya, layanan pos Amerika Serikat (U.S. Postal Service) hanya mengirim SMS tentang paket jika Anda mendaftar untuk menerima kabar dengan nomor pelacakan. Berbelanja online tidak membuat SMS pengiriman menjadi asli.",
+  "sign4Title": "Meminta kartu hadiah, kripto, transfer uang, kode, atau kerahasiaan.",
+  "sign4Text": "Penipu meminta Anda membayar dengan kartu hadiah, mata uang kripto, transfer uang, atau aplikasi pembayaran seperti Zelle, karena uangnya sulit kembali. Perusahaan dan kantor pemerintah asli tidak menuntut hal ini. Bank Anda tidak akan meminta kata sandi atau kode lewat SMS, email, atau telepon.",
+  "checkTitle": "Cara aman untuk memeriksa",
+  "checkText": "Jangan ketuk tautannya, jangan membalas, dan jangan terus menelepon. Tutup telepon atau pesannya, lalu hubungi sendiri perusahaan atau orang itu lewat aplikasi, situs web, atau nomor telepon yang sudah Anda percaya. Nama penelepon dan nama pengirim email bisa dipalsukan.",
+  "realTitle": "Pesan asli juga ada",
+  "realText": "Pengingat janji temu, pemberitahuan apotek, dan laporan rekening sering kali asli, baik lewat SMS, email, maupun telepon. Biasanya pesan itu tidak mendesak, tidak meminta hal yang berisiko, dan mengarahkan Anda ke nomor atau aplikasi yang sudah Anda punya. Beberapa pesan juga disertai catatan Situasi. Bacalah dahulu: catatan itu memberi tahu hal yang sudah Anda ketahui, seperti janji temu yang Anda buat atau bank yang Anda pakai. Penipuan juga bisa cocok dengan situasi Anda, jadi tetap periksa apa yang diminta pesan itu.",
+  "lessonStart": "Saya siap. Mulai berlatih.",
+  "reviewSigns": "Lihat lagi 4 tanda peringatan",
+  "learnTitle": "Pelajari lebih lanjut dan dapatkan bantuan",
+  "learnForward": "Teruskan SMS penipuan ke 7726 (angkanya mengeja kata SPAM). Langkah gratis ini membantu operator telepon Anda memblokir pesan serupa.",
+  "learnReport": "Laporkan penipuan ke FTC di ReportFraud.ftc.gov (dalam bahasa Inggris)",
+  "learnGuide": "Baca panduan FTC untuk mengenali SMS penipuan (dalam bahasa Inggris)",
+  "learnHelpline": "Bicaralah dengan seseorang: saluran bantuan AARP Fraud Watch Network, 877-908-3360. Gratis untuk semua orang, Senin sampai Jumat, pukul 08.00 sampai 20.00 waktu Timur AS, dan menyediakan penerjemahan.",
+  "learnCall": "Telepon 877-908-3360",
+  "roundMessageCount": "Putaran {r}, pesan {i} dari {n}",
+  "contextLabel": "Situasi:",
+  "doneTitleRound": "Bagus. Anda telah menyelesaikan putaran {r}.",
+  "retryNew": "Coba lagi dengan {n} pesan baru",
+  "retryMix": "Berlatih lagi dengan campuran baru",
+  "chooseTitle": "Apa yang ingin Anda latih?",
+  "typeTexts": "SMS",
+  "typeEmails": "Email",
+  "typeCalls": "Panggilan telepon",
+  "typeMix": "Campuran ketiganya",
+  "countTexts": "{n} pesan",
+  "countEmails": "{n} email",
+  "countCalls": "{n} panggilan",
+  "countMix": "{n} SMS, email, dan panggilan",
+  "homeTime": "Masing-masing memakan waktu sekitar 10 sampai 15 menit.",
+  "brandNote": "Nama perusahaan asli seperti Chase, Capital One, CVS, dan Walgreens hanya dipakai untuk menunjukkan seperti apa pesan asli dan palsu. Aplikasi ini tidak terkait dengan perusahaan tersebut, dan pesan serta panggilan latihannya hanya rekaan.",
+  "chipEmail": "Email",
+  "chipCall": "Panggilan telepon",
+  "questionEmail": "Apakah email ini aman atau mencurigakan?",
+  "questionCall": "Apakah panggilan ini aman atau mencurigakan?",
+  "emailCount": "Email {i} dari {n}",
+  "callCount": "Panggilan {i} dari {n}",
+  "mixCount": "Latihan {i} dari {n}",
+  "practiceNoteEmail": "Email ini dalam bahasa Inggris, seperti yang akan Anda terima.",
+  "practiceNoteCall": "Panggilan ini dalam bahasa Inggris, seperti yang akan Anda dengar.",
+  "incomingCall": "Panggilan masuk",
+  "whatCallerSays": "Yang Anda dengar:",
+  "listen": "Dengarkan panggilan",
+  "stopListening": "Berhenti",
+  "listenNote": "Panggilan dibacakan dalam bahasa Inggris oleh suara perangkat Anda.",
+  "translateCall": "Terjemahkan panggilan ini",
+  "retryMixTexts": "Berlatih lagi dengan campuran pesan",
+  "retrySame": "Latih ini lagi dengan urutan baru",
+  "subjectLabel": "Subjek:",
+  "contextRecall": "Ingat situasinya:",
+  "tabsLabel": "Bagian",
+  "tabPractice": "Latihan",
+  "tabLearn": "Belajar",
+  "homeLearnLink": "Baru pertama kali? Baca dulu tentang penipuan umum",
+  "learnPageTitle": "Belajar tentang penipuan",
+  "learnPageLead": "Bacalah dengan santai. Ini bukan ujian. Jika sudah siap, coba terapkan pada pesan rekaan di tab Latihan.",
+  "learnListen": "Bacakan bagian ini",
+  "learnStop": "Berhenti membacakan",
+  "learnTypesTitle": "Penipuan umum yang perlu diketahui",
+  "learnTypesLead": "Penipu berpura-pura menjadi orang yang Anda percaya. Inilah beberapa tipuan paling umum, lewat SMS, email, atau telepon.",
+  "type1Title": "Peringatan bank dan akun",
+  "type1Text": "Sebuah pesan mengatakan rekening Anda terkunci atau ada tagihan aneh, lalu meminta Anda mengetuk tautan, menelepon nomor, atau memberikan kode. Bank Anda tidak akan meminta kata sandi atau kode dengan cara ini.",
+  "type2Title": "Masalah pengiriman palsu",
+  "type2Text": "Sebuah SMS mengatakan paket tidak dapat dikirim dan meminta Anda membayar biaya kecil atau memperbarui alamat lewat tautan. Ini berhasil karena banyak dari kita berbelanja online.",
+  "type3Title": "Medicare dan asuransi kesehatan",
+  "type3Text": "Seseorang menawarkan kartu Medicare baru, alat medis gratis, atau pengembalian uang, lalu meminta nomor Medicare atau Social Security Anda. Medicare tidak akan tiba-tiba menelepon untuk meminta informasi pribadi Anda.",
+  "type4Title": "Dukungan teknis",
+  "type4Text": "Jendela pop-up, email, atau panggilan mengatakan komputer Anda terkena virus dan memberi nomor untuk ditelepon. Mereka ingin masuk ke komputer Anda atau menagih perbaikan palsu. Perusahaan teknologi asli tidak menghubungi Anda dengan cara ini.",
+  "type5Title": "Panggilan darurat keluarga",
+  "type5Text": "Penelepon mengatakan cucu atau kerabat lain sedang dalam masalah dan butuh uang sekarang, lalu meminta Anda merahasiakannya. Suara pun bisa ditiru dengan kecerdasan buatan (AI). Tutup telepon dan hubungi anggota keluarga Anda di nomor yang Anda kenal.",
+  "type6Title": "Tagihan dan faktur palsu",
+  "type6Text": "Sebuah email mengatakan Anda ditagih untuk pesanan atau langganan yang tidak Anda kenal, dan memberi nomor untuk membatalkan. Nomor itu menghubungkan Anda dengan penipu yang meminta data kartu atau akses ke komputer Anda.",
+  "learnSignsTitle": "4 tanda peringatan yang perlu dicari",
+  "learnSignsLead": "Sebagian besar penipuan memiliki setidaknya satu dari tanda ini. Makin banyak tandanya, makin Anda harus berhati-hati.",
+  "learnCheckTitle": "Cara memeriksa apakah sebuah pesan asli",
+  "learnCheckLead": "Anda tidak perlu menebak. Periksa sendiri, tanpa memakai apa pun yang ada di dalam pesan.",
+  "check1": "Berhenti. Jangan ketuk tautan, jangan membalas, dan jangan menelepon nomor dari pesan itu.",
+  "check2": "Cari sendiri kontaknya: nomor di belakang kartu Anda, tagihan atau laporan rekening, atau aplikasi atau situs resmi perusahaan.",
+  "check3": "Telepon atau masuk lewat cara itu dan tanyakan apakah pesannya asli.",
+  "check4": "Untuk keadaan darurat keluarga, telepon langsung orangnya, atau telepon anggota keluarga lain.",
+  "learnRealNote": "Banyak pesan yang asli, seperti pengingat janji temu, pemberitahuan apotek, dan kabar pengiriman yang Anda minta. Memeriksa dengan cara ini membuat Anda juga bisa memercayai yang asli.",
+  "learnOopsTitle": "Jika Anda sudah mengeklik, membalas, atau membayar",
+  "learnOopsLead": "Jangan malu. Penipuan mengelabui orang yang berhati-hati setiap hari. Bertindak cepat memberi peluang terbaik untuk menghentikan kerugian.",
+  "oops1Title": "Membayar dengan kartu kredit atau debit?",
+  "oops1Text": "Segera telepon bank atau perusahaan kartu Anda lewat nomor di belakang kartu, dan minta mereka menghentikan atau membatalkan tagihan itu.",
+  "oops2Title": "Membayar dengan kartu hadiah?",
+  "oops2Text": "Telepon perusahaan kartu hadiah lewat nomor di kartu dan minta uang kembali. Simpan kartu dan struknya.",
+  "oops3Title": "Mengirim uang lewat transfer atau aplikasi pembayaran?",
+  "oops3Text": "Segera hubungi perusahaannya (misalnya Western Union, MoneyGram, atau bank Anda untuk Zelle) dan minta dibatalkan.",
+  "oops4Title": "Memberikan kata sandi?",
+  "oops4Text": "Ganti kata sandi itu, dan ganti juga di tempat lain yang memakai kata sandi yang sama. Aktifkan verifikasi dua langkah jika bisa.",
+  "oops5Title": "Memberikan nomor Social Security?",
+  "oops5Text": "Buka IdentityTheft.gov untuk rencana pemulihan langkah demi langkah (dalam bahasa Inggris).",
+  "oops5Link": "Buka IdentityTheft.gov",
+  "oops6Title": "Membiarkan orang masuk ke komputer Anda?",
+  "oops6Text": "Perbarui perangkat lunak keamanan, jalankan pemindaian, dan ganti kata sandi Anda.",
+  "oops7Title": "Ceritakan kepada orang yang Anda percaya.",
+  "oops7Text": "Bercerita itu membantu, dan Anda tidak harus menyelesaikannya sendirian.",
+  "learnOopsGuide": "Baca panduan FTC: apa yang harus dilakukan jika Anda tertipu (dalam bahasa Inggris)",
+  "learnHelpTitle": "Laporkan dan dapatkan bantuan",
+  "learnReadyTitle": "Siap berlatih?",
+  "learnReadyText": "Terapkan yang sudah Anda pelajari pada SMS, email, dan panggilan rekaan. Apa pun yang Anda ketuk tidak akan merugikan Anda.",
+  "learnReadyBtn": "Buka Latihan",
+  "learnSources": "Sumber: Federal Trade Commission (FTC), Medicare.gov, dan AARP.",
+  "type7Title": "Tawaran investasi dan kripto",
+  "type7Text": "Seseorang yang Anda kenal secara online atau lewat SMS menjanjikan keuntungan besar dan aman, sering kali dalam mata uang kripto, dan menunjukkan situs tempat uang Anda tampak bertambah. Saat Anda ingin menariknya, muncul biaya atau alasan. Investasi asli tidak pernah menjamin untung. Bicaralah dengan orang yang Anda percaya sebelum berinvestasi.",
+  "type8Title": "Penipuan asmara",
+  "type8Text": "Seseorang yang Anda kenal secara online, sering kali di media sosial atau situs kencan, membangun hubungan dekat selama berminggu-minggu tetapi tidak pernah bertemu langsung. Lalu ia butuh uang untuk keadaan darurat, perjalanan, atau investasi. Jangan pernah mengirim uang kepada orang yang belum pernah Anda temui langsung.",
+  "langNote": "Terjemahan bahasa Indonesia ini belum diperiksa oleh orang yang fasih berbahasa Indonesia. Jika ada yang kurang jelas, ikuti teks bahasa Inggrisnya.",
+  "nextStepTitle": "Apa yang akan Anda lakukan selanjutnya?",
+  "stepGoodTitle": "Langkah Anda selanjutnya sudah baik.",
+  "stepWeakTitle": "Ada langkah yang lebih baik.",
+  "stepRiskyTitle": "Langkah Anda selanjutnya tidak aman.",
+  "doInstead": "Lakukan ini:",
+  "goodSteps": "Langkah yang baik:",
+  "stepsReviewTitle": "Langkah yang perlu diingat"
+ },
+ "items": {
+  "delivery-hold": {
+   "context": "Anda memesan hadiah secara online beberapa hari lalu dan sedang menunggunya.",
+   "message": "PostTrack Delivery: Paket Anda ditahan karena alamat tidak lengkap. Perbarui dalam 24 jam atau paket akan dikembalikan: posttrack-redeliver.info",
+   "signs": [
+    {
+     "title": "Mendesak Anda.",
+     "detail": "\"Within 24 hours or it will be returned\" (dalam 24 jam atau paket akan dikembalikan) dibuat agar Anda bertindak sebelum berpikir."
+    },
+    {
+     "title": "Tautannya aneh.",
+     "detail": "Itu bukan situs asli perusahaan pengiriman."
+    },
+    {
+     "title": "Anda tidak pernah mendaftar.",
+     "detail": "Perusahaan pengiriman hanya mengirim SMS tentang masalah jika Anda mendaftar untuk menerima kabar. Menunggu paket tidak membuat SMS itu asli."
+    },
+    {
+     "title": "Menunggu paket tidak membuatnya asli.",
+     "detail": "Penipu mengirim SMS pengiriman palsu ke sangat banyak orang karena tahu banyak yang sedang menunggu sesuatu. Periksa nomor pelacakan di aplikasi toko atau perusahaan pengiriman."
+    }
+   ],
+   "tip": "Jangan ketuk tautannya. Buka aplikasi perusahaan pengiriman, atau ketik sendiri alamat situsnya, lalu masukkan nomor pelacakan Anda di sana.",
+   "nextSteps": [
+    {
+     "label": "Ketuk tautan dan perbaiki alamat",
+     "note": "Halaman itu akan meminta nomor kartu Anda."
+    },
+    {
+     "label": "Periksa pesanan di aplikasi toko",
+     "note": "Toko tahu di mana paket Anda sebenarnya."
+    },
+    {
+     "label": "Balas dan tanyakan apa masalahnya",
+     "note": "Membalas memberi tahu penipu bahwa nomor Anda aktif."
+    }
+   ]
+  },
+  "doctor-reminder": {
+   "message": "Pengingat: Anda punya janji temu dengan Dr. Patel pada Kamis, 5 November pukul 10.30. Balas C untuk konfirmasi, atau telepon klinik di nomor pada kartu janji temu Anda.",
+   "signs": [
+    {
+     "title": "Anda sudah menantikannya.",
+     "detail": "Ini tentang janji temu yang Anda buat."
+    },
+    {
+     "title": "Tidak meminta hal berisiko.",
+     "detail": "Tidak ada uang, kata sandi, atau data pribadi."
+    },
+    {
+     "title": "Anda tidak perlu mengetuk apa pun.",
+     "detail": "Pesan ini mengarahkan Anda ke nomor yang sudah Anda punya. Sekalipun pengingat asli memuat tautan, Anda bisa menelepon klinik sendiri."
+    },
+    {
+     "title": "Nomor telepon biasa bisa saja wajar.",
+     "detail": "Banyak klinik mengirim SMS dari nomor biasa. Yang penting, pesannya cocok dengan janji temu Anda dan tidak meminta hal berisiko."
+    }
+   ],
+   "tip": "Telepon klinik lewat nomor di kartu janji temu Anda, bukan nomor dari pesan."
+  },
+  "toll-unpaid": {
+   "message": "MetroPass Tolls: Anda punya tagihan tol yang belum dibayar sebesar $6.99. Bayar sebelum 6 November agar terhindar dari denda $50 dan penahanan SIM Anda: metropass-tollpay.com",
+   "signs": [
+    {
+     "title": "Tagihan kecil dengan ancaman besar.",
+     "detail": "$6.99 terdengar mudah dibayar, dan ancaman soal SIM dibuat untuk menakuti Anda agar cepat membayar."
+    },
+    {
+     "title": "Tautannya tidak resmi.",
+     "detail": "Itu bukan situs asli pengelola tol Anda. Tagihan tol asli meminta Anda masuk ke akun atau memakai nomor di lembar tagihan."
+    },
+    {
+     "title": "Nama di bagian atas bisa dipalsukan.",
+     "detail": "Penipu bisa membuat SMS menampilkan nama apa pun. Tanyakan sendiri kepada pengelola tol."
+    }
+   ],
+   "tip": "Jangan ketuk tautannya. Jika Anda merasa mungkin punya tagihan tol, buka sendiri situs pengelola tol, atau telepon nomor di lembar tagihan Anda."
+  },
+  "package-delivered": {
+   "context": "Anda memesan sesuatu secara online dan mendaftar untuk menerima SMS PostTrack dengan nomor pelacakan Anda.",
+   "message": "PostTrack: Paket Anda 9400 1118 9922 3456 7811 00 telah diantar pukul 14.14 di dalam atau dekat kotak surat Anda. Balas STOP untuk berhenti menerima kabar.",
+   "signs": [
+    {
+     "title": "Anda yang mendaftar.",
+     "detail": "Anda meminta kabar dengan nomor pelacakan Anda, dan pesan ini menampilkan nomor itu."
+    },
+    {
+     "title": "Hanya memberi kabar.",
+     "detail": "Tidak meminta Anda memperbaiki, membayar, atau memperbarui apa pun."
+    },
+    {
+     "title": "Anda tidak perlu tautan untuk memeriksanya.",
+     "detail": "SMS pengiriman asli kadang memuat tautan pelacakan, tetapi Anda tidak wajib memakainya. Anda bisa memeriksa paket sendiri di aplikasi perusahaan."
+    }
+   ],
+   "tip": "SMS pengiriman palsu bisa sangat mirip dengan ini. Bedanya: yang ini memang ditunggu, menampilkan nomor pelacakan Anda, dan tidak meminta apa pun. Jika ragu, periksa nomor pelacakan di aplikasi perusahaan."
+  },
+  "bank-locked": {
+   "context": "Anda punya rekening di Chase.",
+   "message": "PERINGATAN Chase: Rekening Anda terkunci karena aktivitas tidak biasa. Verifikasi identitas Anda sekarang di chase-account-verify.info",
+   "signs": [
+    {
+     "title": "Menakuti Anda.",
+     "detail": "Pesan ini mengatakan rekening Anda terkunci agar Anda panik."
+    },
+    {
+     "title": "Mendorong Anda ke tautan.",
+     "detail": "Pesan ini ingin Anda \"memverifikasi\" informasi di situs pilihannya."
+    },
+    {
+     "title": "Bank tidak bekerja seperti ini.",
+     "detail": "Bank asli tidak meminta Anda masuk lewat tautan di SMS."
+    },
+    {
+     "title": "Nama di bagian atas bisa dipalsukan.",
+     "detail": "Penipu bisa membuat SMS menampilkan nama bank, kadang bahkan di percakapan yang sama dengan pesan asli. Punya rekening di sana tidak membuat pesannya asli. Periksa sendiri di aplikasi."
+    }
+   ],
+   "tip": "Jangan ketuk tautannya. Telepon nomor di belakang kartu bank Anda, atau buka sendiri aplikasi bank Anda, dan tanyakan apakah ada masalah."
+  },
+  "signin-code": {
+   "context": "Anda baru saja membuka aplikasi bank dan sedang masuk.",
+   "message": "Chase: Kode masuk Anda adalah 482913. Kode berlaku 10 menit. Jangan berikan kode ini kepada siapa pun. Kami tidak akan pernah menelepon untuk memintanya.",
+   "signs": [
+    {
+     "title": "Anda baru saja memintanya.",
+     "detail": "Kode ini datang tepat saat Anda sendiri sedang masuk ke aplikasi."
+    },
+    {
+     "title": "Mengingatkan Anda untuk merahasiakannya.",
+     "detail": "Kode asli selalu mengingatkan agar tidak dibagikan. Penipu justru meminta Anda membacakannya."
+    },
+    {
+     "title": "Batas waktu di sini wajar.",
+     "detail": "Kode yang kedaluwarsa adalah fitur keamanan untuk hal yang Anda mulai sendiri. Itu bukan tekanan untuk melakukan hal lain."
+    }
+   ],
+   "tip": "Masukkan kode hanya ke aplikasi yang Anda buka sendiri. Jika menerima kode yang tidak Anda minta, jangan berikan kepada siapa pun. Mungkin ada yang mencoba masuk ke rekening Anda.",
+   "nextSteps": [
+    {
+     "label": "Masukkan kode ke aplikasi bank",
+     "note": "Anda meminta kode ini saat masuk. Aplikasi yang Anda buka adalah satu-satunya tempat untuk kode ini."
+    },
+    {
+     "label": "Balas dengan kode untuk konfirmasi",
+     "note": "Bank tidak pernah perlu Anda mengirim balik kode. Jangan pernah memberikan kode kepada siapa pun."
+    },
+    {
+     "label": "Bacakan kode kepada penelepon dari bank",
+     "note": "Bank asli tidak akan menelepon untuk memintanya. Siapa pun yang meminta kode sedang mencoba masuk ke rekening Anda."
+    }
+   ]
+  },
+  "pharmacy-pickup": {
+   "message": "CVS Pharmacy: Obat resep Anda siap diambil di toko kami di Main St. Ada pertanyaan? Telepon toko Anda. Balas STOP untuk berhenti.",
+   "signs": [
+    {
+     "title": "Cocok dengan yang Anda tunggu.",
+     "detail": "Anda tahu kapan ada obat resep yang menunggu."
+    },
+    {
+     "title": "Tidak ada yang perlu diketuk atau dibayar.",
+     "detail": "Tidak ada tautan, pembayaran, atau tenggat."
+    },
+    {
+     "title": "Mengarahkan ke tempat yang Anda kenal.",
+     "detail": "Pesan ini mengarahkan Anda ke toko yang sudah biasa Anda datangi."
+    }
+   ],
+   "tip": "Telepon apotek lewat nomor di botol obat Anda."
+  },
+  "fake-order": {
+   "context": "Anda kadang berbelanja di ShopNow.",
+   "message": "ShopNow: Pesanan laptop Anda seharga $1,249.99 sudah dibuat dan akan dikirim hari ini. Jika Anda tidak melakukan pembelian ini, telepon tim antipenipuan kami sekarang di (555) 410-2286.",
+   "signs": [
+    {
+     "title": "Menakuti Anda soal uang.",
+     "detail": "Pembelian besar yang tidak Anda lakukan dibuat agar Anda panik dan langsung menelepon."
+    },
+    {
+     "title": "Memberi Anda nomor untuk ditelepon.",
+     "detail": "Nomor di pesan itu tersambung ke penipu, yang mungkin meminta data kartu atau rekening Anda."
+    },
+    {
+     "title": "Anda bisa memeriksa tanpa pesan itu.",
+     "detail": "Pesanan asli muncul di aplikasi atau situs toko, yang bisa Anda buka sendiri."
+    },
+    {
+     "title": "Berbelanja di sana tidak membuatnya asli.",
+     "detail": "Penipu memakai nama toko besar karena banyak orang berbelanja di sana. Periksa pesanan di aplikasi, bukan dengan menelepon nomor di SMS."
+    }
+   ],
+   "tip": "Jangan telepon nomor di pesan. Buka sendiri aplikasi atau situs toko dan lihat pesanan Anda. Jika masih khawatir, telepon nomor di belakang kartu Anda.",
+   "nextSteps": [
+    {
+     "label": "Telepon nomor itu untuk membatalkan pesanan",
+     "note": "Nomor itu tersambung ke penipu, yang akan meminta data kartu atau bank Anda."
+    },
+    {
+     "label": "Balas bahwa Anda tidak memesannya",
+     "note": "Membalas memberi tahu penipu bahwa nomor Anda aktif, dan mereka akan terus mencoba."
+    },
+    {
+     "label": "Cari pesanan itu di aplikasi ShopNow",
+     "note": "Jika laptop itu tidak ada di pesanan Anda, tidak ada yang membelinya dengan akun Anda."
+    }
+   ]
+  },
+  "grandchild-bail": {
+   "message": "Nek, ini aku. Ponselku hilang jadi aku pakai punya teman. Aku sedang dalam masalah dan butuh $900 untuk uang jaminan. Tolong jangan bilang Ibu. Bisa belikan kartu hadiah Target dan kirimkan nomornya?",
+   "signs": [
+    {
+     "title": "Ini keadaan darurat.",
+     "detail": "Krisis mendadak mendorong Anda bertindak sebelum sempat memeriksa."
+    },
+    {
+     "title": "Meminta Anda menyimpan rahasia.",
+     "detail": "\"Don't tell Mom\" (jangan bilang Ibu) mencegah Anda bertanya kepada orang yang bisa membantu."
+    },
+    {
+     "title": "Meminta kartu hadiah.",
+     "detail": "Orang dan perusahaan asli tidak pernah meminta kartu hadiah untuk uang jaminan atau tagihan."
+    }
+   ],
+   "tip": "Jangan membalas atau mengirim apa pun. Telepon cucu Anda, atau anggota keluarga lain, lewat nomor yang sudah Anda punya."
+  },
+  "daughter-late": {
+   "context": "Putri Anda, Maya, tersimpan di kontak ponsel Anda. Anda berencana makan malam dengannya malam ini.",
+   "message": "Hai Bu, aku terlambat sekitar 20 menit. Aku sampai di rumah Ibu sekitar pukul 19.20. Mau kubelikan sesuatu di jalan?",
+   "signs": [
+    {
+     "title": "Tidak meminta hal berisiko.",
+     "detail": "Tidak ada uang, kartu hadiah, rahasia, atau nomor telepon baru. Itu lebih penting daripada nama di bagian atas, yang bisa dipalsukan."
+    },
+    {
+     "title": "Cocok dengan rencana Anda.",
+     "detail": "Anda tahu ia akan datang malam ini."
+    },
+    {
+     "title": "Mudah diperiksa.",
+     "detail": "Telepon Maya di nomor yang sudah Anda punya."
+    }
+   ],
+   "tip": "Jika anggota keluarga meminta uang lewat SMS, telepon mereka di nomor yang sudah Anda punya sebelum melakukan apa pun.",
+   "nextSteps": [
+    {
+     "label": "Balas Maya",
+     "note": "Pesan ini cocok dengan rencana Anda dan tidak meminta hal berisiko, jadi balasan biasa tidak masalah."
+    },
+    {
+     "label": "Telepon Maya di nomor yang tersimpan",
+     "note": "Cara ini selalu berhasil. Di sini tidak wajib menelepon, tetapi ini kebiasaan baik saat ada yang terasa janggal."
+    },
+    {
+     "label": "Abaikan, siapa tahu ini penipuan",
+     "note": "Pesan ini cocok dengan rencana Anda dan tidak meminta hal berisiko. Mengabaikan semua pesan berarti melewatkan yang asli."
+    }
+   ]
+  },
+  "prize-giftcard": {
+   "message": "FreshMart: Selamat! Anda memenangkan kartu hadiah $500 dalam undian pelanggan kami. Klaim dalam 48 jam di freshmart-rewards.net. Dikenakan ongkos kirim $4.95.",
+   "signs": [
+    {
+     "title": "Anda memenangkan undian yang tidak Anda ikuti.",
+     "detail": "Hadiah yang tiba-tiba datang adalah tipuan umum. Apakah Anda mengikuti undian?"
+    },
+    {
+     "title": "Anda harus membayar untuk mendapatkannya.",
+     "detail": "Hadiah asli tidak memerlukan uang. Biaya kecil itu cara mereka mendapatkan nomor kartu Anda."
+    },
+    {
+     "title": "Mendesak Anda ke tautan.",
+     "detail": "\"Within 48 hours\" (dalam 48 jam) dan situs yang asing mendorong Anda bertindak sebelum memeriksa."
+    }
+   ],
+   "tip": "Jangan ketuk tautannya atau membayar biaya apa pun. Jika ingin tahu apakah sebuah toko mengadakan undian, lihat situs resminya atau tanyakan di toko."
+  },
+  "bank-statement": {
+   "message": "Chase: Laporan rekening bulanan Anda sudah siap. Masuk ke aplikasi Chase untuk melihatnya. Kami tidak akan pernah meminta kata sandi Anda lewat SMS.",
+   "signs": [
+    {
+     "title": "Ini rutin.",
+     "detail": "Ini kabar yang Anda terima setiap bulan."
+    },
+    {
+     "title": "Mengarahkan ke aplikasi Anda sendiri.",
+     "detail": "Pesan ini meminta Anda memakai aplikasi yang sudah Anda punya. Sekalipun pesan bank memuat tautan, membuka aplikasi sendiri adalah kebiasaan yang lebih aman."
+    },
+    {
+     "title": "Tidak meminta apa pun.",
+     "detail": "Tidak ada kata sandi, pembayaran, atau data pribadi."
+    }
+   ],
+   "tip": "Buka sendiri aplikasi bank Anda, atau telepon nomor di belakang kartu Anda."
+  },
+  "parcel-fee": {
+   "context": "Anda menunggu paket minggu ini.",
+   "message": "ParcelPoint: Kami mencoba mengantar paket Anda hari ini tetapi tidak ada orang di rumah. Diperlukan biaya pengiriman ulang $1.99. Jadwalkan pengiriman baru di sini: parcelpoint-redelivery.co",
+   "signs": [
+    {
+     "title": "Meminta biaya kecil.",
+     "detail": "Meminta $1.99 tampak tidak berbahaya, tetapi tujuan sebenarnya adalah nomor kartu Anda."
+    },
+    {
+     "title": "Tautannya bukan situs perusahaan.",
+     "detail": "Perusahaan pengiriman asli meninggalkan surat pemberitahuan atau membolehkan Anda menjadwal ulang di aplikasi mereka."
+    },
+    {
+     "title": "Anda tidak pernah mendaftar.",
+     "detail": "Pesan ini datang dari alamat email, bukan nomor telepon, dan Anda tidak pernah meminta SMS dari perusahaan ini."
+    },
+    {
+     "title": "Menunggu paket tidak membuatnya asli.",
+     "detail": "SMS pengiriman ulang palsu dikirim ke banyak orang sekaligus, dengan harapan ada yang sedang menunggu kiriman. Biaya pengiriman ulang lewat SMS adalah tipuan umum."
+    }
+   ],
+   "tip": "Jangan ketuk tautannya atau membayar. Periksa nomor pelacakan di aplikasi toko atau perusahaan pengiriman, atau cari surat pemberitahuan di pintu Anda."
+  },
+  "shopnow-delivery": {
+   "context": "Anda memesan sepasang sepatu dari ShopNow dua hari lalu.",
+   "message": "ShopNow: Pesanan Anda #4471 ($38.50) sedang diantar dan akan tiba sebelum pukul 20.00 hari ini. Untuk melacaknya, buka aplikasi ShopNow atau kunjungi shopnow.com dan pilih Pesanan Anda.",
+   "signs": [
+    {
+     "title": "Cocok dengan pesanan asli.",
+     "detail": "Anda memang memesan sesuatu dari toko ini."
+    },
+    {
+     "title": "Anda bisa memeriksa tanpa SMS itu.",
+     "detail": "Buka sendiri aplikasi ShopNow dan cari pesanan #4471. Anda tidak pernah perlu memakai alamat web di dalam pesan."
+    },
+    {
+     "title": "Tidak meminta apa pun.",
+     "detail": "Tidak ada pembayaran, biaya, atau data pribadi."
+    }
+   ],
+   "tip": "SMS ShopNow palsu memakai nama toko yang sama, tetapi tentang pesanan yang tidak pernah Anda buat dan meminta Anda menelepon atau mengetuk sesuatu. Jika ragu, buka sendiri aplikasinya.",
+   "nextSteps": [
+    {
+     "label": "Balas dan tanyakan apakah ini asli",
+     "note": "Bertanya tidak memastikan apa pun. Penipu juga akan menjawab ya."
+    },
+    {
+     "label": "Buka aplikasi ShopNow untuk melacaknya",
+     "note": "Anda sampai ke toko asli, siapa pun pengirim SMS itu."
+    },
+    {
+     "label": "Ketuk alamat web di SMS",
+     "note": "Yang ini kebetulan asli. SMS palsu bisa tampak sama, jadi memakai aplikasi adalah kebiasaan yang lebih aman."
+    }
+   ]
+  },
+  "wrong-number": {
+   "message": "Hai Linda! Ini Kevin dari pusat komunitas. Jadi makan siang hari Sabtu?",
+   "signs": [
+    {
+     "title": "SMS ramah dari orang asing.",
+     "detail": "Anda tidak kenal Kevin, dan nama Anda bukan Linda. Ini tampak seperti salah nomor."
+    },
+    {
+     "title": "Mencoba memulai percakapan.",
+     "detail": "Penipu mengirim SMS \"salah nomor\" untuk mulai mengobrol, perlahan membangun kepercayaan, lalu meminta uang atau investasi."
+    },
+    {
+     "title": "Membalas memberi tahu bahwa nomor Anda aktif.",
+     "detail": "Balasan sopan seperti \"salah nomor\" pun bisa mengundang lebih banyak pesan penipuan."
+    }
+   ],
+   "tip": "Jangan membalas. Hapus pesannya, atau blokir dan laporkan nomornya.",
+   "nextSteps": [
+    {
+     "label": "Balas bahwa mereka salah nomor",
+     "note": "Rasanya sopan, tetapi balasan itulah yang diinginkan penipu. Itu memulai percakapan."
+    },
+    {
+     "label": "Hapus tanpa membalas",
+     "note": "Anda tidak kenal orang ini, dan Anda tidak wajib menjawab orang asing."
+    },
+    {
+     "label": "Tanyakan siapa yang memberi nomor Anda",
+     "note": "Balasan apa pun memberi tahu penipu bahwa nomor Anda aktif dan Anda mungkin mau terus berbicara."
+    }
+   ]
+  },
+  "bank-purchase": {
+   "context": "Anda baru saja berbelanja di GreenGrocer dengan kartu debit Chase.",
+   "message": "Chase: Pembelian sebesar $86.12 di GreenGrocer dilakukan dengan kartu Anda yang berakhiran 4417. Anda tidak perlu melakukan apa pun. Ada pertanyaan? Telepon nomor di belakang kartu Anda.",
+   "signs": [
+    {
+     "title": "Cocok dengan yang baru Anda lakukan.",
+     "detail": "Anda memang berbelanja sejumlah itu."
+    },
+    {
+     "title": "Mengatakan Anda tidak perlu melakukan apa pun.",
+     "detail": "Tidak mendesak atau meminta Anda melakukan apa pun."
+    },
+    {
+     "title": "Mengarahkan ke nomor yang sudah Anda punya.",
+     "detail": "Nomor di belakang kartu Anda bisa dipercaya."
+    }
+   ],
+   "tip": "Pemberitahuan pembelian seperti ini membantu Anda menemukan penipuan. Jika menerima pemberitahuan untuk sesuatu yang tidak Anda beli, telepon nomor di belakang kartu Anda, bukan nomor di SMS.",
+   "nextSteps": [
+    {
+     "label": "Langsung batalkan kartu Anda",
+     "note": "Anda yang melakukan pembelian ini, jadi tidak ada masalah. Jika bukan Anda, menelepon nomor di kartu adalah langkah yang tepat."
+    },
+    {
+     "label": "Balas dengan nomor kartu untuk konfirmasi",
+     "note": "Jangan pernah mengirim nomor kartu lewat SMS. Pesan ini tidak memintanya, dan bank asli tidak akan memintanya."
+    },
+    {
+     "label": "Tidak melakukan apa pun, karena Anda yang membeli",
+     "note": "Pemberitahuan ini cocok dengan pembelian Anda dan mengatakan tidak ada yang perlu dilakukan."
+    }
+   ]
+  },
+  "utility-shutoff": {
+   "context": "Anda pelanggan BrightGrid Energy.",
+   "message": "BrightGrid Energy: PEMBERITAHUAN TERAKHIR. Listrik Anda akan diputus HARI INI pukul 16.00 karena tunggakan $214.50. Agar tidak diputus, bayar sekarang dengan kartu hadiah. Telepon (555) 380-9142.",
+   "signs": [
+    {
+     "title": "Mengancam dengan tenggat hari ini.",
+     "detail": "\"Shut off TODAY\" (diputus HARI INI) dibuat agar Anda panik dan membayar tanpa memeriksa."
+    },
+    {
+     "title": "Meminta pembayaran dengan kartu hadiah.",
+     "detail": "Perusahaan listrik asli tidak pernah meminta pembayaran dengan kartu hadiah."
+    },
+    {
+     "title": "Memberi nomornya sendiri untuk ditelepon.",
+     "detail": "Nomor di SMS itu tersambung ke penipu, bukan ke perusahaan listrik Anda."
+    },
+    {
+     "title": "Menjadi pelanggan tidak membuatnya asli.",
+     "detail": "Penipu memilih nama perusahaan besar karena banyak orang menjadi pelanggannya. Perusahaan asli tidak akan menuntut kartu hadiah."
+    }
+   ],
+   "tip": "Jangan telepon nomor di SMS. Lihat tagihan terakhir atau aplikasi perusahaan, dan telepon nomor yang tertera di sana untuk memeriksa akun Anda."
+  },
+  "utility-bill": {
+   "context": "Anda pelanggan BrightGrid Energy dan mendaftar untuk pengingat tagihan lewat SMS.",
+   "message": "BrightGrid Energy: Tagihan November Anda sebesar $72.18 sudah siap dan jatuh tempo 20 November. Anda bisa membayar di aplikasi BrightGrid, lewat pos, atau dengan menelepon nomor yang tercetak di tagihan Anda.",
+   "signs": [
+    {
+     "title": "Anda yang mendaftar.",
+     "detail": "Anda meminta pengingat tagihan, dan jumlahnya tampak wajar."
+    },
+    {
+     "title": "Memberi Anda waktu.",
+     "detail": "Jatuh temponya masih beberapa minggu lagi. Tidak ada ancaman pemutusan."
+    },
+    {
+     "title": "Mengarahkan ke tempat yang sudah Anda percaya.",
+     "detail": "Aplikasi Anda atau nomor yang tercetak di tagihan, bukan tautan atau nomor baru."
+    }
+   ],
+   "tip": "Tagihan palsu dari perusahaan yang sama mungkin mengancam memutus listrik hari ini atau meminta kartu hadiah. Yang asli ini memberi waktu dan mengarahkan Anda ke aplikasi atau tagihan."
+  },
+  "class-change": {
+   "context": "Anda mendaftar kelas yoga kursi di Eastside Community Center.",
+   "message": "Eastside Community Center: Minggu ini kelas yoga kursi pindah ke hari Kamis pukul 10.00 karena hari libur. Jadwal lengkap Desember ada di eastsidecc.org. Sampai jumpa!",
+   "signs": [
+    {
+     "title": "Tentang kegiatan yang Anda ikuti.",
+     "detail": "Anda mendaftar untuk kelas ini."
+    },
+    {
+     "title": "Hanya memberi informasi.",
+     "detail": "Ini perubahan jadwal. Pesan ini menyebut situs pusat komunitas, tetapi Anda juga bisa menelepon atau bertanya di meja depan."
+    },
+    {
+     "title": "Tidak ada yang mendesak atau menakutkan.",
+     "detail": "Tidak ada ancaman, hadiah, atau permintaan data pribadi."
+    },
+    {
+     "title": "Nomor telepon biasa bisa saja wajar.",
+     "detail": "Kantor kecil dan kelompok masyarakat sering mengirim SMS dari nomor biasa. Yang ini cocok dengan kelas yang Anda ikuti dan tidak meminta apa pun."
+    }
+   ],
+   "tip": "Jika ragu tentang pesan seperti ini, telepon pusat komunitas lewat nomor di brosur atau situsnya."
+  },
+  "job-offer": {
+   "message": "Hai, saya Rachel dari BrightPath Staffing. Kami punya pekerjaan paruh waktu jarak jauh untuk Anda: cukup sukai dan beri nilai produk secara online dan dapatkan $300 sampai $500 per hari. Balas YES untuk memulai!",
+   "signs": [
+    {
+     "title": "Pekerjaan yang tidak pernah Anda lamar.",
+     "detail": "Pemberi kerja asli tidak tiba-tiba mengirim SMS tawaran kerja kepada orang asing."
+    },
+    {
+     "title": "Bayarannya terlalu tinggi untuk pekerjaan mudah.",
+     "detail": "Ratusan dolar sehari untuk klik sederhana adalah tipuan umum yang disebut penipuan tugas."
+    },
+    {
+     "title": "Meminta Anda membalas.",
+     "detail": "Membalas memulai percakapan yang biasanya berakhir dengan permintaan uang untuk \"membuka\" penghasilan Anda."
+    }
+   ],
+   "tip": "Jangan membalas. Jika mencari pekerjaan, melamarlah lewat situs resmi perusahaan atau situs lowongan yang Anda percaya."
+  },
+  "new-number": {
+   "message": "Hai Bu, ini aku. Ponselku jatuh dan ini nomor baruku. Bisa bantu bayar tagihan hari ini? Akhir pekan ini kuganti.",
+   "signs": [
+    {
+     "title": "\"Nomor baru\" tanpa nama.",
+     "detail": "Pesan ini tidak pernah menyebut siapa pengirimnya. Penipu berharap Anda sendiri yang mengisi namanya."
+    },
+    {
+     "title": "Langsung meminta uang.",
+     "detail": "Nomor baru ditambah permintaan uang dalam satu pesan adalah tipuan klasik."
+    },
+    {
+     "title": "Mendesak.",
+     "detail": "\"Today\" (hari ini) mendorong Anda membayar sebelum memeriksa dengan anggota keluarga yang asli."
+    }
+   ],
+   "tip": "Jangan kirim uang atau menyimpan nomor itu. Telepon anak Anda di nomor yang sudah tersimpan dan tanyakan apakah ia berganti ponsel.",
+   "nextSteps": [
+    {
+     "label": "Ajukan pertanyaan yang hanya diketahui anak Anda",
+     "note": "Penipu bisa menemukan detail keluarga di internet, jadi jawaban yang benar bukan bukti. Menelepon nomor lama, itulah buktinya."
+    },
+    {
+     "label": "Simpan nomor baru dengan nama anak Anda",
+     "note": "Jika itu penipu, pesan berikutnya akan muncul dengan nama anak Anda."
+    },
+    {
+     "label": "Telepon anak Anda di nomor lama",
+     "note": "Jika anak Anda menjawab di nomor lama, Anda tahu SMS itu palsu."
+    }
+   ]
+  },
+  "son-call": {
+   "message": "Bu, telepon aku kalau sempat ya. Tidak buru-buru. Aku mau membahas rencana Thanksgiving.",
+   "signs": [
+    {
+     "title": "Anda bisa memeriksa dengan meneleponnya.",
+     "detail": "Nama di layar bisa dipalsukan, tetapi menelepon Daniel sendiri di nomor yang tersimpan akan tersambung kepadanya."
+    },
+    {
+     "title": "Mengatakan \"tidak buru-buru\".",
+     "detail": "Tidak ada tekanan dan tidak ada keadaan darurat."
+    },
+    {
+     "title": "Tidak meminta apa pun.",
+     "detail": "Tidak ada uang, kartu hadiah, kode, atau rahasia."
+    }
+   ],
+   "tip": "Telepon Daniel di nomor yang tersimpan. Cara ini berhasil sekalipun pesannya ternyata palsu, karena Anda berbicara dengan orang yang asli."
+  },
+  "benefits-threat": {
+   "context": "Anda punya Medicare.",
+   "message": "U.S. Benefits Office: Kartu Medicare Anda akan dinonaktifkan dalam 24 jam. Telepon 1-555-207-4410 sekarang dan verifikasi nomor Social Security Anda.",
+   "signs": [
+    {
+     "title": "Berpura-pura menjadi pemerintah.",
+     "detail": "Lembaga seperti Medicare dan Social Security tidak mengirim SMS mendadak untuk meminta informasi pribadi."
+    },
+    {
+     "title": "Meminta nomor Social Security Anda.",
+     "detail": "Jangan pernah memberikan nomor Social Security kepada orang yang lebih dulu menghubungi Anda."
+    },
+    {
+     "title": "Mengancam tunjangan Anda.",
+     "detail": "\"Deactivated in 24 hours\" (dinonaktifkan dalam 24 jam) dibuat untuk menakuti Anda agar cepat menelepon."
+    },
+    {
+     "title": "Punya Medicare tidak membuatnya asli.",
+     "detail": "Penipu mengincar orang yang punya Medicare karena jumlahnya sangat banyak. Medicare tidak akan mengirim SMS untuk meminta nomor Social Security Anda."
+    }
+   ],
+   "tip": "Jangan telepon nomor di SMS. Jika khawatir, telepon sendiri Medicare di 1-800-MEDICARE (1-800-633-4227)."
+  },
+  "pharmacy-flu": {
+   "context": "Anda mengambil obat resep di Walgreens dan setuju menerima SMS darinya.",
+   "message": "Walgreens: Vaksin flu kini tersedia di toko Main St Anda. Datang kapan saja, atau buat janji di walgreens.com atau dengan menelepon toko. Balas STOP untuk berhenti.",
+   "signs": [
+    {
+     "title": "Dari toko yang biasa Anda datangi.",
+     "detail": "Anda memang sudah menerima SMS dari apotek ini."
+    },
+    {
+     "title": "Hanya pengumuman.",
+     "detail": "Tidak ada pembayaran atau tenggat. Anda tidak perlu memakai alamat web itu. Anda bisa datang atau menelepon."
+    },
+    {
+     "title": "Anda yang memutuskan.",
+     "detail": "Anda bisa pergi ke toko yang Anda kenal, kapan pun Anda mau."
+    }
+   ],
+   "tip": "Membalas STOP ke toko yang Anda kenal tidak masalah. Jika ragu, telepon apotek lewat nomor di botol obat Anda."
+  },
+  "email-antivirus-renewal": {
+   "context": "Anda punya perangkat lunak antivirus di komputer.",
+   "subject": "Faktur #SP-48213: Langganan Anda telah diperpanjang",
+   "message": "Pelanggan yang terhormat,\n\nTerima kasih telah memperpanjang ShieldPro Total Protection selama 3 tahun. $399.99 telah ditagihkan ke rekening Anda hari ini.\n\nJika Anda tidak menyetujui tagihan ini, telepon bagian pengembalian dana kami dalam 24 jam di 1-555-310-7746 untuk membatalkan dan mendapatkan uang Anda kembali.\n\nTim Penagihan ShieldPro",
+   "signs": [
+    {
+     "title": "Menakuti Anda dengan tagihan.",
+     "detail": "Tagihan besar yang tidak Anda kenal dibuat agar Anda panik dan langsung menelepon."
+    },
+    {
+     "title": "Ingin Anda menelepon nomornya.",
+     "detail": "\"Bagian pengembalian dana\" itu adalah penipunya. Di telepon, mereka mungkin meminta masuk ke komputer Anda atau meminta data bank untuk \"mengembalikan\" uang Anda."
+    },
+    {
+     "title": "Alamat emailnya tidak cocok.",
+     "detail": "Perusahaan asli tidak akan mengirim tagihan dari alamat Gmail gratis."
+    },
+    {
+     "title": "Punya perangkat lunaknya tidak membuatnya asli.",
+     "detail": "Email perpanjangan palsu dikirim ke banyak orang, dan sebagian memang punya perangkat lunak keamanan. Periksa laporan kartu Anda, bukan nomor di email."
+    }
+   ],
+   "tip": "Jangan telepon nomor di email. Periksa sendiri laporan bank atau kartu Anda. Jika ada tagihan yang tidak Anda kenal, telepon nomor di belakang kartu Anda.",
+   "nextSteps": [
+    {
+     "label": "Periksa tagihan itu di laporan kartu Anda",
+     "note": "Jika tagihannya tidak ada, email itu mengarangnya. Jika ada, telepon nomor di kartu Anda."
+    },
+    {
+     "label": "Telepon bagian pengembalian dana di email",
+     "note": "Nomor itu tersambung ke penipu, yang akan mencoba masuk ke komputer atau rekening bank Anda."
+    },
+    {
+     "label": "Balas dan minta uang Anda kembali",
+     "note": "Balasan Anda sampai ke penipu, yang akan meminta data bank untuk mengirim \"pengembalian dana\"."
+    }
+   ]
+  },
+  "email-account-suspend": {
+   "context": "Anda punya akun ShopNow.",
+   "subject": "Perlu tindakan: Akun Anda akan ditangguhkan",
+   "message": "Kami tidak dapat memverifikasi informasi pembayaran Anda. Agar tidak kehilangan akses ke akun dan pesanan Anda, konfirmasikan data kartu Anda dalam 48 jam.\n\nVerifikasi sekarang: shopnow-accounts-verify.com/login\n\nTerima kasih,\nShopNow Account Services",
+   "signs": [
+    {
+     "title": "Memberi Anda tenggat.",
+     "detail": "\"Within 48 hours\" (dalam 48 jam) dan ancaman kehilangan akun dibuat untuk mendesak Anda."
+    },
+    {
+     "title": "Alamat webnya tiruan.",
+     "detail": "Ada nama ShopNow di dalamnya, tetapi shopnow-accounts-verify.com bukan situs asli ShopNow, yaitu shopnow.com."
+    },
+    {
+     "title": "Meminta data kartu Anda.",
+     "detail": "Toko asli tidak meminta Anda mengonfirmasi kartu lewat tautan di email."
+    },
+    {
+     "title": "Punya akun tidak membuatnya asli.",
+     "detail": "Penipu meniru toko besar karena banyak orang punya akun di sana. Masuklah lewat aplikasi atau ketik sendiri shopnow.com."
+    }
+   ],
+   "tip": "Jangan klik tautannya. Buka aplikasi ShopNow, atau ketik sendiri shopnow.com, lalu masuk. Jika memang ada masalah, Anda akan melihatnya di sana."
+  },
+  "email-giftcard-favor": {
+   "context": "Anda mengikuti kelas di Eastside Community Center. Linda Park adalah direkturnya.",
+   "subject": "Minta tolong sebentar",
+   "message": "Hai, apakah Anda sedang luang? Saya rapat seharian dan tidak bisa menerima telepon. Salah satu anggota kita dirawat di rumah sakit dan saya ingin mengirim hadiah. Bisakah Anda membeli 4 kartu hadiah Apple, masing-masing $100, dan mengirimkan foto bagian belakangnya lewat email? Besok saya ganti uangnya. Tolong rahasiakan ini di antara kita dulu.\n\nLinda\nDikirim dari iPhone saya",
+   "signs": [
+    {
+     "title": "Meminta kartu hadiah.",
+     "detail": "Direktur, atasan, atau teman asli tidak akan meminta Anda membeli kartu hadiah dan mengirim nomornya. Begitu seseorang punya nomornya, uangnya hilang."
+    },
+    {
+     "title": "Meminta kerahasiaan, dan Anda tidak bisa memeriksa.",
+     "detail": "\"I can't take calls\" (tidak bisa menerima telepon) dan \"keep this between us\" (rahasiakan di antara kita) mencegah Anda bertanya kepada Linda yang asli."
+    },
+    {
+     "title": "Alamatnya bukan milik pusat komunitas.",
+     "detail": "Email ini memakai nama Linda, tetapi berasal dari akun Gmail gratis yang bisa dibuat siapa saja, bukan email pusat komunitas."
+    }
+   ],
+   "tip": "Jangan membeli apa pun atau membalas. Telepon Linda atau pusat komunitas lewat nomor yang sudah Anda punya, dan tanyakan apakah ia benar mengirimnya.",
+   "nextSteps": [
+    {
+     "label": "Balas untuk bertanya apakah ini benar Linda",
+     "note": "Balasan Anda sampai ke pengirim email itu, dan ia akan menjawab ya."
+    },
+    {
+     "label": "Beli kartunya, karena untuk tujuan baik",
+     "note": "Begitu seseorang punya nomor kartunya, uangnya hilang."
+    },
+    {
+     "label": "Telepon pusat komunitas dan cari Linda",
+     "note": "Anda berbicara dengan Linda yang asli, lewat nomor yang sudah Anda punya."
+    }
+   ]
+  },
+  "email-tax-refund": {
+   "subject": "Anda berhak atas pengembalian pajak sebesar $812.40",
+   "message": "Setelah peninjauan tahunan terakhir atas catatan pajak Anda, kami menetapkan bahwa Anda berhak menerima pengembalian pajak sebesar $812.40.\n\nUntuk menerimanya, kirimkan nomor rekening dan nomor bank Anda lewat formulir aman di bawah ini dalam 3 hari. Permintaan yang terlambat akan dibatalkan.\n\nKlaim pengembalian Anda: irs-taxrefund-center.com/claim\n\nInternal Revenue Service",
+   "signs": [
+    {
+     "title": "Berpura-pura menjadi pemerintah.",
+     "detail": "IRS (kantor pajak Amerika Serikat) tidak mengirim email untuk meminta data bank Anda, dan situs aslinya adalah irs.gov."
+    },
+    {
+     "title": "Menawarkan uang untuk mendapatkan data bank Anda.",
+     "detail": "Pengembalian itu hanya umpan. Yang sebenarnya diincar penipu adalah nomor rekening Anda."
+    },
+    {
+     "title": "Tenggatnya singkat.",
+     "detail": "\"Within 3 days\" (dalam 3 hari) dan \"cancelled\" (dibatalkan) ada untuk mendesak Anda."
+    }
+   ],
+   "tip": "Jangan klik tautannya atau membalas. Periksa sendiri pengembalian pajak Anda di irs.gov, atau telepon IRS di 1-800-829-1040."
+  },
+  "email-order-shipped": {
+   "context": "Kemarin Anda memesan kacamata baca dari ShopNow.",
+   "subject": "Pesanan ShopNow Anda telah dikirim",
+   "message": "Halo,\n\nKabar baik! Pesanan Anda berupa 2 kacamata baca ($24.90) telah dikirim dan akan tiba hari Kamis.\n\nUntuk melacak atau mengubah pesanan, buka aplikasi ShopNow atau masuk di shopnow.com dan buka Pesanan Anda.\n\nTerima kasih telah berbelanja,\nShopNow",
+   "signs": [
+    {
+     "title": "Cocok dengan yang Anda lakukan.",
+     "detail": "Anda memang memesan kacamata baca kemarin."
+    },
+    {
+     "title": "Anda bisa memeriksa tanpa email itu.",
+     "detail": "Pesanan akan muncul di aplikasi ShopNow. Alamat pengirimnya juga tampak benar, tetapi alamat bisa dipalsukan, jadi itu bukan bukti."
+    },
+    {
+     "title": "Tidak mendesak atau meminta apa pun.",
+     "detail": "Tidak ada tenggat atau pembayaran. Email ini meminta Anda memakai aplikasi atau situs sendiri."
+    }
+   ],
+   "tip": "Jika ragu, jangan klik apa pun di email. Buka aplikasi ShopNow, atau ketik sendiri shopnow.com, lalu periksa Pesanan Anda."
+  },
+  "email-bank-statement": {
+   "subject": "Laporan rekening Anda sudah siap",
+   "message": "Laporan bulanan untuk kartu Anda yang berakhiran 8205 sudah siap dilihat.\n\nUntuk melihatnya, buka aplikasi Capital One atau masuk di capitalone.com.\n\nDemi keamanan Anda, kami tidak akan pernah meminta kata sandi, PIN, atau kode sekali pakai lewat email.\n\nCapital One",
+   "signs": [
+    {
+     "title": "Ini rutin.",
+     "detail": "Ini kabar yang Anda terima setiap bulan."
+    },
+    {
+     "title": "Mengarahkan ke aplikasi yang sudah Anda pakai.",
+     "detail": "Email ini tidak mendorong Anda ke tautan khusus. Anda bisa membuka aplikasi atau mengetik sendiri alamat situsnya."
+    },
+    {
+     "title": "Tidak meminta apa pun.",
+     "detail": "Tidak ada kata sandi, pembayaran, atau data pribadi."
+    }
+   ],
+   "tip": "Buka sendiri aplikasi Capital One, atau telepon nomor di belakang kartu Anda."
+  },
+  "email-community-newsletter": {
+   "context": "Anda mengikuti kelas di Eastside Community Center dan mendaftar untuk menerima emailnya.",
+   "subject": "Kelas Desember dan jam buka hari libur",
+   "message": "Halo para tetangga,\n\nInilah kegiatan bulan Desember:\n• Yoga kursi: Senin dan Rabu, pukul 10.00\n• Bantuan komputer: Kamis, pukul 13.00 (bawa ponsel atau tablet Anda)\n• Makan siang hari raya: Jumat, 18 Desember, tengah hari ($5 di pintu masuk)\n\nPusat komunitas tutup pada 24 dan 25 Desember.\n\nSampai jumpa,\nLinda Park, Direktur\n\nUntuk berhenti menerima email ini, balas UNSUBSCRIBE.",
+   "signs": [
+    {
+     "title": "Anda yang mendaftar.",
+     "detail": "Anda meminta pusat komunitas mengirim email."
+    },
+    {
+     "title": "Tidak meminta apa pun.",
+     "detail": "Tidak ada uang, kata sandi, atau tautan yang harus diklik."
+    },
+    {
+     "title": "Anda bisa menanyakannya ke pusat komunitas.",
+     "detail": "Alamatnya cocok dengan situs pusat komunitas, tetapi alamat bisa dipalsukan. Petugas di meja depan bisa memastikan isinya."
+    }
+   ],
+   "tip": "Jika ada yang mengejutkan di buletin, telepon pusat komunitas lewat nomor yang sudah Anda punya."
+  },
+  "email-patient-portal": {
+   "context": "Anda menjalani pemeriksaan dengan Dr. Patel minggu lalu dan memakai portal pasien kliniknya.",
+   "subject": "Anda punya pesan baru",
+   "message": "Anda punya pesan baru dari tim perawatan Anda di portal pasien.\n\nDemi privasi Anda, kami tidak menyertakan detail kesehatan di email. Untuk membacanya, masuk ke portal pasien seperti biasa.\n\nMohon tidak membalas email ini.\nKlinik Dr. Patel",
+   "signs": [
+    {
+     "title": "Cocok dengan hal yang nyata.",
+     "detail": "Anda menemui Dr. Patel minggu lalu, jadi pesan dari klinik masuk akal."
+    },
+    {
+     "title": "Menjaga kerahasiaan detailnya.",
+     "detail": "Klinik asli tidak menaruh informasi kesehatan di email."
+    },
+    {
+     "title": "Meminta Anda masuk sendiri.",
+     "detail": "Email ini meminta Anda memakai portal seperti biasa, bukan tautan atau formulir baru."
+    }
+   ],
+   "tip": "Masuk ke portal seperti biasa, atau telepon klinik lewat nomor di kartu janji temu Anda.",
+   "nextSteps": [
+    {
+     "label": "Abaikan, siapa tahu ini penipuan",
+     "note": "Pesannya mungkin tentang kesehatan Anda. Masuk seperti biasa membuat Anda bisa memeriksanya dengan aman."
+    },
+    {
+     "label": "Masuk ke portal seperti biasa",
+     "note": "Jika memang ada pesan, Anda akan melihatnya di sana. Anda tidak memerlukan apa pun dari email itu."
+    },
+    {
+     "label": "Balas dan tanyakan isi pesannya",
+     "note": "Email ini meminta agar tidak dibalas, dan email bukan tempat yang pribadi untuk detail kesehatan."
+    }
+   ]
+  },
+  "call-grandchild-accident": {
+   "message": "Penelepon: Nenek? Ini aku. Maafkan aku. Aku kecelakaan mobil dan polisi mengambil ponselku. Tolong jangan bilang Ibu dan Ayah. Mereka pasti marah sekali.\n\nSuara kedua: Halo, Bu. Saya pengacara yang membantu cucu Ibu. Ia butuh $2,000 untuk uang jaminan malam ini. Kurir akan datang ke rumah Ibu dalam satu jam untuk mengambil uang tunai. Tolong jangan bicarakan ini dengan siapa pun. Itu bisa merugikan kasusnya.",
+   "signs": [
+    {
+     "title": "Ini keadaan darurat.",
+     "detail": "Panik membuat sulit berpikir, dan itulah yang diinginkan penelepon."
+    },
+    {
+     "title": "Meminta kerahasiaan dan uang tunai.",
+     "detail": "\"Don't tell Mom\" (jangan bilang Ibu) dan kurir yang mengambil uang tunai adalah tanda peringatan besar. Pengacara dan pengadilan asli tidak mengirim orang ke rumah Anda untuk mengambil uang."
+    },
+    {
+     "title": "Suaranya bisa dipalsukan.",
+     "detail": "Penipu bisa meniru suara dengan AI dari video pendek di internet, jadi suara yang mirip keluarga bukan bukti."
+    }
+   ],
+   "tip": "Tutup teleponnya. Hubungi cucu Anda, atau orang tuanya, lewat nomor yang sudah Anda punya. Banyak keluarga menyepakati kata sandi rahasia untuk ditanyakan saat darurat."
+  },
+  "call-bank-code": {
+   "context": "Anda punya kartu debit Chase.",
+   "message": "Penelepon: Hai, ini Mark dari bagian antipenipuan Chase. Kami baru saja menghentikan pembelian $950 di toko elektronik dengan kartu debit Anda. Apakah Anda melakukan pembelian itu?\n\nAnda: Tidak.\n\nPenelepon: Baik, saya akan memblokirnya untuk Anda. Untuk memastikan Anda pemilik rekening, saya baru saja mengirim kode ke ponsel Anda. Tolong bacakan kode itu.",
+   "signs": [
+    {
+     "title": "Nama penelepon bisa dipalsukan.",
+     "detail": "Melihat \"Chase\" di layar tidak membuktikan bahwa bank yang menelepon."
+    },
+    {
+     "title": "Meminta kode Anda.",
+     "detail": "Chase tidak akan pernah meminta kode sekali pakai. Penipu memakainya untuk masuk ke rekening Anda."
+    },
+    {
+     "title": "Menakuti Anda lebih dulu.",
+     "detail": "Tagihan palsu yang besar membuat Anda cemas, sehingga membacakan kode terasa seperti membantu."
+    },
+    {
+     "title": "Menjadi nasabah tidak membuatnya asli.",
+     "detail": "Penipu menelepon orang secara acak dengan memakai nama bank. Bank asli tidak akan meminta Anda membacakan kode."
+    }
+   ],
+   "tip": "Tutup teleponnya, sekalipun penelepon terdengar meyakinkan. Telepon nomor di belakang kartu Anda dan tanyakan apakah ada masalah.",
+   "nextSteps": [
+    {
+     "label": "Bacakan kodenya kepada penelepon",
+     "note": "Kode itu membuat penipu bisa masuk ke rekening Anda."
+    },
+    {
+     "label": "Minta nomor untuk menelepon balik",
+     "note": "Nomor yang mereka berikan akan tersambung lagi ke penipu."
+    },
+    {
+     "label": "Tutup telepon dan hubungi nomor di kartu Anda",
+     "note": "Anda tersambung ke bank asli, dan penipu tidak mendapat apa-apa."
+    }
+   ]
+  },
+  "call-tech-support": {
+   "context": "Anda punya komputer di rumah, dan belakangan ini lambat.",
+   "message": "Penelepon: Halo, ini David dari bagian keamanan komputer. Sistem kami menunjukkan komputer Anda terkena virus berbahaya, dan peretas bisa melihat informasi bank Anda. Silakan ke komputer Anda, dan saya akan membantu memasang program gratis untuk memperbaikinya.",
+   "signs": [
+    {
+     "title": "Anda tidak meminta bantuan.",
+     "detail": "Perusahaan teknologi asli tidak menelepon Anda soal virus di komputer."
+    },
+    {
+     "title": "Menakuti Anda.",
+     "detail": "\"Hackers can see your bank information\" (peretas bisa melihat informasi bank Anda) dibuat untuk menakuti Anda agar menurut."
+    },
+    {
+     "title": "Ingin masuk ke komputer Anda.",
+     "detail": "\"Program gratis\" itu membuat penipu bisa mengendalikan komputer dan melihat rekening Anda."
+    }
+   ],
+   "tip": "Tutup teleponnya. Jangan pernah membiarkan penelepon tersambung ke komputer Anda. Jika khawatir soal virus, minta anggota keluarga atau toko yang Anda percaya untuk memeriksanya."
+  },
+  "call-social-security": {
+   "context": "Anda menerima tunjangan Social Security.",
+   "message": "Suara rekaman: Ini pesan mendesak dari Social Security Administration. Nomor Social Security Anda telah ditangguhkan karena aktivitas mencurigakan, dan surat perintah penangkapan telah dikeluarkan untuk Anda. Untuk berbicara dengan petugas dan menyelesaikannya hari ini, tekan 1 sekarang.",
+   "signs": [
+    {
+     "title": "Mengancam Anda.",
+     "detail": "Penangkapan dan nomor yang \"ditangguhkan\" sengaja dibuat menakutkan. Nomor Social Security tidak pernah ditangguhkan."
+    },
+    {
+     "title": "Nama di layar bisa dipalsukan.",
+     "detail": "Tertulis Social Security, tetapi nama penelepon tidak membuktikan apa pun. Social Security tidak akan menelepon untuk mengancam menangkap Anda atau menuntut uang."
+    },
+    {
+     "title": "Ingin Anda menekan 1.",
+     "detail": "Menekan 1 menghubungkan Anda ke penipu, yang akan meminta nomor Anda atau uang."
+    }
+   ],
+   "tip": "Tutup telepon tanpa menekan apa pun. Jika khawatir, telepon sendiri Social Security di 1-800-772-1213."
+  },
+  "call-pharmacy-ready": {
+   "context": "Anda mengambil obat resep di Walgreens.",
+   "message": "Suara rekaman: Halo, ini Walgreens Pharmacy dengan pesan untuk Anda. Obat resep Anda siap diambil di toko Main Street Anda. Loket apotek buka sampai pukul 21.00 pada hari kerja dan sampai pukul 18.00 pada akhir pekan. Jika ada pertanyaan, tanyakan kepada apoteker saat Anda datang. Anda tidak perlu melakukan apa pun. Terima kasih telah memilih Walgreens.",
+   "signs": [
+    {
+     "title": "Cocok dengan yang Anda tunggu.",
+     "detail": "Anda tahu kapan ada obat resep yang menunggu."
+    },
+    {
+     "title": "Tidak meminta apa pun.",
+     "detail": "Tidak ada pembayaran, informasi pribadi, atau tombol yang harus ditekan."
+    },
+    {
+     "title": "Tidak ada tekanan.",
+     "detail": "Dikatakan Anda tidak perlu melakukan apa pun. Anda bisa mengambilnya kapan saja."
+    }
+   ],
+   "tip": "Jika ragu, telepon apotek lewat nomor di botol obat Anda."
+  },
+  "call-doctor-confirm": {
+   "context": "Anda punya janji temu dengan Dr. Patel hari Selasa pukul 10.00.",
+   "message": "Penelepon: Hai, ini Maria dari klinik Dr. Patel. Saya menelepon untuk mengonfirmasi janji temu Anda Selasa ini pukul 10.00. Mohon bawa daftar obat yang Anda minum, dan datanglah sekitar sepuluh menit lebih awal. Jika perlu mengubah jadwal, telepon kami di nomor pada kartu janji temu Anda. Sampai jumpa hari Selasa!",
+   "signs": [
+    {
+     "title": "Cocok dengan hal yang nyata.",
+     "detail": "Anda memang punya janji temu hari Selasa pukul 10.00."
+    },
+    {
+     "title": "Tidak meminta informasi.",
+     "detail": "Tidak ada tanggal lahir, nomor asuransi, atau pembayaran."
+    },
+    {
+     "title": "Mengarahkan ke nomor yang sudah Anda punya.",
+     "detail": "Anda diminta memakai nomor di kartu janji temu, bukan nomor baru."
+    }
+   ],
+   "tip": "Jika ragu, telepon klinik lewat nomor di kartu janji temu Anda.",
+   "nextSteps": [
+    {
+     "label": "Ucapkan terima kasih dan rencanakan untuk datang",
+     "note": "Panggilan ini cocok dengan janji temu Anda dan tidak meminta apa pun, jadi tidak ada lagi yang perlu dilakukan."
+    },
+    {
+     "label": "Berikan tanggal lahir dan nomor asuransi Anda",
+     "note": "Ia tidak memintanya. Jangan berikan data pribadi kepada orang yang menelepon Anda."
+    },
+    {
+     "label": "Tutup telepon dan tidak datang",
+     "note": "Anda memang membuat janji ini. Jika ragu, telepon nomor di kartu janji temu Anda."
+    }
+   ]
+  },
+  "call-bank-alert": {
+   "context": "Anda baru saja berbelanja di Corner Market dengan kartu debit Chase.",
+   "message": "Suara rekaman: Ini Chase, dengan pesan tentang kartu debit Anda yang berakhiran 4417. Kami punya pertanyaan tentang pembelian $54.20 di Corner Market hari ini. Kami tidak akan meminta apa pun dalam panggilan ini. Untuk menjawab, tutup telepon dan hubungi nomor di belakang kartu Anda, atau buka aplikasi Chase. Terima kasih. Sampai jumpa.",
+   "signs": [
+    {
+     "title": "Cocok dengan yang baru Anda lakukan.",
+     "detail": "Anda memang berbelanja di Corner Market."
+    },
+    {
+     "title": "Tidak meminta apa pun di telepon.",
+     "detail": "Tidak ada kode, kata sandi, atau tombol yang harus ditekan."
+    },
+    {
+     "title": "Mengarahkan ke nomor yang sudah Anda punya.",
+     "detail": "Nama Chase di layar bisa dipalsukan. Nomor di belakang kartu Anda tidak bisa diubah oleh penelepon."
+    }
+   ],
+   "tip": "Tutup telepon dan hubungi nomor di belakang kartu Anda. Itu langkah yang tepat, baik panggilannya asli maupun palsu.",
+   "nextSteps": [
+    {
+     "label": "Lupakan saja, siapa tahu ini penipuan",
+     "note": "Yang ini memang punya pertanyaan tentang kartu Anda. Jika sebuah pesan mungkin penting, periksa sendiri."
+    },
+    {
+     "label": "Telepon nomor di kartu Anda",
+     "note": "Anda tersambung ke bank asli, baik panggilannya asli maupun palsu."
+    },
+    {
+     "label": "Telepon balik nomor yang menelepon Anda",
+     "note": "Kali ini memang bank. Nomor palsu akan tampak sama, jadi pakai nomor di kartu Anda."
+    }
+   ]
+  },
+  "call-daughter-store": {
+   "message": "Penelepon: Hai Bu, ini Maya. Aku sedang di supermarket. Ibu masih butuh susu dan telur? Bisa kuantar sekalian pulang. Telepon aku kalau sempat ya.",
+   "signs": [
+    {
+     "title": "Tidak meminta hal berisiko.",
+     "detail": "Tidak ada keadaan darurat, pembayaran, atau rahasia. Itu lebih penting daripada nama di layar atau suaranya, karena keduanya bisa dipalsukan."
+    },
+    {
+     "title": "Ini urusan sehari-hari.",
+     "detail": "Menawarkan belanjaan adalah hal yang wajar baginya."
+    },
+    {
+     "title": "Anda bisa meneleponnya kembali.",
+     "detail": "Menelepon Maya di nomor yang tersimpan akan tersambung ke Maya yang asli."
+    }
+   ],
+   "tip": "Jika panggilan dari anggota keluarga terasa janggal, tutup telepon dan hubungi mereka kembali di nomor yang tersimpan."
+  }
+ }
+}

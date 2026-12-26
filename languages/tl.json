@@ -1,0 +1,1180 @@
+{
+ "words": {
+  "langName": "Tagalog",
+  "textSize": "Laki ng letra",
+  "darkMode": "Madilim na mode",
+  "language": "Wika",
+  "homeTitle": "Magsanay kumilala ng scam sa ligtas na lugar",
+  "homeLead": "Gawa-gawa lang ang mga mensahe at tawag na ito, kaya walang mapipindot dito na makasasama sa inyo. Magpasya kung ligtas o kahina-hinala ang bawat isa, at alamin kung ano ang dapat bantayan.",
+  "englishNote": "Nasa Ingles ang mga mensahe, email, at tawag sa pagsasanay, dahil sa Estados Unidos, karaniwang nasa Ingles ang mga scam. Mabuting masanay sa itsura at tunog ng mga ito sa Ingles. Sa ngayon, magagamit ninyo ang button na \"Isalin\" para maintindihan ang mga ito. Kung nahihirapan kayong magbasa ng Ingles, gamitin ang tampok na pagsasalin ng inyong telepono o computer, o isang app o website sa pagsasalin, para maintindihan ang mga totoong mensaheng natatanggap ninyo. Kopyahin lang ang teksto: huwag pindutin ang anumang link sa mensahe.",
+  "start": "Simulan ang pagsasanay",
+  "howSummary": "Paano ito gumagana?",
+  "how1": "Magbasa ng text o email, o makinig sa tawag, gaya ng sa totoong buhay.",
+  "how2": "Piliin ang {safe} o {suspicious}.",
+  "how3": "Tingnan kung ano ang nagbubunyag dito, at ano ang gagawin kung makatanggap kayo ng katulad nito.",
+  "howNote": "Walang limitasyon sa oras, at hindi sine-save o ibinabahagi ang anumang pinili ninyo.",
+  "safeOrSuspicious": "Ligtas o kahina-hinala?",
+  "home": "Home",
+  "messageCount": "Mensahe {i} sa {n}",
+  "chipText": "Text message",
+  "practiceNote": "Nasa Ingles ang mensahe, gaya ng pagdating nito sa inyong telepono.",
+  "question": "Ligtas ba o kahina-hinala ang mensaheng ito?",
+  "looksSafe": "Mukhang ligtas",
+  "seemsSuspicious": "Mukhang kahina-hinala",
+  "noTimer": "Huwag magmadali. Walang limitasyon sa oras.",
+  "from": "Mula kay:",
+  "scamRightTitle": "Magaling. Scam ito.",
+  "scamRightNote": "",
+  "scamWrongTitle": "Mag-ingat. Scam ito.",
+  "scamWrongNote": "Maaaring magmukhang totoo ang ganitong scam. Ito ang nagbubunyag dito.",
+  "safeRightTitle": "Tama. Ligtas ito.",
+  "safeRightNote": "",
+  "safeWrongTitle": "Hindi eksakto. Ligtas ito.",
+  "safeWrongNote": "Magandang ugali ang pag-iingat. Ganito ninyo malalaman na totoo ang mensaheng ito.",
+  "youChose": "Pinili ninyo: {choice}",
+  "warningSigns": "Mga babala",
+  "howYouCanTell": "Paano ninyo malalaman",
+  "whatToDo": "Ano ang gagawin",
+  "stillNotSure": "Hindi pa rin sigurado?",
+  "next": "Susunod",
+  "seeResults": "Tingnan ang resulta ko",
+  "doneTitle": "Magaling. Natapos na ninyo ang pagsasanay.",
+  "scoreTotal": "Tama ang sagot ninyo sa {right} sa {total}",
+  "scamsCaught": "Mga scam na nahuli ninyo:",
+  "safeRecognized": "Mga ligtas na mensaheng nakilala ninyo:",
+  "ofN": "{a} sa {b}",
+  "rememberTitle": "Isang bagay na dapat tandaan",
+  "rememberText": "Kung minamadali kayo ng mensahe o tawag, pinapapindot kayo ng link, o hinihingan ng pera o code, huminto muna. Kayo mismo ang tumawag sa kumpanya gamit ang numero o website na pinagkakatiwalaan na ninyo.",
+  "backHome": "Bumalik sa home",
+  "loadError": "Hindi na-load ang pagsasanay. Tingnan ang koneksyon ninyo sa internet, saka i-refresh ang page.",
+  "langLoadError": "Hindi na-load ang wikang iyon. Tingnan ang koneksyon ninyo sa internet, saka piliin itong muli.",
+  "translateMessage": "Isalin ang mensaheng ito",
+  "hideTranslation": "Itago ang salin",
+  "translationLabel": "Salin sa Tagalog",
+  "translationNote": "Tandaan: nasa Ingles darating ang totoong mensahe, email, o tawag. Kung nahihirapan kayong intindihin ito, gamitin ang tampok na pagsasalin ng inyong telepono, o isang app o website sa pagsasalin. Kopyahin lang ang teksto at huwag pumindot ng anumang link.",
+  "whyTitle": "Bakit dapat magsanay?",
+  "why1": "Nagpapadala ang mga scammer ng text at email at tumatawag habang nagpapanggap na bangko, kumpanya ng delivery, gobyerno, o maging kapamilya. Gusto nilang malinlang kayo para magpadala ng pera o personal na impormasyon.",
+  "why2": "Napakakaraniwan ng mga ito. Noong 2024, email ang pinakakaraniwang paraan ng unang pakikipag-ugnayan ng mga scammer sa mga tao sa Estados Unidos, kasunod ang mga tawag at text. Sa mga scam na nagsimula sa text pa lang, 470 milyong dolyar ang nawala sa mga tao.",
+  "why3": "Kapag nagsanay kayo rito gamit ang mga gawa-gawang halimbawa, matututo kayong pumansin ng mga babala at ligtas na magsuri ng mensahe o tawag bago pa dumating ang totoo.",
+  "whySource": "Pinagmulan: Federal Trade Commission (FTC, ahensya ng Estados Unidos na nangangalaga sa mga mamimili), 2025.",
+  "lessonTitle": "Bago kayo magsimula: 4 na babala",
+  "lessonLead": "Karaniwang may kahit isa sa mga babalang ito ang mga scam na text, email, at tawag. Hanapin ang mga ito sa bawat pagkakataon.",
+  "sign1Title": "Minamadali o tinatakot kayo nito.",
+  "sign1Text": "\"Kumilos sa loob ng 24 na oras,\" \"Naka-lock ang account ninyo,\" o \"May problema ako.\" Gusto ng mga scammer na kumilos kayo bago kayo makapag-isip.",
+  "sign2Title": "Gusto nitong pumindot kayo ng link o tumawag sa isang numero.",
+  "sign2Text": "Karaniwang sinasabi ng mga totoong kumpanya na gamitin ang app nila o ang numerong nasa inyo na. Babala ang link o numero sa hindi inaasahang text o email.",
+  "sign3Title": "Hindi kayo nag-sign up para rito.",
+  "sign3Text": "Hiniling ba ninyong makipag-ugnayan ang kumpanyang ito? Halimbawa, nagte-text lang ang koreo ng Estados Unidos (U.S. Postal Service) tungkol sa package kung nag-sign up kayo para sa mga update gamit ang tracking number. Hindi nagiging totoo ang text tungkol sa delivery dahil lang namimili kayo online.",
+  "sign4Title": "Humihingi ito ng gift card, crypto, padala, code, o paglilihim.",
+  "sign4Text": "Pinagbabayad kayo ng mga scammer gamit ang gift card, cryptocurrency, wire transfer, o payment app gaya ng Zelle, dahil mahirap nang mabawi ang perang iyon. Hindi ito hinihingi ng mga totoong kumpanya at opisina ng gobyerno. Hindi hihingin ng bangko ninyo ang password o code ninyo sa text, email, o telepono.",
+  "checkTitle": "Ang ligtas na paraan ng pagsusuri",
+  "checkText": "Huwag pindutin ang link, huwag sumagot, at huwag ituloy ang tawag. Ibaba ang telepono o isara ang mensahe, saka kayo mismo ang makipag-ugnayan sa kumpanya o tao gamit ang app, website, o numerong pinagkakatiwalaan na ninyo. Maaaring pekein ang pangalan ng tumatawag at ng nag-email.",
+  "realTitle": "May mga totoong mensahe rin",
+  "realText": "Madalas na totoo ang mga paalala sa appointment, abiso ng botika, at bank statement, sa text man, email, o telepono. Karaniwang hindi sila nagmamadali, hindi humihingi ng anumang mapanganib, at itinuturo nila kayo sa numero o app na nasa inyo na. May kasama ring tala na \"Sitwasyon\" ang ilang mensahe. Basahin muna ito: sinasabi nito ang alam na ninyo, gaya ng ginawa ninyong appointment o ang bangkong ginagamit ninyo. Maaari ring tumugma ang scam sa sitwasyon ninyo, kaya laging suriin kung ano ang ipinapagawa ng mensahe.",
+  "lessonStart": "Handa na ako. Simulan ang pagsasanay.",
+  "reviewSigns": "Balikan ang 4 na babala",
+  "learnTitle": "Matuto pa at humingi ng tulong",
+  "learnForward": "I-forward ang mga scam na text sa 7726 (SPAM ang nabubuong salita). Libre ito at nakatutulong sa kumpanya ng telepono ninyo na harangan ang mga katulad na mensahe.",
+  "learnReport": "I-report ang scam sa FTC sa ReportFraud.ftc.gov (nasa Ingles)",
+  "learnGuide": "Basahin ang gabay ng FTC sa pagkilala ng scam na text (nasa Ingles)",
+  "learnHelpline": "Makipag-usap sa tao: AARP Fraud Watch Network Helpline, 877-908-3360. Libre ito para sa lahat, Lunes hanggang Biyernes, 8 a.m. hanggang 8 p.m. oras sa silangang Estados Unidos, at may tulong sa pagsasalin.",
+  "learnCall": "Tawagan ang 877-908-3360",
+  "roundMessageCount": "Round {r}, mensahe {i} sa {n}",
+  "contextLabel": "Sitwasyon:",
+  "doneTitleRound": "Magaling. Natapos na ninyo ang round {r}.",
+  "retryNew": "Subukan muli gamit ang {n} bagong mensahe",
+  "retryMix": "Magsanay muli gamit ang bagong halo",
+  "chooseTitle": "Ano ang gusto ninyong sanayin?",
+  "typeTexts": "Mga text message",
+  "typeEmails": "Mga email",
+  "typeCalls": "Mga tawag sa telepono",
+  "typeMix": "Halo ng tatlo",
+  "countTexts": "{n} text",
+  "countEmails": "{n} email",
+  "countCalls": "{n} tawag",
+  "countMix": "{n} text, email, at tawag",
+  "homeTime": "Mga 10 hanggang 15 minuto ang bawat isa.",
+  "brandNote": "Ginamit lang ang pangalan ng mga totoong kumpanya gaya ng Chase, Capital One, CVS, at Walgreens para ipakita ang maaaring itsura ng totoo at pekeng mensahe. Walang kaugnayan ang app na ito sa mga kumpanyang iyon, at gawa-gawa ang mga mensahe at tawag sa pagsasanay.",
+  "chipEmail": "Email",
+  "chipCall": "Tawag sa telepono",
+  "questionEmail": "Ligtas ba o kahina-hinala ang email na ito?",
+  "questionCall": "Ligtas ba o kahina-hinala ang tawag na ito?",
+  "emailCount": "Email {i} sa {n}",
+  "callCount": "Tawag {i} sa {n}",
+  "mixCount": "Pagsasanay {i} sa {n}",
+  "practiceNoteEmail": "Nasa Ingles ang email, gaya ng pagdating nito sa inyo.",
+  "practiceNoteCall": "Nasa Ingles ang tawag, gaya ng maririnig ninyo.",
+  "incomingCall": "May tumatawag",
+  "whatCallerSays": "Ang naririnig ninyo:",
+  "listen": "Pakinggan ang tawag",
+  "stopListening": "Ihinto",
+  "listenNote": "Binabasa nang malakas sa Ingles ng boses ng inyong device ang tawag.",
+  "translateCall": "Isalin ang tawag na ito",
+  "retryMixTexts": "Magsanay muli gamit ang halo-halong mensahe",
+  "retrySame": "Sanayin muli ang mga ito sa bagong ayos",
+  "subjectLabel": "Paksa:",
+  "contextRecall": "Alalahanin ang sitwasyon:",
+  "tabsLabel": "Mga bahagi",
+  "tabPractice": "Magsanay",
+  "tabLearn": "Matuto",
+  "homeLearnLink": "Bago rito? Basahin muna ang tungkol sa mga karaniwang scam",
+  "learnPageTitle": "Matuto tungkol sa mga scam",
+  "learnPageLead": "Basahin ito sa sarili ninyong bilis. Hindi ito pagsusulit. Kapag handa na kayo, subukan ang natutunan ninyo sa mga gawa-gawang mensahe sa Magsanay.",
+  "learnListen": "Basahin nang malakas ang bahaging ito",
+  "learnStop": "Ihinto ang pagbasa",
+  "learnTypesTitle": "Mga karaniwang scam na dapat malaman",
+  "learnTypesLead": "Nagpapanggap ang mga scammer na taong pinagkakatiwalaan ninyo. Ito ang ilan sa mga pinakakaraniwang panlilinlang, sa text, email, o telepono.",
+  "type1Title": "Mga babala tungkol sa bangko at account",
+  "type1Text": "Sinasabi ng mensahe na naka-lock ang account ninyo o may kakaibang singil, saka kayo pinapapindot ng link, pinatatawag sa numero, o hinihingan ng code. Hindi hihingin ng bangko ninyo ang password o code sa ganitong paraan.",
+  "type2Title": "Mga pekeng problema sa delivery",
+  "type2Text": "Sinasabi ng text na hindi maihatid ang package at hinihingan kayo ng maliit na bayad o pinapabago ang address sa pamamagitan ng link. Gumagana ito dahil marami sa atin ang namimili online.",
+  "type3Title": "Medicare at health insurance",
+  "type3Text": "May nag-aalok ng bagong Medicare card, libreng gamit na medikal, o refund, saka hinihingi ang Medicare o Social Security number ninyo. Hindi basta tatawag ang Medicare para hingin ang personal ninyong impormasyon.",
+  "type4Title": "Tech support",
+  "type4Text": "Sinasabi ng pop-up, email, o tawag na may virus ang computer ninyo at nagbibigay ng numerong tatawagan. Gusto nilang makapasok sa computer ninyo o maningil para sa pekeng pag-aayos. Hindi ganito makipag-ugnayan ang mga totoong kumpanya ng teknolohiya.",
+  "type5Title": "Mga tawag tungkol sa emergency ng pamilya",
+  "type5Text": "Sinasabi ng tumatawag na may problema ang apo o ibang kamag-anak at kailangan ng pera ngayon, at ipinalilihim ito sa inyo. Kahit boses ay maaaring gayahin gamit ang AI. Ibaba ang telepono at tawagan ang kapamilya ninyo sa numerong alam ninyo.",
+  "type6Title": "Mga pekeng bill at invoice",
+  "type6Text": "Sinasabi ng email na siningil kayo para sa order o subscription na hindi ninyo kilala, at nagbibigay ng numero para magkansela. Sa scammer napupunta ang numero, at hihingin niya ang detalye ng card ninyo o access sa computer ninyo.",
+  "learnSignsTitle": "4 na babalang dapat hanapin",
+  "learnSignsLead": "Karamihan sa mga scam ay may kahit isa sa mga babalang ito. Habang dumarami ang napapansin ninyo, lalo kayong dapat mag-ingat.",
+  "learnCheckTitle": "Paano suriin kung totoo ang mensahe",
+  "learnCheckLead": "Hindi ninyo kailangang manghula. Suriin ito sa sarili ninyong paraan, nang hindi gumagamit ng anuman mula sa mensahe.",
+  "check1": "Huminto. Huwag pumindot ng link, sumagot, o tumawag sa numero mula sa mensahe.",
+  "check2": "Kayo mismo ang humanap ng contact: ang numero sa likod ng card ninyo, bill o statement, o opisyal na app o website ng kumpanya.",
+  "check3": "Tumawag o mag-sign in sa ganoong paraan at itanong kung totoo ang mensahe.",
+  "check4": "Para sa emergency ng pamilya, tawagan mismo ang tao, o tumawag sa ibang kapamilya.",
+  "learnRealNote": "Maraming mensahe ang totoo, gaya ng mga paalala sa appointment, abiso ng botika, at update sa delivery na hiniling ninyo. Sa ganitong pagsusuri, mapagkakatiwalaan din ninyo ang mga totoo.",
+  "learnOopsTitle": "Kung nakapindot, nakasagot, o nakapagbayad na kayo",
+  "learnOopsLead": "Huwag kayong mahiya. Araw-araw, nalilinlang ng mga scam pati ang maiingat na tao. Ang mabilis na pagkilos ang pinakamagandang pagkakataon para mapigilan ang pinsala.",
+  "oops1Title": "Nagbayad gamit ang credit o debit card?",
+  "oops1Text": "Tawagan agad ang bangko o kumpanya ng card ninyo sa numero sa likod ng card, at hilinging ihinto o ibalik ang singil.",
+  "oops2Title": "Nagbayad gamit ang gift card?",
+  "oops2Text": "Tawagan ang kumpanya ng gift card sa numero sa card at hilinging ibalik ang pera. Itago ang card at resibo.",
+  "oops3Title": "Nagpadala ng pera sa wire o payment app?",
+  "oops3Text": "Makipag-ugnayan agad sa kumpanya (halimbawa, Western Union, MoneyGram, o ang bangko ninyo para sa Zelle) at hilinging bawiin ito.",
+  "oops4Title": "Nagbigay ng password?",
+  "oops4Text": "Palitan ito, at palitan din saanman ninyo ginagamit ang parehong password. I-on ang two-step verification kung kaya ninyo.",
+  "oops5Title": "Naibigay ang Social Security number ninyo?",
+  "oops5Text": "Pumunta sa IdentityTheft.gov para sa plano ng pagbawi, hakbang-hakbang (nasa Ingles).",
+  "oops5Link": "Buksan ang IdentityTheft.gov",
+  "oops6Title": "May pinapasok sa computer ninyo?",
+  "oops6Text": "I-update ang security software ninyo, magpatakbo ng scan, at palitan ang mga password ninyo.",
+  "oops7Title": "Sabihin sa taong pinagkakatiwalaan ninyo.",
+  "oops7Text": "Nakagagaan ang pagkukuwento, at hindi ninyo kailangang ayusin ito nang mag-isa.",
+  "learnOopsGuide": "Basahin ang gabay ng FTC: ano ang gagawin kung na-scam kayo (nasa Ingles)",
+  "learnHelpTitle": "Mag-report at humingi ng tulong",
+  "learnReadyTitle": "Handa nang magsanay?",
+  "learnReadyText": "Subukan ang natutunan ninyo sa mga gawa-gawang text, email, at tawag. Walang mapipindot dito na makasasama sa inyo.",
+  "learnReadyBtn": "Pumunta sa Magsanay",
+  "learnSources": "Mga pinagmulan: Federal Trade Commission (FTC), Medicare.gov, at AARP.",
+  "type7Title": "Mga alok na investment at crypto",
+  "type7Text": "May nakilala kayo online o sa text na nangangako ng malaki at siguradong kita, madalas sa cryptocurrency, at nagpapakita ng website na parang lumalago ang pera ninyo. Kapag gusto na ninyong kunin ito, may mga bayarin o dahilan. Hindi kailanman ginagarantiya ng totoong investment ang kita. Makipag-usap sa taong pinagkakatiwalaan ninyo bago mag-invest.",
+  "type8Title": "Mga romance scam",
+  "type8Text": "May nakilala kayo online, madalas sa social media o dating site, na nakikipaglapit sa inyo nang ilang linggo pero hindi kailanman nakikipagkita. Pagkatapos ay kailangan niya ng pera para sa emergency, biyahe, o investment. Huwag kailanman magpadala ng pera sa taong hindi pa ninyo nakikita nang personal.",
+  "langNote": "Hindi pa nasusuri ng taong bihasa sa Tagalog ang saling ito. Kung may hindi malinaw, sundin ang tekstong Ingles.",
+  "nextStepTitle": "Ano ang susunod ninyong gagawin?",
+  "stepGoodTitle": "Tama ang susunod ninyong hakbang.",
+  "stepWeakTitle": "May mas mabuting hakbang.",
+  "stepRiskyTitle": "Hindi ligtas ang susunod ninyong hakbang.",
+  "doInstead": "Ito ang gawin sa halip:",
+  "goodSteps": "Mga mabuting hakbang:",
+  "stepsReviewTitle": "Mga hakbang na dapat tandaan"
+ },
+ "items": {
+  "delivery-hold": {
+   "context": "Ilang araw na ang nakalipas, umorder kayo ng regalo online at hinihintay ninyo ito.",
+   "message": "PostTrack Delivery: Naka-hold ang package ninyo dahil kulang ang address. I-update ito sa loob ng 24 na oras o ibabalik ito: posttrack-redeliver.info",
+   "signs": [
+    {
+     "title": "Minamadali kayo nito.",
+     "detail": "Ang \"Within 24 hours or it will be returned\" (sa loob ng 24 na oras o ibabalik ito) ay para kumilos kayo bago mag-isip."
+    },
+    {
+     "title": "Kakaiba ang link.",
+     "detail": "Hindi iyon ang totoong website ng kumpanya ng delivery."
+    },
+    {
+     "title": "Hindi kayo nag-sign up para rito.",
+     "detail": "Nagte-text lang ang mga kumpanya ng delivery tungkol sa problema kung nag-sign up kayo para sa mga update. Hindi nagiging totoo ang text dahil lang may hinihintay kayong package."
+    },
+    {
+     "title": "Hindi ito totoo dahil lang may hinihintay kayo.",
+     "detail": "Nagpapadala ang mga scammer ng pekeng text ng delivery sa napakaraming tao, dahil alam nilang marami ang may hinihintay. Tingnan ang tracking number sa app ng tindahan o ng kumpanya ng delivery."
+    }
+   ],
+   "tip": "Huwag pindutin ang link. Buksan ang app ng kumpanya ng delivery, o kayo mismo ang mag-type ng address ng website nito, at ilagay doon ang tracking number ninyo.",
+   "nextSteps": [
+    {
+     "label": "Pindutin ang link at ayusin ang address",
+     "note": "Hihingin ng page ang numero ng card ninyo."
+    },
+    {
+     "label": "Tingnan ang order sa app ng tindahan",
+     "note": "Alam ng tindahan kung nasaan talaga ang package ninyo."
+    },
+    {
+     "label": "Sumagot at itanong kung ano ang problema",
+     "note": "Sa pagsagot, malalaman ng scammer na gumagana ang numero ninyo."
+    }
+   ]
+  },
+  "doctor-reminder": {
+   "message": "Paalala: May appointment kayo kay Dr. Patel sa Huwebes, Nob 5, 10:30 AM. Sumagot ng C para kumpirmahin, o tawagan ang klinika sa numerong nasa appointment card ninyo.",
+   "signs": [
+    {
+     "title": "Inaasahan ninyo ito.",
+     "detail": "Tungkol ito sa appointment na ginawa ninyo."
+    },
+    {
+     "title": "Wala itong hinihinging mapanganib.",
+     "detail": "Walang pera, password, o personal na detalye."
+    },
+    {
+     "title": "Wala kayong kailangang pindutin.",
+     "detail": "Itinuturo kayo nito sa numerong nasa inyo na. Kahit may link ang totoong paalala, maaari kayong tumawag mismo sa klinika."
+    },
+    {
+     "title": "Maaaring normal ang ordinaryong numero.",
+     "detail": "Maraming klinika ang nagte-text mula sa ordinaryong numero. Ang mahalaga, tugma ito sa appointment ninyo at walang hinihinging mapanganib."
+    }
+   ],
+   "tip": "Tawagan ang klinika sa numerong nasa appointment card ninyo, hindi sa numero mula sa mensahe."
+  },
+  "toll-unpaid": {
+   "message": "MetroPass Tolls: May hindi pa kayo nababayarang toll na $6.99. Magbayad bago ang Nob 6 para iwas sa $50 na multa at pagpigil sa lisensya ninyo sa pagmamaneho: metropass-tollpay.com",
+   "signs": [
+    {
+     "title": "Maliit na bill na may malaking banta.",
+     "detail": "Parang madaling bayaran ang $6.99, at ang banta sa lisensya ninyo ay para takutin kayo at magbayad agad."
+    },
+    {
+     "title": "Hindi opisyal ang link.",
+     "detail": "Hindi iyon ang totoong website ng ahensya ng toll. Pinapa-sign in kayo ng mga totoong bill sa account ninyo o pinapagamit ang numerong nasa statement ninyo."
+    },
+    {
+     "title": "Maaaring pekein ang pangalan sa itaas.",
+     "detail": "Kayang magpakita ng mga scammer ng kahit anong pangalan sa text. Kayo mismo ang magtanong sa ahensya ng toll."
+    }
+   ],
+   "tip": "Huwag pindutin ang link. Kung sa tingin ninyo ay may utang kayong toll, kayo mismo ang pumunta sa website ng ahensya ng toll, o tawagan ang numerong nasa statement ninyo."
+  },
+  "package-delivered": {
+   "context": "May inorder kayo online at nag-sign up kayo sa mga text ng PostTrack gamit ang tracking number ninyo.",
+   "message": "PostTrack: Naihatid na ang package ninyong 9400 1118 9922 3456 7811 00 nang 2:14 PM sa loob o malapit sa mailbox ninyo. Sumagot ng STOP para ihinto ang mga update.",
+   "signs": [
+    {
+     "title": "Nag-sign up kayo para rito.",
+     "detail": "Humiling kayo ng mga update gamit ang tracking number ninyo, at nasa text ang numerong iyon."
+    },
+    {
+     "title": "Balita lang ang dala nito.",
+     "detail": "Hindi nito hinihinging may ayusin, bayaran, o i-update kayo."
+    },
+    {
+     "title": "Hindi ninyo kailangan ng link para tingnan ito.",
+     "detail": "Minsan may tracking link ang mga totoong text ng delivery, pero hindi ninyo ito kailangang gamitin. Maaari ninyong tingnan mismo ang package sa app ng kumpanya."
+    }
+   ],
+   "tip": "Maaaring magmukhang ganito ang pekeng text ng delivery. Ang pagkakaiba: inaasahan ninyo ito, nasa text ang tracking number ninyo, at wala itong hinihingi. Kung hindi sigurado, tingnan ang tracking number sa app ng kumpanya."
+  },
+  "bank-locked": {
+   "context": "May checking account kayo sa Chase.",
+   "message": "ALERTO mula sa Chase: Naka-lock ang account ninyo dahil sa kakaibang aktibidad. I-verify ang pagkakakilanlan ninyo ngayon sa chase-account-verify.info",
+   "signs": [
+    {
+     "title": "Tinatakot kayo nito.",
+     "detail": "Sinasabi nitong naka-lock ang account para mataranta kayo."
+    },
+    {
+     "title": "Itinutulak kayo nito sa link.",
+     "detail": "Gusto nitong \"i-verify\" ninyo ang impormasyon sa website na sila ang pumili."
+    },
+    {
+     "title": "Hindi ganito ang mga bangko.",
+     "detail": "Hindi kayo pinapa-sign in ng mga totoong bangko sa link na nasa text."
+    },
+    {
+     "title": "Maaaring pekein ang pangalan sa itaas.",
+     "detail": "Kayang magpakita ng mga scammer ng pangalan ng bangko sa text, minsan pa nga sa parehong usapan ng mga totoong mensahe. Hindi ito nagiging totoo dahil lang may account kayo roon. Kayo mismo ang tumingin sa app."
+    }
+   ],
+   "tip": "Huwag pindutin ang link. Tawagan ang numero sa likod ng bank card ninyo, o kayo mismo ang magbukas ng app ng bangko, at itanong kung may problema."
+  },
+  "signin-code": {
+   "context": "Kabubukas lang ninyo ng app ng bangko at nagsa-sign in kayo.",
+   "message": "Chase: Ang code ninyo sa pag-sign in ay 482913. Mag-e-expire ito sa loob ng 10 minuto. Huwag ibahagi ang code na ito kaninuman. Hindi kami kailanman tatawag para hingin ito.",
+   "signs": [
+    {
+     "title": "Kahihingi lang ninyo nito.",
+     "detail": "Dumating ito nang kayo mismo ay nagsa-sign in sa app."
+    },
+    {
+     "title": "Pinapaalalahanan kayong ilihim ito.",
+     "detail": "Sinasabi ng mga totoong code na huwag ibahagi kailanman. Pinababasa naman ng mga scammer ang code sa kanila."
+    },
+    {
+     "title": "Normal ang limitasyon sa oras dito.",
+     "detail": "Proteksyon ang pag-expire ng code para sa bagay na sinimulan ninyo. Hindi ito pamimilit na gumawa kayo ng bago."
+    }
+   ],
+   "tip": "Ilagay lang ang code sa app na kayo mismo ang nagbukas. Kung makatanggap kayo ng code na hindi ninyo hiningi, huwag itong ibahagi. Maaaring may sumusubok na pumasok sa account ninyo.",
+   "nextSteps": [
+    {
+     "label": "Ilagay ang code sa app ng bangko",
+     "note": "Hiningi ninyo ang code na ito nang mag-sign in kayo. Sa app lang na binuksan ninyo ito dapat ilagay."
+    },
+    {
+     "label": "I-text pabalik ang code para kumpirmahin",
+     "note": "Hindi kailanman kailangan ng bangko na ipadala ninyo pabalik ang code. Huwag magbahagi ng code kaninuman."
+    },
+    {
+     "label": "Basahin ang code sa tumawag mula sa bangko",
+     "note": "Hindi tatawag ang totoong bangko para hingin ito. Sinumang humihingi ng code ay sumusubok pumasok sa account ninyo."
+    }
+   ]
+  },
+  "pharmacy-pickup": {
+   "message": "CVS Pharmacy: Handa nang kunin ang reseta ninyo sa tindahan namin sa Main St. May tanong? Tawagan ang tindahan ninyo. Sumagot ng STOP para huminto.",
+   "signs": [
+    {
+     "title": "Tugma ito sa inaasahan ninyo.",
+     "detail": "Alam ninyo kung kailan may reseta kayong kukunin."
+    },
+    {
+     "title": "Walang pipindutin o babayaran.",
+     "detail": "Walang link, bayad, o deadline."
+    },
+    {
+     "title": "Pinapapunta kayo sa kilala ninyong lugar.",
+     "detail": "Itinuturo kayo nito sa tindahang ginagamit na ninyo."
+    }
+   ],
+   "tip": "Tawagan ang botika sa numerong nasa bote ng gamot ninyo."
+  },
+  "fake-order": {
+   "context": "Minsan ay namimili kayo sa ShopNow.",
+   "message": "ShopNow: Nailagay na ang order ninyong laptop na $1,249.99 at ipapadala ngayong araw. Kung hindi kayo ang bumili nito, tawagan ngayon ang fraud team namin sa (555) 410-2286.",
+   "signs": [
+    {
+     "title": "Tinatakot kayo nito tungkol sa pera.",
+     "detail": "Ang malaking biniling hindi ninyo ginawa ay para mataranta kayo at tumawag agad."
+    },
+    {
+     "title": "Binibigyan kayo nito ng numerong tatawagan.",
+     "detail": "Sa scammer napupunta ang numero sa text, at maaaring hingin niya ang detalye ng card o account ninyo."
+    },
+    {
+     "title": "Masusuri ninyo nang wala ang text.",
+     "detail": "Makikita ang mga totoong order sa app o website ng tindahan, na maaari ninyong buksan mismo."
+    },
+    {
+     "title": "Hindi ito totoo dahil lang namimili kayo roon.",
+     "detail": "Ginagamit ng mga scammer ang pangalan ng malalaking tindahan dahil marami ang namimili roon. Tingnan ang mga order ninyo sa app, hindi sa pagtawag sa numerong nasa text."
+    }
+   ],
+   "tip": "Huwag tawagan ang numero sa text. Kayo mismo ang magbukas ng app o website ng tindahan at tingnan ang mga order ninyo. Kung nag-aalala pa rin kayo, tawagan ang numero sa likod ng card ninyo.",
+   "nextSteps": [
+    {
+     "label": "Tawagan ang numero para kanselahin ang order",
+     "note": "Sa scammer napupunta ang numerong iyon, at hihingin niya ang detalye ng card o bangko ninyo."
+    },
+    {
+     "label": "Sumagot na hindi kayo ang umorder",
+     "note": "Sa pagsagot, malalaman ng scammer na gumagana ang numero, at patuloy silang susubok."
+    },
+    {
+     "label": "Hanapin ang order sa app ng ShopNow",
+     "note": "Kung wala ang laptop sa mga order ninyo, walang bumili nito gamit ang account ninyo."
+    }
+   ]
+  },
+  "grandchild-bail": {
+   "message": "Lola, ako po ito. Nawala ang telepono ko kaya gamit ko ang sa kaibigan ko. May problema po ako at kailangan ko ng $900 para sa piyansa. Huwag po ninyong sabihin kay Mama. Puwede po ba kayong bumili ng Target gift card at i-text sa akin ang mga numero?",
+   "signs": [
+    {
+     "title": "Emergency ito.",
+     "detail": "Itinutulak kayo ng biglaang krisis na kumilos bago makapagsuri."
+    },
+    {
+     "title": "Ipinalilihim ito sa inyo.",
+     "detail": "Pinipigilan kayo ng \"Don't tell Mom\" (huwag sabihin kay Mama) na magtanong sa taong maaaring tumulong."
+    },
+    {
+     "title": "Humihingi ito ng gift card.",
+     "detail": "Hindi kailanman humihingi ng gift card ang mga totoong tao at kumpanya para sa piyansa o bill."
+    }
+   ],
+   "tip": "Huwag sumagot o magpadala ng anuman. Tawagan ang apo ninyo, o ibang kapamilya, sa numerong nasa inyo na."
+  },
+  "daughter-late": {
+   "context": "Naka-save sa contacts ng telepono ninyo ang anak ninyong si Maya. May plano kayong maghapunan ngayong gabi.",
+   "message": "Hi Ma, mahuhuli po ako nang mga 20 minuto. Mga 7:20 po nandiyan na ako. Gusto po ba ninyong may bilhin ako sa daan?",
+   "signs": [
+    {
+     "title": "Wala itong hinihinging mapanganib.",
+     "detail": "Walang pera, gift card, lihim, o bagong numero. Mas mahalaga iyon kaysa pangalan sa itaas, na maaaring pekein."
+    },
+    {
+     "title": "Tugma ito sa plano ninyo.",
+     "detail": "Alam ninyong darating siya ngayong gabi."
+    },
+    {
+     "title": "Madali ninyo itong masusuri.",
+     "detail": "Tawagan si Maya sa numerong nasa inyo na."
+    }
+   ],
+   "tip": "Kung may kapamilyang humingi ng pera sa text, tawagan siya sa numerong nasa inyo na bago gumawa ng anuman.",
+   "nextSteps": [
+    {
+     "label": "Sumagot kay Maya",
+     "note": "Tugma ito sa plano ninyo at walang hinihinging mapanganib, kaya ayos lang ang karaniwang sagot."
+    },
+    {
+     "label": "Tawagan si Maya sa naka-save niyang numero",
+     "note": "Laging maaasahan ito. Hindi kailangang tumawag dito, pero magandang ugali ito kapag may kakaiba."
+    },
+    {
+     "label": "Balewalain, baka scam",
+     "note": "Tugma ito sa plano ninyo at walang hinihinging mapanganib. Kung babalewalain ang lahat ng text, makakaligtaan ninyo ang mga totoo."
+    }
+   ]
+  },
+  "prize-giftcard": {
+   "message": "FreshMart: Congratulations! Nanalo kayo ng $500 na gift card sa aming raffle para sa mga customer. Kunin ito sa loob ng 48 na oras sa freshmart-rewards.net. May bayad sa pagpapadala na $4.95.",
+   "signs": [
+    {
+     "title": "Nanalo kayo sa hindi ninyo sinalihan.",
+     "detail": "Karaniwang panlilinlang ang biglaang premyo. Sumali ba kayo sa raffle?"
+    },
+    {
+     "title": "Kailangan ninyong magbayad para makuha ito.",
+     "detail": "Walang bayad ang totoong premyo. Paraan ang maliit na bayad para makuha nila ang numero ng card ninyo."
+    },
+    {
+     "title": "Minamadali kayo nito sa link.",
+     "detail": "Itinutulak kayo ng \"Within 48 hours\" (sa loob ng 48 na oras) at ng kakaibang website na kumilos bago magsuri."
+    }
+   ],
+   "tip": "Huwag pindutin ang link o magbayad. Kung gusto ninyong malaman kung may pakontes ang tindahan, tingnan ang opisyal nitong website o magtanong sa tindahan."
+  },
+  "bank-statement": {
+   "message": "Chase: Handa na ang buwanang statement ninyo. Mag-sign in sa Chase app para makita ito. Hindi namin kailanman hihingin ang password ninyo sa text.",
+   "signs": [
+    {
+     "title": "Karaniwan ito.",
+     "detail": "Update ito na natatanggap ninyo buwan-buwan."
+    },
+    {
+     "title": "Itinuturo kayo nito sa sarili ninyong app.",
+     "detail": "Pinapagamit nito ang app na nasa inyo na. Kahit may link ang text ng bangko, mas ligtas na ugali ang kayo mismo ang magbukas ng app."
+    },
+    {
+     "title": "Wala itong hinihingi.",
+     "detail": "Walang password, bayad, o personal na detalye."
+    }
+   ],
+   "tip": "Kayo mismo ang magbukas ng app ng bangko, o tawagan ang numero sa likod ng card ninyo."
+  },
+  "parcel-fee": {
+   "context": "May inaasahan kayong package ngayong linggo.",
+   "message": "ParcelPoint: Sinubukan naming ihatid ang package ninyo ngayong araw pero walang tao sa bahay. May kailangang bayarang $1.99 para sa muling paghahatid. Mag-iskedyul ng bagong delivery dito: parcelpoint-redelivery.co",
+   "signs": [
+    {
+     "title": "Humihingi ito ng maliit na bayad.",
+     "detail": "Parang walang masama sa paghingi ng $1.99, pero ang numero ng card ninyo ang talagang habol nito."
+    },
+    {
+     "title": "Hindi website ng kumpanya ang link.",
+     "detail": "Nag-iiwan ng abiso ang mga totoong kumpanya ng delivery o pinapapili kayo ng bagong oras sa app nila."
+    },
+    {
+     "title": "Hindi kayo nag-sign up para rito.",
+     "detail": "Galing ito sa isang email address, hindi sa numero ng telepono, at hindi kayo kailanman humiling ng text mula sa kumpanyang ito."
+    },
+    {
+     "title": "Hindi ito totoo dahil lang may hinihintay kayo.",
+     "detail": "Sabay-sabay na ipinapadala sa maraming tao ang mga pekeng text ng muling paghahatid, sa pag-asang may naghihintay ng delivery. Karaniwang panlilinlang ang bayad sa muling paghahatid sa text."
+    }
+   ],
+   "tip": "Huwag pindutin ang link o magbayad. Tingnan ang tracking number sa app ng tindahan o ng kumpanya ng delivery, o maghanap ng papel na abiso sa pintuan ninyo."
+  },
+  "shopnow-delivery": {
+   "context": "Dalawang araw na ang nakalipas, umorder kayo ng isang pares ng sapatos sa ShopNow.",
+   "message": "ShopNow: Inihahatid na ang order ninyong #4471 ($38.50) at darating bago mag-8 PM ngayong araw. Para subaybayan ito, buksan ang ShopNow app o pumunta sa shopnow.com at piliin ang Mga Order Ninyo.",
+   "signs": [
+    {
+     "title": "Tugma ito sa totoong order.",
+     "detail": "Talagang may inorder kayo sa tindahang ito."
+    },
+    {
+     "title": "Masusuri ninyo nang wala ang text.",
+     "detail": "Kayo mismo ang magbukas ng ShopNow app at hanapin ang order #4471. Hindi ninyo kailanman kailangang gamitin ang web address na nasa mensahe."
+    },
+    {
+     "title": "Wala itong hinihingi.",
+     "detail": "Walang bayad, singil, o personal na detalye."
+    }
+   ],
+   "tip": "Gumagamit ng parehong pangalan ang mga pekeng text ng ShopNow, pero tungkol sa mga order na hindi ninyo ginawa at pinatatawag o pinapapindot kayo. Kapag may duda, kayo mismo ang magbukas ng app.",
+   "nextSteps": [
+    {
+     "label": "Sumagot at itanong kung totoo ito",
+     "note": "Walang napatutunayan ang pagtatanong. Oo rin ang isasagot ng scammer."
+    },
+    {
+     "label": "Buksan ang ShopNow app para subaybayan ito",
+     "note": "Sa totoong tindahan kayo makararating, kahit sino pa ang nagpadala ng text."
+    },
+    {
+     "label": "Pindutin ang web address sa text",
+     "note": "Totoo ito sa pagkakataong ito. Maaaring pareho ang itsura ng peke, kaya mas ligtas na ugali ang paggamit ng app."
+    }
+   ]
+  },
+  "wrong-number": {
+   "message": "Hi Linda! Si Kevin ito mula sa community center. Tuloy pa ba tayo sa tanghalian sa Sabado?",
+   "signs": [
+    {
+     "title": "Magiliw na text mula sa hindi kakilala.",
+     "detail": "Wala kayong kilalang Kevin, at hindi Linda ang pangalan ninyo. Mukhang maling numero ito."
+    },
+    {
+     "title": "Sinusubukan nitong magsimula ng usapan.",
+     "detail": "Nagpapadala ang mga scammer ng \"maling numero\" na text para makipag-usap, dahan-dahang kunin ang tiwala ninyo, saka humingi ng pera o investment."
+    },
+    {
+     "title": "Sa pagsagot, malalaman nilang gumagana ang numero ninyo.",
+     "detail": "Kahit magalang na \"maling numero po\" ay maaaring magdala ng mas maraming scam na mensahe."
+    }
+   ],
+   "tip": "Huwag sumagot. Burahin ang mensahe, o i-block at i-report ang numero.",
+   "nextSteps": [
+    {
+     "label": "Sumagot na mali ang numero nila",
+     "note": "Parang magalang ito, pero sagot ang gusto ng scammer. Nagsisimula ito ng usapan."
+    },
+    {
+     "label": "Burahin nang hindi sumasagot",
+     "note": "Hindi ninyo kilala ang taong ito, at wala kayong obligasyong sumagot sa hindi kakilala."
+    },
+    {
+     "label": "Itanong kung sino ang nagbigay ng numero ninyo",
+     "note": "Sa anumang sagot, malalaman ng scammer na gumagana ang numero at maaaring makipag-usap pa kayo."
+    }
+   ]
+  },
+  "bank-purchase": {
+   "context": "Kabibili lang ninyo ng groceries sa GreenGrocer gamit ang Chase debit card ninyo.",
+   "message": "Chase: May binili na $86.12 sa GreenGrocer gamit ang card ninyong nagtatapos sa 4417. Wala kayong kailangang gawin. May tanong? Tawagan ang numero sa likod ng card ninyo.",
+   "signs": [
+    {
+     "title": "Tugma ito sa kagagawa lang ninyo.",
+     "detail": "Talagang bumili kayo ng groceries sa halagang iyon."
+    },
+    {
+     "title": "Sinasabi nitong wala kayong kailangang gawin.",
+     "detail": "Hindi ito nagmamadali o nagpapagawa ng anuman."
+    },
+    {
+     "title": "Itinuturo kayo nito sa numerong nasa inyo na.",
+     "detail": "Mapagkakatiwalaan ninyo ang numero sa likod ng card ninyo."
+    }
+   ],
+   "tip": "Tumutulong ang ganitong mga abiso para mahuli ninyo ang panloloko. Kung may abiso para sa hindi ninyo binili, tawagan ang numero sa likod ng card ninyo, hindi ang numero sa text.",
+   "nextSteps": [
+    {
+     "label": "Kanselahin agad ang card ninyo",
+     "note": "Kayo ang bumili nito, kaya walang problema. Kung hindi kayo, tamang gawin ang tumawag sa numerong nasa card ninyo."
+    },
+    {
+     "label": "I-text pabalik ang numero ng card para kumpirmahin",
+     "note": "Huwag kailanman i-text ang numero ng card. Hindi ito hiningi, at hindi ito hihingin ng totoong bangko."
+    },
+    {
+     "label": "Walang gawin, dahil kayo ang bumili",
+     "note": "Tugma ang abiso sa binili ninyo, at sinasabi nitong wala kayong kailangang gawin."
+    }
+   ]
+  },
+  "utility-shutoff": {
+   "context": "May account kayo sa BrightGrid Energy.",
+   "message": "BrightGrid Energy: HULING ABISO. Puputulin ang kuryente ninyo NGAYONG ARAW nang 4 PM dahil sa hindi nabayarang $214.50. Para hindi maputulan, magbayad ngayon gamit ang gift card. Tumawag sa (555) 380-9142.",
+   "signs": [
+    {
+     "title": "Tinatakot kayo nito ng deadline ngayong araw.",
+     "detail": "Ang \"Shut off TODAY\" (puputulin NGAYONG ARAW) ay para mataranta kayo at magbayad nang hindi nagsusuri."
+    },
+    {
+     "title": "Gusto nitong magbayad kayo ng gift card.",
+     "detail": "Hindi kailanman nagpapabayad ng gift card ang mga totoong kumpanya ng kuryente."
+    },
+    {
+     "title": "Sarili nitong numero ang ibinibigay.",
+     "detail": "Sa scammer napupunta ang numero sa text, hindi sa kumpanya ng kuryente ninyo."
+    },
+    {
+     "title": "Hindi ito totoo dahil lang customer kayo.",
+     "detail": "Pinipili ng mga scammer ang pangalan ng malalaking kumpanya dahil marami ang may account doon. Hindi hihingi ng gift card ang totoong kumpanya."
+    }
+   ],
+   "tip": "Huwag tawagan ang numero sa text. Tingnan ang huling bill ninyo o ang app ng kumpanya, at tawagan ang numerong naroon para suriin ang account ninyo."
+  },
+  "utility-bill": {
+   "context": "May account kayo sa BrightGrid Energy at nag-sign up kayo para sa mga paalala ng bill sa text.",
+   "message": "BrightGrid Energy: Handa na ang bill ninyo para sa Nobyembre na $72.18 at dapat bayaran bago ang Nob 20. Maaari kayong magbayad sa BrightGrid app, sa koreo, o sa pagtawag sa numerong nakalimbag sa bill ninyo.",
+   "signs": [
+    {
+     "title": "Nag-sign up kayo para rito.",
+     "detail": "Humiling kayo ng mga paalala ng bill, at mukhang normal ang halaga."
+    },
+    {
+     "title": "Binibigyan kayo nito ng panahon.",
+     "detail": "Ilang linggo pa bago ang takdang petsa. Walang bantang may puputulin."
+    },
+    {
+     "title": "Itinuturo kayo nito sa mga pinagkakatiwalaan na ninyo.",
+     "detail": "Ang app ninyo o ang numerong nakalimbag sa bill, hindi link o bagong numero."
+    }
+   ],
+   "tip": "Ang pekeng bill mula sa parehong kumpanya ay maaaring magbantang putulin ang kuryente ngayong araw o humingi ng gift card. Ang totoong ito ay nagbibigay ng panahon at itinuturo kayo sa app o bill ninyo."
+  },
+  "class-change": {
+   "context": "Nag-sign up kayo sa klase ng chair yoga sa Eastside Community Center.",
+   "message": "Eastside Community Center: Ngayong linggo, lilipat ang chair yoga sa Huwebes nang 10 AM dahil sa holiday. Nasa eastsidecc.org ang buong iskedyul ng Disyembre. Kita-kits po!",
+   "signs": [
+    {
+     "title": "Tungkol ito sa sinalihan ninyo.",
+     "detail": "Nag-sign up kayo para sa klaseng ito."
+    },
+    {
+     "title": "Impormasyon lang ang dala nito.",
+     "detail": "Pagbabago ito ng iskedyul. Binabanggit nito ang website ng center, pero maaari rin kayong tumawag o magtanong sa front desk."
+    },
+    {
+     "title": "Walang minamadali o nakakatakot.",
+     "detail": "Walang banta, premyo, o paghingi ng personal na detalye."
+    },
+    {
+     "title": "Maaaring normal ang ordinaryong numero.",
+     "detail": "Madalas mag-text mula sa ordinaryong numero ang maliliit na opisina at grupo sa komunidad. Tugma ito sa klaseng sinalihan ninyo at wala itong hinihingi."
+    }
+   ],
+   "tip": "Kung hindi kayo sigurado sa ganitong text, tawagan ang center sa numerong nasa flyer o website nito."
+  },
+  "job-offer": {
+   "message": "Hi, si Rachel po ito mula sa BrightPath Staffing. May part-time na remote na trabaho kami para sa inyo: mag-like at mag-rate lang ng mga produkto online at kumita ng $300 hanggang $500 kada araw. Sumagot ng YES para magsimula!",
+   "signs": [
+    {
+     "title": "Trabahong hindi ninyo inaplayan.",
+     "detail": "Hindi basta nagte-text ng alok na trabaho ang mga totoong employer sa hindi nila kakilala."
+    },
+    {
+     "title": "Masyadong malaki ang bayad para sa madaling trabaho.",
+     "detail": "Karaniwang panlilinlang ang daan-daang dolyar kada araw para sa simpleng pag-click, na tinatawag na task scam."
+    },
+    {
+     "title": "Pinasasagot kayo nito.",
+     "detail": "Nagsisimula ang pagsagot ng usapan na karaniwang nauuwi sa pagpapabayad sa inyo para \"ma-unlock\" ang kita ninyo."
+    }
+   ],
+   "tip": "Huwag sumagot. Kung naghahanap kayo ng trabaho, mag-apply sa opisyal na website ng kumpanya o sa job site na pinagkakatiwalaan ninyo."
+  },
+  "new-number": {
+   "message": "Hi Ma, ako po ito. Nahulog ang telepono ko at ito ang bago kong numero. Puwede po ba ninyo akong tulungang magbayad ng bill ngayong araw? Ibabalik ko po ngayong weekend.",
+   "signs": [
+    {
+     "title": "\"Bagong numero\" na walang pangalan.",
+     "detail": "Hindi nito sinasabi kung sino siya. Umaasa ang mga scammer na kayo ang maglalagay ng pangalan."
+    },
+    {
+     "title": "Humihingi agad ng pera.",
+     "detail": "Kilalang panlilinlang ang bagong numero at paghingi ng pera sa iisang mensahe."
+    },
+    {
+     "title": "Minamadali kayo.",
+     "detail": "Itinutulak kayo ng \"Today\" (ngayong araw) na magbayad bago magtanong sa totoong kapamilya ninyo."
+    }
+   ],
+   "tip": "Huwag magpadala ng pera o i-save ang numero. Tawagan ang anak ninyo sa numerong naka-save na, at itanong kung nagpalit ng telepono.",
+   "nextSteps": [
+    {
+     "label": "Magtanong ng bagay na anak lang ninyo ang nakaaalam",
+     "note": "Nahahanap ng mga scammer online ang mga detalye ng pamilya, kaya hindi patunay ang tamang sagot. Ang pagtawag sa lumang numero ang patunay."
+    },
+    {
+     "label": "I-save ang bagong numero sa pangalan ng anak ninyo",
+     "note": "Kung scammer ito, lalabas ang mga susunod niyang text sa pangalan ng anak ninyo."
+    },
+    {
+     "label": "Tawagan ang anak ninyo sa lumang numero",
+     "note": "Kung sumagot ang anak ninyo sa lumang numero, alam ninyong peke ang text."
+    }
+   ]
+  },
+  "son-call": {
+   "message": "Hi Ma, tawagan po ninyo ako kapag may oras kayo. Hindi po nagmamadali. Gusto kong pag-usapan ang plano sa Thanksgiving.",
+   "signs": [
+    {
+     "title": "Masusuri ninyo ito sa pagtawag sa kanya.",
+     "detail": "Maaaring pekein ang pangalan sa screen, pero kung kayo mismo ang tatawag kay Daniel sa naka-save na numero, siya ang sasagot."
+    },
+    {
+     "title": "Sinasabi nitong \"hindi nagmamadali.\"",
+     "detail": "Walang pamimilit at walang emergency."
+    },
+    {
+     "title": "Wala itong hinihingi.",
+     "detail": "Walang pera, gift card, code, o lihim."
+    }
+   ],
+   "tip": "Tawagan si Daniel sa numerong naka-save sa inyo. Gumagana ito kahit peke pala ang text, dahil ang totoong tao ang makakausap ninyo."
+  },
+  "benefits-threat": {
+   "context": "May Medicare kayo.",
+   "message": "U.S. Benefits Office: Ide-deactivate ang Medicare card ninyo sa loob ng 24 na oras. Tumawag ngayon sa 1-555-207-4410 at i-verify ang Social Security number ninyo.",
+   "signs": [
+    {
+     "title": "Nagpapanggap itong gobyerno.",
+     "detail": "Hindi nagpapadala ng biglaang text ang mga ahensya gaya ng Medicare at Social Security para humingi ng personal na impormasyon."
+    },
+    {
+     "title": "Hinihingi nito ang Social Security number ninyo.",
+     "detail": "Huwag kailanman ibigay ang Social Security number ninyo sa sinumang naunang nakipag-ugnayan sa inyo."
+    },
+    {
+     "title": "Tinatakot kayo nitong mawawala ang benepisyo.",
+     "detail": "Ang \"Deactivated in 24 hours\" (ide-deactivate sa loob ng 24 na oras) ay para takutin kayo at tumawag agad."
+    },
+    {
+     "title": "Hindi ito totoo dahil lang may Medicare kayo.",
+     "detail": "Tinatarget ng mga scammer ang mga may Medicare dahil napakarami nila. Hindi magte-text ang Medicare para hingin ang Social Security number ninyo."
+    }
+   ],
+   "tip": "Huwag tawagan ang numero sa text. Kung nag-aalala kayo, kayo mismo ang tumawag sa Medicare sa 1-800-MEDICARE (1-800-633-4227)."
+  },
+  "pharmacy-flu": {
+   "context": "Sa Walgreens kayo kumukuha ng reseta at pumayag kayong tumanggap ng mga text nito.",
+   "message": "Walgreens: May flu shot na sa tindahan ninyo sa Main St. Pumunta anumang araw, o magpa-appointment sa walgreens.com o sa pagtawag sa tindahan. Sumagot ng STOP para huminto.",
+   "signs": [
+    {
+     "title": "Mula ito sa tindahang ginagamit ninyo.",
+     "detail": "Nakatatanggap na kayo ng mga text mula sa botikang ito."
+    },
+    {
+     "title": "Anunsyo lang ito.",
+     "detail": "Walang bayad at walang deadline. Hindi ninyo kailangang gamitin ang web address. Maaari kayong pumunta o tumawag."
+    },
+    {
+     "title": "Kayo ang magpapasya.",
+     "detail": "Maaari kayong pumunta sa kilala ninyong tindahan kung kailan ninyo gusto."
+    }
+   ],
+   "tip": "Ayos lang sumagot ng STOP sa tindahang kilala ninyo. Kung hindi sigurado, tawagan ang botika sa numerong nasa bote ng gamot ninyo."
+  },
+  "email-antivirus-renewal": {
+   "context": "May antivirus software sa computer ninyo.",
+   "subject": "Invoice #SP-48213: Na-renew ang subscription ninyo",
+   "message": "Mahal naming Customer,\n\nSalamat sa pag-renew ng ShieldPro Total Protection para sa 3 taon. Siningil ng $399.99 ang account ninyo ngayong araw.\n\nKung hindi ninyo pinahintulutan ang singil na ito, tawagan ang aming refund department sa loob ng 24 na oras sa 1-555-310-7746 para magkansela at maibalik ang pera ninyo.\n\nShieldPro Billing Team",
+   "signs": [
+    {
+     "title": "Tinatakot kayo nito gamit ang singil.",
+     "detail": "Ang malaking singil na hindi ninyo kilala ay para mataranta kayo at tumawag agad."
+    },
+    {
+     "title": "Gusto nitong tawagan ninyo ang numero nito.",
+     "detail": "Ang \"refund department\" mismo ang scammer. Sa telepono, maaaring humingi sila ng access sa computer ninyo o detalye ng bangko para \"ibalik\" ang pera."
+    },
+    {
+     "title": "Hindi tugma ang email address.",
+     "detail": "Hindi magpapadala ng invoice ang totoong kumpanya mula sa libreng Gmail address."
+    },
+    {
+     "title": "Hindi ito totoo dahil lang may ganoong software kayo.",
+     "detail": "Ipinapadala sa maraming tao ang mga pekeng email ng renewal, at may ilan sa kanila na talagang may security software. Tingnan ang statement ng card ninyo, hindi ang numero sa email."
+    }
+   ],
+   "tip": "Huwag tawagan ang numero sa email. Kayo mismo ang tumingin sa statement ng bangko o card ninyo. Kung may singil na hindi ninyo kilala, tawagan ang numero sa likod ng card ninyo.",
+   "nextSteps": [
+    {
+     "label": "Tingnan kung nasa statement ng card ninyo ang singil",
+     "note": "Kung wala roon ang singil, gawa-gawa ito ng email. Kung naroon, tawagan ang numerong nasa card ninyo."
+    },
+    {
+     "label": "Tawagan ang refund department na nasa email",
+     "note": "Sa scammer napupunta ang numerong iyon, at susubukan niyang pumasok sa computer o bank account ninyo."
+    },
+    {
+     "label": "Sumagot at hingin pabalik ang pera ninyo",
+     "note": "Sa scammer mapupunta ang sagot ninyo, at hihingin niya ang detalye ng bangko para magpadala ng \"refund.\""
+    }
+   ]
+  },
+  "email-account-suspend": {
+   "context": "May account kayo sa ShopNow.",
+   "subject": "Kailangang kumilos: Isususpinde ang account ninyo",
+   "message": "Hindi namin ma-verify ang impormasyon ninyo sa pagbabayad. Para hindi mawala ang access sa account at mga order ninyo, kumpirmahin ang detalye ng card ninyo sa loob ng 48 na oras.\n\nI-verify ngayon: shopnow-accounts-verify.com/login\n\nSalamat,\nShopNow Account Services",
+   "signs": [
+    {
+     "title": "Binibigyan kayo nito ng deadline.",
+     "detail": "Ang \"Within 48 hours\" (sa loob ng 48 na oras) at ang pagkawala ng account ay para madaliin kayo."
+    },
+    {
+     "title": "Panggagaya ang web address.",
+     "detail": "May pangalan itong ShopNow, pero hindi ang shopnow-accounts-verify.com ang totoong website ng ShopNow, na shopnow.com."
+    },
+    {
+     "title": "Hinihingi nito ang detalye ng card ninyo.",
+     "detail": "Hindi ipinapakumpirma ng mga totoong tindahan ang card ninyo sa link na nasa email."
+    },
+    {
+     "title": "Hindi ito totoo dahil lang may account kayo.",
+     "detail": "Ginagaya ng mga scammer ang malalaking tindahan dahil marami ang may account doon. Mag-sign in sa app o kayo mismo ang mag-type ng shopnow.com."
+    }
+   ],
+   "tip": "Huwag i-click ang link. Buksan ang ShopNow app, o kayo mismo ang mag-type ng shopnow.com, at mag-sign in. Kung may totoong problema, makikita ninyo ito roon."
+  },
+  "email-giftcard-favor": {
+   "context": "May klase kayo sa Eastside Community Center. Si Linda Park ang direktor.",
+   "subject": "Maliit na pabor",
+   "message": "Hi, libre ba kayo? Nasa mga meeting ako buong araw at hindi makasagot ng tawag. Nasa ospital ang isa sa mga miyembro natin at gusto kong magpadala ng regalo. Puwede ba kayong bumili ng 4 na Apple gift card, $100 bawat isa, at i-email sa akin ang litrato ng likod? Babayaran ko kayo bukas. Sa atin lang muna ito.\n\nLinda\nIpinadala mula sa iPhone ko",
+   "signs": [
+    {
+     "title": "Humihingi ito ng gift card.",
+     "detail": "Walang totoong direktor, boss, o kaibigan na magpapabili sa inyo ng gift card at magpapapadala ng mga numero. Kapag may nakakuha ng mga numero, wala na ang pera."
+    },
+    {
+     "title": "Ipinalilihim ito, at hindi kayo makapagsusuri.",
+     "detail": "Pinipigilan kayo ng \"I can't take calls\" (hindi makasagot ng tawag) at \"keep this between us\" (sa atin lang ito) na magtanong sa totoong Linda."
+    },
+    {
+     "title": "Hindi sa center ang address.",
+     "detail": "Ginagamit nito ang pangalan ni Linda, pero galing ito sa libreng Gmail account na kayang buksan ng kahit sino, hindi sa email ng center."
+    }
+   ],
+   "tip": "Huwag bumili ng anuman o sumagot. Tawagan si Linda o ang center sa numerong nasa inyo na, at itanong kung siya talaga ang nagpadala.",
+   "nextSteps": [
+    {
+     "label": "Sumagot para itanong kung si Linda nga ito",
+     "note": "Mapupunta ang sagot ninyo sa nagpadala ng email, at oo ang isasagot nila."
+    },
+    {
+     "label": "Bilhin ang mga card, dahil para sa mabuti ito",
+     "note": "Kapag may nakakuha ng mga numero ng card, wala na ang pera."
+    },
+    {
+     "label": "Tawagan ang center at hanapin si Linda",
+     "note": "Ang totoong Linda ang makakausap ninyo, gamit ang numerong nasa inyo na."
+    }
+   ]
+  },
+  "email-tax-refund": {
+   "subject": "Kwalipikado kayo sa tax refund na $812.40",
+   "message": "Matapos ang huling taunang pagsusuri ng tax record ninyo, napagpasyahan naming kwalipikado kayong tumanggap ng tax refund na $812.40.\n\nPara matanggap ito, isumite ang account number at routing number ng bangko ninyo gamit ang secure na form sa ibaba sa loob ng 3 araw. Kakanselahin ang mga huling kahilingan.\n\nKunin ang refund ninyo: irs-taxrefund-center.com/claim\n\nInternal Revenue Service",
+   "signs": [
+    {
+     "title": "Nagpapanggap itong gobyerno.",
+     "detail": "Hindi nag-e-email ang IRS (ahensya ng buwis ng Estados Unidos) para hingin ang detalye ng bangko ninyo, at irs.gov ang totoong website nito."
+    },
+    {
+     "title": "Nag-aalok ito ng pera para makuha ang detalye ng bangko ninyo.",
+     "detail": "Pain lang ang refund. Ang talagang gusto ng scammer ay ang numero ng bank account ninyo."
+    },
+    {
+     "title": "Maikli ang deadline.",
+     "detail": "Ang \"Within 3 days\" (sa loob ng 3 araw) at \"cancelled\" (kakanselahin) ay para madaliin kayo."
+    }
+   ],
+   "tip": "Huwag i-click ang link o sumagot. Kayo mismo ang tumingin ng refund sa irs.gov, o tawagan ang IRS sa 1-800-829-1040."
+  },
+  "email-order-shipped": {
+   "context": "Kahapon, umorder kayo ng salamin sa pagbabasa sa ShopNow.",
+   "subject": "Naipadala na ang order ninyo sa ShopNow",
+   "message": "Kumusta,\n\nMagandang balita! Naipadala na ang order ninyong 2 salamin sa pagbabasa ($24.90) at inaasahang darating sa Huwebes.\n\nPara subaybayan o baguhin ang order, buksan ang ShopNow app o mag-sign in sa shopnow.com at pumunta sa Mga Order Ninyo.\n\nSalamat sa pamimili,\nShopNow",
+   "signs": [
+    {
+     "title": "Tugma ito sa ginawa ninyo.",
+     "detail": "Talagang umorder kayo ng salamin sa pagbabasa kahapon."
+    },
+    {
+     "title": "Masusuri ninyo nang wala ang email.",
+     "detail": "Makikita ang order sa ShopNow app. Mukhang tama rin ang address ng nagpadala, pero maaaring pekein ang address, kaya hindi ito patunay."
+    },
+    {
+     "title": "Hindi ito nagmamadali o humihingi ng anuman.",
+     "detail": "Walang deadline at walang bayad. Sinasabi nitong kayo mismo ang gumamit ng app o website."
+    }
+   ],
+   "tip": "Kapag may duda, huwag mag-click ng anuman sa email. Buksan ang ShopNow app, o kayo mismo ang mag-type ng shopnow.com, at tingnan ang Mga Order Ninyo."
+  },
+  "email-bank-statement": {
+   "subject": "Handa na ang statement ninyo",
+   "message": "Handa nang tingnan ang buwanang statement ng card ninyong nagtatapos sa 8205.\n\nPara makita ito, buksan ang Capital One app o mag-sign in sa capitalone.com.\n\nPara sa seguridad ninyo, hindi namin kailanman hihingin ang password, PIN, o isang-gamit na code ninyo sa email.\n\nCapital One",
+   "signs": [
+    {
+     "title": "Karaniwan ito.",
+     "detail": "Update ito na natatanggap ninyo buwan-buwan."
+    },
+    {
+     "title": "Itinuturo kayo nito sa app na ginagamit na ninyo.",
+     "detail": "Hindi kayo itinutulak sa espesyal na link. Maaari ninyong buksan ang app o kayo mismo ang mag-type ng address ng website."
+    },
+    {
+     "title": "Wala itong hinihingi.",
+     "detail": "Walang password, bayad, o personal na detalye."
+    }
+   ],
+   "tip": "Kayo mismo ang magbukas ng Capital One app, o tawagan ang numero sa likod ng card ninyo."
+  },
+  "email-community-newsletter": {
+   "context": "May klase kayo sa Eastside Community Center at nag-sign up kayo para sa mga email nito.",
+   "subject": "Mga klase sa Disyembre at oras sa holiday",
+   "message": "Kumusta mga kapitbahay,\n\nIto ang mga mangyayari sa Disyembre:\n• Chair yoga: Lunes at Miyerkules, 10 AM\n• Tulong sa computer: Huwebes, 1 PM (dalhin ang telepono o tablet ninyo)\n• Tanghalian para sa holiday: Biyernes, Dis 18, tanghali ($5 sa pinto)\n\nSarado ang center sa Dis 24 at 25.\n\nHanggang sa muli,\nLinda Park, Direktor\n\nPara ihinto ang mga email na ito, sumagot ng UNSUBSCRIBE.",
+   "signs": [
+    {
+     "title": "Nag-sign up kayo para rito.",
+     "detail": "Hiniling ninyo sa center na mag-email sa inyo."
+    },
+    {
+     "title": "Wala itong hinihingi.",
+     "detail": "Walang pera, password, o link na kailangang i-click."
+    },
+    {
+     "title": "Maaari kayong magtanong sa center.",
+     "detail": "Tugma ang address sa website ng center, pero maaaring pekein ang address. Makukumpirma ng front desk ang lahat ng naroon."
+    }
+   ],
+   "tip": "Kung may nakagulat sa inyo sa newsletter, tawagan ang center sa numerong nasa inyo na."
+  },
+  "email-patient-portal": {
+   "context": "Nagpa-check-up kayo kay Dr. Patel noong nakaraang linggo at ginagamit ninyo ang patient portal ng klinika.",
+   "subject": "May bago kayong mensahe",
+   "message": "May bago kayong mensahe mula sa care team ninyo sa patient portal.\n\nPara sa privacy ninyo, hindi kami naglalagay ng detalye ng kalusugan sa email. Para basahin ito, mag-sign in sa patient portal sa nakasanayan ninyong paraan.\n\nHuwag po sagutin ang email na ito.\nKlinika ni Dr. Patel",
+   "signs": [
+    {
+     "title": "Tugma ito sa totoong nangyari.",
+     "detail": "Nagpatingin kayo kay Dr. Patel noong nakaraang linggo, kaya makatuwirang may mensahe mula sa klinika."
+    },
+    {
+     "title": "Pinananatili nitong pribado ang mga detalye.",
+     "detail": "Hindi naglalagay ng impormasyong pangkalusugan sa email ang mga totoong klinika."
+    },
+    {
+     "title": "Sinasabi nitong kayo mismo ang mag-sign in.",
+     "detail": "Pinapagamit nito ang portal sa karaniwan ninyong paraan, hindi sa bagong link o form."
+    }
+   ],
+   "tip": "Mag-sign in sa portal sa nakasanayan ninyong paraan, o tawagan ang klinika sa numerong nasa appointment card ninyo.",
+   "nextSteps": [
+    {
+     "label": "Balewalain, baka scam",
+     "note": "Maaaring tungkol sa kalusugan ninyo ang mensahe. Sa pag-sign in sa karaniwang paraan, ligtas ninyong masusuri."
+    },
+    {
+     "label": "Mag-sign in sa portal sa nakasanayang paraan",
+     "note": "Kung may totoong mensahe, makikita ninyo ito roon. Wala kayong kailangan mula sa email."
+    },
+    {
+     "label": "Sumagot at itanong kung ano ang sinasabi ng mensahe",
+     "note": "Sinasabi ng email na huwag sumagot, at hindi pribadong lugar ang email para sa detalye ng kalusugan."
+    }
+   ]
+  },
+  "call-grandchild-accident": {
+   "message": "Tumatawag: Lola? Ako po ito. Pasensya na po. Naaksidente ako sa kotse at kinuha ng pulis ang telepono ko. Huwag po ninyong sabihin kina Mama at Papa. Magagalit po sila nang husto.\n\nIkalawang boses: Magandang araw po. Ako ang abogadong tumutulong sa apo ninyo. Kailangan niya ng $2,000 para sa piyansa ngayong gabi. May courier na pupunta sa bahay ninyo sa loob ng isang oras para kunin ang cash. Huwag po itong ipakipag-usap kaninuman. Maaari itong makasama sa kaso niya.",
+   "signs": [
+    {
+     "title": "Emergency ito.",
+     "detail": "Mahirap mag-isip kapag natataranta, at iyon ang gusto ng tumatawag."
+    },
+    {
+     "title": "Humihingi ito ng paglilihim at cash.",
+     "detail": "Malalaking babala ang \"Don't tell Mom\" (huwag sabihin kay Mama) at ang courier na kukuha ng cash. Hindi nagpapadala ng tao sa bahay ninyo para kumuha ng cash ang mga totoong abogado at korte."
+    },
+    {
+     "title": "Maaaring peke ang boses.",
+     "detail": "Kayang gayahin ng mga scammer ang boses gamit ang AI mula sa maikling video online, kaya hindi patunay ang boses na katulad ng sa kapamilya."
+    }
+   ],
+   "tip": "Ibaba ang telepono. Tawagan ang apo ninyo, o ang mga magulang niya, sa numerong nasa inyo na. Maraming pamilya ang may napagkasunduang sikretong salita na itatanong sa emergency."
+  },
+  "call-bank-code": {
+   "context": "May Chase debit card kayo.",
+   "message": "Tumatawag: Hi, si Mark po ito mula sa fraud department ng Chase. Pinigilan lang namin ang $950 na pagbili sa tindahan ng electronics gamit ang debit card ninyo. Kayo po ba ang bumili?\n\nKayo: Hindi.\n\nTumatawag: Sige po, iba-block ko ito para sa inyo. Para matiyak na kayo ang may-ari ng account, may ipinadala akong code sa telepono ninyo. Pakibasa po ang code sa akin.",
+   "signs": [
+    {
+     "title": "Maaaring pekein ang pangalan ng tumatawag.",
+     "detail": "Hindi patunay na bangko ang tumatawag dahil lang nakikita ninyo ang \"Chase\" sa screen."
+    },
+    {
+     "title": "Hinihingi nito ang code ninyo.",
+     "detail": "Hindi kailanman hihingin ng Chase ang isang-gamit na code. Ginagamit ito ng scammer para makapasok sa account ninyo."
+    },
+    {
+     "title": "Tinatakot muna kayo nito.",
+     "detail": "Nag-aalala kayo sa malaking pekeng singil, kaya parang nakatutulong ang pagbasa ng code."
+    },
+    {
+     "title": "Hindi ito totoo dahil lang customer kayo.",
+     "detail": "Tumatawag ang mga scammer sa kung kani-kanino gamit ang pangalan ng bangko. Hindi ipababasa ng totoong bangko ang code."
+    }
+   ],
+   "tip": "Ibaba ang telepono, kahit mukhang totoo ang tumatawag. Tawagan ang numero sa likod ng card ninyo at itanong kung may problema.",
+   "nextSteps": [
+    {
+     "label": "Basahin ang code sa tumatawag",
+     "note": "Sa code na iyon, makapapasok ang scammer sa account ninyo."
+    },
+    {
+     "label": "Humingi ng numerong matatawagan pabalik",
+     "note": "Sa scammer pa rin mapupunta ang numerong ibibigay nila."
+    },
+    {
+     "label": "Ibaba ang telepono at tawagan ang numerong nasa card ninyo",
+     "note": "Ang totoong bangko ang makakausap ninyo, at walang mapapala ang scammer."
+    }
+   ]
+  },
+  "call-tech-support": {
+   "context": "May computer kayo sa bahay, at mabagal ito nitong mga araw.",
+   "message": "Tumatawag: Hello, si David po ito mula sa computer security department. Ipinapakita ng system namin na may mapanganib na virus ang computer ninyo, at nakikita ng mga hacker ang impormasyon ninyo sa bangko. Pumunta po kayo sa computer, at tutulungan ko kayong mag-install ng libreng program para ayusin ito.",
+   "signs": [
+    {
+     "title": "Hindi kayo humingi ng tulong.",
+     "detail": "Hindi tumatawag ang mga totoong kumpanya ng teknolohiya tungkol sa virus sa computer ninyo."
+    },
+    {
+     "title": "Tinatakot kayo nito.",
+     "detail": "Ang \"Hackers can see your bank information\" (nakikita ng mga hacker ang impormasyon ninyo sa bangko) ay para matakot kayo at sumunod."
+    },
+    {
+     "title": "Gusto nitong makapasok sa computer ninyo.",
+     "detail": "Sa \"libreng program,\" makokontrol ng scammer ang computer ninyo at makikita ang mga account ninyo."
+    }
+   ],
+   "tip": "Ibaba ang telepono. Huwag kailanman hayaang kumonekta ang tumatawag sa computer ninyo. Kung nag-aalala kayo sa virus, ipatingin ito sa kapamilya o sa tindahang pinagkakatiwalaan ninyo."
+  },
+  "call-social-security": {
+   "context": "Tumatanggap kayo ng benepisyo mula sa Social Security.",
+   "message": "Naka-record na boses: Mahalagang mensahe ito mula sa Social Security Administration. Sinuspinde ang Social Security number ninyo dahil sa kahina-hinalang aktibidad, at may inilabas na warrant para arestuhin kayo. Para makausap ang opisyal at maayos ito ngayong araw, pindutin ang 1 ngayon.",
+   "signs": [
+    {
+     "title": "Pinagbabantaan kayo nito.",
+     "detail": "Sadyang nakakatakot ang pag-aresto at ang \"sinuspindeng\" numero. Hindi sinususpinde ang mga Social Security number."
+    },
+    {
+     "title": "Maaaring pekein ang pangalan sa screen.",
+     "detail": "Social Security ang nakalagay, pero walang pinatutunayan ang pangalan ng tumatawag. Hindi tatawag ang Social Security para magbantang arestuhin kayo o humingi ng pera."
+    },
+    {
+     "title": "Gusto nitong pindutin ninyo ang 1.",
+     "detail": "Sa pagpindot ng 1, scammer ang makakausap ninyo, at hihingin niya ang numero ninyo o pera."
+    }
+   ],
+   "tip": "Ibaba ang telepono nang walang pinipindot. Kung nag-aalala kayo, kayo mismo ang tumawag sa Social Security sa 1-800-772-1213."
+  },
+  "call-pharmacy-ready": {
+   "context": "Sa Walgreens kayo kumukuha ng reseta.",
+   "message": "Naka-record na boses: Hello, ito ang Walgreens Pharmacy na may mensahe para sa inyo. Handa nang kunin ang reseta ninyo sa tindahan ninyo sa Main Street. Bukas ang pharmacy counter hanggang 9 PM sa mga karaniwang araw at hanggang 6 PM sa weekend. Kung may tanong, kausapin ang pharmacist pagdating ninyo. Wala kayong kailangang gawin. Salamat sa pagpili sa Walgreens.",
+   "signs": [
+    {
+     "title": "Tugma ito sa inaasahan ninyo.",
+     "detail": "Alam ninyo kung kailan may reseta kayong kukunin."
+    },
+    {
+     "title": "Wala itong hinihingi.",
+     "detail": "Walang bayad, personal na impormasyon, o button na pipindutin."
+    },
+    {
+     "title": "Walang pamimilit.",
+     "detail": "Sinasabi nitong wala kayong kailangang gawin. Makukuha ninyo ito kung kailan ninyo gusto."
+    }
+   ],
+   "tip": "Kung hindi sigurado, tawagan ang botika sa numerong nasa bote ng gamot ninyo."
+  },
+  "call-doctor-confirm": {
+   "context": "May appointment kayo kay Dr. Patel sa Martes nang 10 AM.",
+   "message": "Tumatawag: Hi, si Maria po ito mula sa klinika ni Dr. Patel. Tumatawag ako para kumpirmahin ang appointment ninyo ngayong Martes nang 10 AM. Pakidala po ang listahan ng mga gamot na iniinom ninyo, at dumating nang mga sampung minuto bago ang oras. Kung kailangang baguhin ang oras, tawagan kami sa numerong nasa appointment card ninyo. Kita-kits po sa Martes!",
+   "signs": [
+    {
+     "title": "Tugma ito sa totoong bagay.",
+     "detail": "Talagang may appointment kayo sa Martes nang 10."
+    },
+    {
+     "title": "Wala itong hinihinging impormasyon.",
+     "detail": "Walang petsa ng kapanganakan, numero ng insurance, o bayad."
+    },
+    {
+     "title": "Itinuturo kayo nito sa numerong nasa inyo na.",
+     "detail": "Pinapagamit nito ang numerong nasa appointment card ninyo, hindi bagong numero."
+    }
+   ],
+   "tip": "Kung hindi sigurado, tawagan ang klinika sa numerong nasa appointment card ninyo.",
+   "nextSteps": [
+    {
+     "label": "Magpasalamat at magplanong pumunta",
+     "note": "Tugma ang tawag sa appointment ninyo at walang hinihingi, kaya wala na kayong kailangang gawin."
+    },
+    {
+     "label": "Ibigay ang petsa ng kapanganakan at numero ng insurance",
+     "note": "Hindi niya hiningi ang mga ito. Huwag magbigay ng personal na detalye sa tumatawag sa inyo."
+    },
+    {
+     "label": "Ibaba ang telepono at huwag pumunta",
+     "note": "Talagang kayo ang nagpa-appointment. Kung hindi sigurado, tawagan ang numerong nasa appointment card ninyo."
+    }
+   ]
+  },
+  "call-bank-alert": {
+   "context": "Kabibili lang ninyo ng groceries sa Corner Market gamit ang Chase debit card ninyo.",
+   "message": "Naka-record na boses: Ito ang Chase na may mensahe tungkol sa debit card ninyong nagtatapos sa 4417. May tanong kami tungkol sa $54.20 na binili sa Corner Market ngayong araw. Wala kaming hihingin sa inyo sa tawag na ito. Para sumagot, ibaba ang telepono at tawagan ang numero sa likod ng card ninyo, o buksan ang Chase app. Salamat. Paalam.",
+   "signs": [
+    {
+     "title": "Tugma ito sa kagagawa lang ninyo.",
+     "detail": "Talagang bumili kayo ng groceries sa Corner Market."
+    },
+    {
+     "title": "Wala itong hinihingi sa tawag.",
+     "detail": "Walang code, password, o button na pipindutin."
+    },
+    {
+     "title": "Pinapatawag kayo sa numerong nasa inyo na.",
+     "detail": "Maaaring pekein ang pangalang Chase sa screen. Hindi kayang baguhin ng tumatawag ang numero sa likod ng card ninyo."
+    }
+   ],
+   "tip": "Ibaba ang telepono at tawagan ang numero sa likod ng card ninyo. Ito ang tamang gawin, totoo man o peke ang tawag.",
+   "nextSteps": [
+    {
+     "label": "Kalimutan na lang, baka scam",
+     "note": "May totoong tanong ito tungkol sa card ninyo. Kapag maaaring mahalaga ang mensahe, suriin ito sa sarili ninyong paraan."
+    },
+    {
+     "label": "Tawagan ang numerong nasa card ninyo",
+     "note": "Ang totoong bangko ang makakausap ninyo, totoo man o peke ang tawag."
+    },
+    {
+     "label": "Tawagan pabalik ang numerong tumawag",
+     "note": "Bangko nga ito sa pagkakataong ito. Pareho ang itsura ng pekeng numero, kaya gamitin ang numerong nasa card ninyo."
+    }
+   ]
+  },
+  "call-daughter-store": {
+   "message": "Tumatawag: Hi Ma, si Maya po ito. Nasa grocery ako. Kailangan pa po ba ninyo ng gatas at itlog? Puwede ko pong idaan pauwi. Tawagan po ninyo ako kapag may oras kayo.",
+   "signs": [
+    {
+     "title": "Wala itong hinihinging mapanganib.",
+     "detail": "Walang emergency, bayad, o lihim. Mas mahalaga iyon kaysa pangalan sa screen o sa boses, dahil parehong maaaring pekein ang mga iyon."
+    },
+    {
+     "title": "Pang-araw-araw na gawain ito.",
+     "detail": "Normal sa kanya ang mag-alok na magdala ng groceries."
+    },
+    {
+     "title": "Matatawagan ninyo siya pabalik.",
+     "detail": "Kung tatawagan ninyo si Maya sa naka-save na numero, ang totoong Maya ang sasagot."
+    }
+   ],
+   "tip": "Kung may tawag mula sa kapamilya na parang kakaiba, ibaba ang telepono at tawagan siya pabalik sa numerong naka-save sa inyo."
+  }
+ }
+}

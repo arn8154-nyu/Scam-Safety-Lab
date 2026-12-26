@@ -1,0 +1,1180 @@
+{
+ "words": {
+  "langName": "Português",
+  "textSize": "Tamanho do texto",
+  "darkMode": "Modo escuro",
+  "language": "Idioma",
+  "homeTitle": "Pratique como reconhecer golpes em um lugar seguro",
+  "homeLead": "Estas mensagens e ligações são inventadas, então nada do que você tocar aqui pode lhe fazer mal. Decida se cada uma é segura ou suspeita e veja o que observar.",
+  "englishNote": "As mensagens, os e-mails e as ligações de prática estão em inglês, porque nos Estados Unidos os golpes costumam chegar em inglês. É bom se acostumar com a aparência e o som deles em inglês. Por enquanto, você pode usar o botão \"Traduzir\" para entendê-los. Se tiver dificuldade para ler em inglês, use a função de tradução do seu celular ou computador, ou um aplicativo ou site de tradução, para entender as mensagens reais que receber. Copie só o texto: não toque em nenhum link da mensagem.",
+  "start": "Começar a praticar",
+  "howSummary": "Como funciona?",
+  "how1": "Leia uma mensagem de texto ou um e-mail, ou ouça uma ligação, como na vida real.",
+  "how2": "Escolha {safe} ou {suspicious}.",
+  "how3": "Veja os sinais que revelam o golpe e o que fazer se receber algo parecido.",
+  "howNote": "Não há limite de tempo, e nada do que você escolher é salvo ou compartilhado.",
+  "safeOrSuspicious": "Segura ou suspeita?",
+  "home": "Início",
+  "messageCount": "Mensagem {i} de {n}",
+  "chipText": "Mensagem de texto",
+  "practiceNote": "A mensagem está em inglês, como chegaria ao seu celular.",
+  "question": "Esta mensagem é segura ou suspeita?",
+  "looksSafe": "Parece segura",
+  "seemsSuspicious": "Parece suspeita",
+  "noTimer": "Não tenha pressa. Não há limite de tempo.",
+  "from": "De:",
+  "scamRightTitle": "Muito bem. Isto é um golpe.",
+  "scamRightNote": "",
+  "scamWrongTitle": "Cuidado. Isto é um golpe.",
+  "scamWrongNote": "Golpes assim podem parecer reais. Veja o que o revela.",
+  "safeRightTitle": "Isso mesmo. Esta é segura.",
+  "safeRightNote": "",
+  "safeWrongTitle": "Não exatamente. Esta era segura.",
+  "safeWrongNote": "Ter cuidado é um bom hábito. Veja como dava para saber que esta mensagem era real.",
+  "youChose": "Você escolheu: {choice}",
+  "warningSigns": "Sinais de alerta",
+  "howYouCanTell": "Como saber",
+  "whatToDo": "O que fazer",
+  "stillNotSure": "Ainda tem dúvida?",
+  "next": "Próxima",
+  "seeResults": "Ver meus resultados",
+  "doneTitle": "Parabéns. Você terminou a prática.",
+  "scoreTotal": "Você acertou {right} de {total}",
+  "scamsCaught": "Golpes que você descobriu:",
+  "safeRecognized": "Mensagens seguras que você reconheceu:",
+  "ofN": "{a} de {b}",
+  "rememberTitle": "Uma coisa para lembrar",
+  "rememberText": "Se uma mensagem ou ligação apressar você, pedir que toque em um link, ou pedir dinheiro ou um código, pare. Entre em contato com a empresa por conta própria, usando um número ou site em que você já confia.",
+  "backHome": "Voltar ao início",
+  "loadError": "A prática não carregou. Verifique sua conexão com a internet e atualize a página.",
+  "langLoadError": "Esse idioma não carregou. Verifique sua conexão com a internet e escolha-o de novo.",
+  "translateMessage": "Traduzir esta mensagem",
+  "hideTranslation": "Ocultar a tradução",
+  "translationLabel": "Tradução em português",
+  "translationNote": "Lembre-se: uma mensagem, um e-mail ou uma ligação real chegaria em inglês. Se tiver dificuldade para entender, use a função de tradução do seu celular, ou um aplicativo ou site de tradução. Copie só o texto e não toque em nenhum link.",
+  "whyTitle": "Por que praticar?",
+  "why1": "Os golpistas mandam mensagens de texto e e-mails e fazem ligações fingindo ser um banco, uma empresa de entregas, o governo ou até alguém da família. Eles querem enganar você para que envie dinheiro ou informações pessoais.",
+  "why2": "Eles são muito comuns. Em 2024, o e-mail foi a forma mais comum de primeiro contato dos golpistas nos Estados Unidos, seguido de ligações e mensagens de texto. Só os golpes que começaram com uma mensagem de texto custaram 470 milhões de dólares às pessoas.",
+  "why3": "Praticar aqui, com exemplos inventados, ajuda você a perceber os sinais de alerta e a verificar uma mensagem ou ligação com segurança antes que uma de verdade chegue até você.",
+  "whySource": "Fonte: Federal Trade Commission (FTC, agência de proteção ao consumidor dos EUA), 2025.",
+  "lessonTitle": "Antes de começar: 4 sinais de alerta",
+  "lessonLead": "Mensagens, e-mails e ligações de golpe costumam ter pelo menos um destes sinais. Procure por eles sempre.",
+  "sign1Title": "Apressa ou assusta você.",
+  "sign1Text": "\"Aja em até 24 horas\", \"Sua conta está bloqueada\" ou \"Estou com problemas\". Os golpistas querem que você aja antes de parar para pensar.",
+  "sign2Title": "Quer que você toque em um link ou ligue para um número.",
+  "sign2Text": "Empresas de verdade costumam dizer para usar o aplicativo delas ou um número que você já tem. Um link ou número em uma mensagem ou e-mail inesperado é um sinal de perigo.",
+  "sign3Title": "Você não pediu isso.",
+  "sign3Text": "Você pediu que essa empresa entrasse em contato? Por exemplo, o correio dos EUA (U.S. Postal Service) só manda mensagem sobre uma encomenda se você se inscreveu para receber avisos com um número de rastreamento. Comprar pela internet não torna real uma mensagem de entrega.",
+  "sign4Title": "Pede cartões-presente, criptomoedas, transferências, códigos ou segredo.",
+  "sign4Text": "Os golpistas pedem pagamento com cartões-presente, criptomoedas, transferência ou um aplicativo como o Zelle, porque esse dinheiro é difícil de recuperar. Empresas e órgãos do governo de verdade não exigem isso. Seu banco não vai pedir sua senha nem um código por mensagem, e-mail ou telefone.",
+  "checkTitle": "O jeito seguro de verificar",
+  "checkText": "Não toque no link, não responda e não continue na ligação. Desligue ou feche a mensagem e entre em contato com a empresa ou pessoa por conta própria, usando um aplicativo, site ou número em que você já confia. O nome que aparece em ligações e e-mails pode ser falsificado.",
+  "realTitle": "Mensagens reais também existem",
+  "realText": "Lembretes de consulta, avisos de farmácia e extratos do banco muitas vezes são reais, por mensagem, e-mail ou telefone. Em geral, eles não apressam você, não pedem nada arriscado e indicam um número ou aplicativo que você já tem. Algumas mensagens também vêm com uma nota de \"Situação\". Leia-a primeiro: ela diz o que você já sabe, como uma consulta marcada ou o banco que você usa. Um golpe também pode combinar com a sua situação, então sempre verifique o que a mensagem pede que você faça.",
+  "lessonStart": "Tudo pronto. Começar a praticar.",
+  "reviewSigns": "Rever os 4 sinais de alerta",
+  "learnTitle": "Saiba mais e peça ajuda",
+  "learnForward": "Encaminhe mensagens de golpe para 7726 (os números formam a palavra SPAM). Esse passo gratuito ajuda sua operadora a bloquear mensagens parecidas.",
+  "learnReport": "Denunciar um golpe à FTC em ReportFraud.ftc.gov (em inglês)",
+  "learnGuide": "Ler o guia da FTC para reconhecer mensagens de golpe (em inglês)",
+  "learnHelpline": "Fale com alguém: linha de ajuda AARP Fraud Watch Network, 877-908-3360. É gratuita para todos, de segunda a sexta, das 8h às 20h (horário do leste dos EUA), e oferece tradução.",
+  "learnCall": "Ligar para 877-908-3360",
+  "roundMessageCount": "Rodada {r}, mensagem {i} de {n}",
+  "contextLabel": "Situação:",
+  "doneTitleRound": "Parabéns. Você terminou a rodada {r}.",
+  "retryNew": "Tentar de novo com {n} mensagens novas",
+  "retryMix": "Praticar de novo com outra mistura",
+  "chooseTitle": "O que você quer praticar?",
+  "typeTexts": "Mensagens de texto",
+  "typeEmails": "E-mails",
+  "typeCalls": "Ligações telefônicas",
+  "typeMix": "Uma mistura dos três",
+  "countTexts": "{n} mensagens",
+  "countEmails": "{n} e-mails",
+  "countCalls": "{n} ligações",
+  "countMix": "{n} mensagens, e-mails e ligações",
+  "homeTime": "Cada uma leva cerca de 10 a 15 minutos.",
+  "brandNote": "Nomes de empresas reais, como Chase, Capital One, CVS e Walgreens, aparecem só para mostrar como mensagens reais e falsas podem ser. Este aplicativo não tem ligação com essas empresas, e as mensagens e ligações de prática são inventadas.",
+  "chipEmail": "E-mail",
+  "chipCall": "Ligação telefônica",
+  "questionEmail": "Este e-mail é seguro ou suspeito?",
+  "questionCall": "Esta ligação é segura ou suspeita?",
+  "emailCount": "E-mail {i} de {n}",
+  "callCount": "Ligação {i} de {n}",
+  "mixCount": "Prática {i} de {n}",
+  "practiceNoteEmail": "O e-mail está em inglês, como chegaria para você.",
+  "practiceNoteCall": "A ligação está em inglês, como você a ouviria.",
+  "incomingCall": "Ligação recebida",
+  "whatCallerSays": "O que você ouve:",
+  "listen": "Ouvir a ligação",
+  "stopListening": "Parar",
+  "listenNote": "A ligação é lida em voz alta, em inglês, pela voz do seu aparelho.",
+  "translateCall": "Traduzir esta ligação",
+  "retryMixTexts": "Praticar de novo com uma mistura de mensagens",
+  "retrySame": "Praticar estas de novo, em outra ordem",
+  "subjectLabel": "Assunto:",
+  "contextRecall": "Lembre-se da situação:",
+  "tabsLabel": "Seções",
+  "tabPractice": "Praticar",
+  "tabLearn": "Aprender",
+  "homeLearnLink": "É sua primeira vez? Leia antes sobre os golpes comuns",
+  "learnPageTitle": "Aprenda sobre golpes",
+  "learnPageLead": "Leia no seu ritmo. Nada aqui é uma prova. Quando quiser, use o que aprendeu com mensagens inventadas na aba Praticar.",
+  "learnListen": "Ler esta parte em voz alta",
+  "learnStop": "Parar a leitura",
+  "learnTypesTitle": "Golpes comuns que vale conhecer",
+  "learnTypesLead": "Os golpistas fingem ser alguém em quem você confia. Estes são alguns dos truques mais comuns, por mensagem, e-mail ou telefone.",
+  "type1Title": "Alertas de banco e de conta",
+  "type1Text": "Uma mensagem diz que sua conta está bloqueada ou que há uma cobrança estranha e pede que você toque em um link, ligue para um número ou informe um código. Seu banco não vai pedir sua senha nem um código desse jeito.",
+  "type2Title": "Problemas falsos de entrega",
+  "type2Text": "Uma mensagem diz que uma encomenda não pode ser entregue e pede que você pague uma pequena taxa ou atualize seu endereço por um link. Funciona porque muita gente compra pela internet.",
+  "type3Title": "Medicare e plano de saúde",
+  "type3Text": "Alguém oferece um novo cartão do Medicare, equipamento médico grátis ou um reembolso e depois pede seu número do Medicare ou do Social Security. O Medicare não vai ligar do nada para pedir suas informações pessoais.",
+  "type4Title": "Suporte técnico",
+  "type4Text": "Uma janela na tela, um e-mail ou uma ligação diz que seu computador tem um vírus e dá um número para ligar. Eles querem entrar no seu computador ou cobrar por um conserto falso. Empresas de tecnologia de verdade não entram em contato assim.",
+  "type5Title": "Ligações de emergência na família",
+  "type5Text": "Alguém liga dizendo que um neto ou outro parente está com problemas e precisa de dinheiro agora, e pede que você guarde segredo. Até vozes podem ser copiadas com inteligência artificial. Desligue e ligue para seu parente em um número que você conhece.",
+  "type6Title": "Contas e faturas falsas",
+  "type6Text": "Um e-mail diz que você foi cobrado por um pedido ou assinatura que não reconhece e dá um número para cancelar. O número leva a um golpista, que pede os dados do seu cartão ou acesso ao seu computador.",
+  "learnSignsTitle": "4 sinais de alerta para observar",
+  "learnSignsLead": "A maioria dos golpes tem pelo menos um destes sinais. Quanto mais sinais você notar, mais cuidado deve ter.",
+  "learnCheckTitle": "Como verificar se uma mensagem é real",
+  "learnCheckLead": "Você não precisa adivinhar. Verifique por conta própria, sem usar nada do que está na mensagem.",
+  "check1": "Pare. Não toque em links, não responda e não ligue para um número que está na mensagem.",
+  "check2": "Encontre o contato por conta própria: o número no verso do seu cartão, uma conta ou extrato, ou o aplicativo ou site oficial da empresa.",
+  "check3": "Ligue ou entre por esse caminho e pergunte se a mensagem é real.",
+  "check4": "Em uma emergência na família, ligue direto para a pessoa ou para outro parente.",
+  "learnRealNote": "Muitas mensagens são reais, como lembretes de consulta, avisos de farmácia e avisos de entrega que você pediu. Verificar desse jeito também permite confiar nas que são reais.",
+  "learnOopsTitle": "Se você já clicou, respondeu ou pagou",
+  "learnOopsLead": "Não tenha vergonha. Os golpes enganam pessoas cuidadosas todos os dias. Agir rápido dá a melhor chance de evitar mais prejuízo.",
+  "oops1Title": "Pagou com cartão de crédito ou débito?",
+  "oops1Text": "Ligue logo para o banco ou a empresa do cartão, no número do verso do cartão, e peça para cancelar ou estornar a cobrança.",
+  "oops2Title": "Pagou com cartão-presente?",
+  "oops2Text": "Ligue para a empresa do cartão-presente no número que está nele e peça reembolso. Guarde o cartão e o recibo.",
+  "oops3Title": "Enviou dinheiro por transferência ou aplicativo de pagamento?",
+  "oops3Text": "Entre em contato logo com a empresa (por exemplo, Western Union, MoneyGram ou seu banco, no caso do Zelle) e peça para desfazer o envio.",
+  "oops4Title": "Informou uma senha?",
+  "oops4Text": "Troque-a, e troque também em qualquer outro lugar onde use a mesma senha. Ative a verificação em duas etapas, se puder.",
+  "oops5Title": "Informou seu número do Social Security?",
+  "oops5Text": "Acesse IdentityTheft.gov para ver um plano de recuperação passo a passo (em inglês).",
+  "oops5Link": "Abrir IdentityTheft.gov",
+  "oops6Title": "Deixou alguém entrar no seu computador?",
+  "oops6Text": "Atualize seu programa de segurança, faça uma verificação e troque suas senhas.",
+  "oops7Title": "Conte a alguém de confiança.",
+  "oops7Text": "Conversar ajuda, e você não precisa resolver tudo sem apoio.",
+  "learnOopsGuide": "Ler o guia da FTC: o que fazer se você caiu em um golpe (em inglês)",
+  "learnHelpTitle": "Denuncie e peça ajuda",
+  "learnReadyTitle": "Vamos praticar?",
+  "learnReadyText": "Use o que aprendeu com mensagens, e-mails e ligações inventados. Nada do que você tocar pode lhe fazer mal.",
+  "learnReadyBtn": "Ir para a prática",
+  "learnSources": "Fontes: Federal Trade Commission (FTC), Medicare.gov e AARP.",
+  "type7Title": "Ofertas de investimento e criptomoedas",
+  "type7Text": "Alguém que você conheceu pela internet ou por mensagem promete ganhos altos e seguros, muitas vezes em criptomoedas, e mostra um site onde seu dinheiro parece crescer. Quando você tenta sacar, surgem taxas ou desculpas. Investimentos reais nunca garantem lucro. Converse com alguém de confiança antes de investir.",
+  "type8Title": "Golpes amorosos",
+  "type8Text": "Alguém que você conheceu pela internet, muitas vezes em uma rede social ou site de namoro, cria uma relação próxima durante semanas, mas nunca encontra você pessoalmente. Depois precisa de dinheiro para uma emergência, uma viagem ou um investimento. Nunca mande dinheiro para alguém que você não conheceu pessoalmente.",
+  "langNote": "Esta tradução em português ainda não foi revisada por uma pessoa fluente em português. Se algo não estiver claro, siga o texto em inglês.",
+  "nextStepTitle": "O que você faria em seguida?",
+  "stepGoodTitle": "Seu próximo passo é bom.",
+  "stepWeakTitle": "Há um próximo passo melhor.",
+  "stepRiskyTitle": "Seu próximo passo não é seguro.",
+  "doInstead": "Faça isto:",
+  "goodSteps": "Bons próximos passos:",
+  "stepsReviewTitle": "Próximos passos para lembrar"
+ },
+ "items": {
+  "delivery-hold": {
+   "context": "Você comprou um presente pela internet há alguns dias e está esperando a entrega.",
+   "message": "PostTrack Delivery: Sua encomenda está retida por causa de um endereço incompleto. Atualize em até 24 horas ou ela será devolvida: posttrack-redeliver.info",
+   "signs": [
+    {
+     "title": "Apressa você.",
+     "detail": "\"Within 24 hours or it will be returned\" (em até 24 horas ou será devolvida) serve para fazer você agir antes de pensar."
+    },
+    {
+     "title": "O link é estranho.",
+     "detail": "Não é o site verdadeiro da empresa de entregas."
+    },
+    {
+     "title": "Você não pediu isso.",
+     "detail": "As empresas de entrega só mandam mensagem sobre um problema se você se inscreveu para receber avisos. Esperar uma encomenda não torna a mensagem real."
+    },
+    {
+     "title": "Esperar uma encomenda não a torna real.",
+     "detail": "Os golpistas mandam avisos falsos de entrega para muita gente, sabendo que muitos estão esperando algo. Confira o número de rastreamento no aplicativo da loja ou da transportadora."
+    }
+   ],
+   "tip": "Não toque no link. Abra o aplicativo da empresa de entregas, ou digite você mesmo o endereço do site, e coloque ali seu número de rastreamento.",
+   "nextSteps": [
+    {
+     "label": "Tocar no link e corrigir o endereço",
+     "note": "A página pediria o número do seu cartão."
+    },
+    {
+     "label": "Conferir o pedido no aplicativo da loja",
+     "note": "A loja sabe onde sua encomenda realmente está."
+    },
+    {
+     "label": "Responder e perguntar o que há de errado",
+     "note": "Responder mostra ao golpista que seu número funciona."
+    }
+   ]
+  },
+  "doctor-reminder": {
+   "message": "Lembrete: Você tem uma consulta com o Dr. Patel na quinta, 5 de novembro, às 10h30. Responda C para confirmar ou ligue para o consultório no número do seu cartão de consulta.",
+   "signs": [
+    {
+     "title": "Você já esperava.",
+     "detail": "É sobre uma consulta que você marcou."
+    },
+    {
+     "title": "Não pede nada arriscado.",
+     "detail": "Nem dinheiro, nem senhas, nem dados pessoais."
+    },
+    {
+     "title": "Não exige que você toque em nada.",
+     "detail": "Indica um número que você já tem. Mesmo que um lembrete real tivesse um link, você poderia ligar para o consultório."
+    },
+    {
+     "title": "Um número comum pode ser normal.",
+     "detail": "Muitos consultórios mandam mensagens de um número comum. O importante é que combine com sua consulta e não peça nada arriscado."
+    }
+   ],
+   "tip": "Ligue para o consultório no número do seu cartão de consulta, não em um número que veio na mensagem."
+  },
+  "toll-unpaid": {
+   "message": "MetroPass Tolls: Você tem um pedágio em aberto de $6.99. Pague até 6 de novembro para evitar multa de $50 e bloqueio da sua carteira de motorista: metropass-tollpay.com",
+   "signs": [
+    {
+     "title": "Uma conta pequena com uma grande ameaça.",
+     "detail": "$6.99 parece fácil de pagar, e a ameaça sobre sua carteira serve para assustar você e fazê-lo pagar rápido."
+    },
+    {
+     "title": "O link não é oficial.",
+     "detail": "Não é o site verdadeiro da empresa de pedágio. Contas reais dizem para entrar na sua conta ou usar o número do seu extrato."
+    },
+    {
+     "title": "O nome no topo pode ser falsificado.",
+     "detail": "Os golpistas podem fazer a mensagem mostrar qualquer nome. Verifique você mesmo com a empresa de pedágio."
+    }
+   ],
+   "tip": "Não toque no link. Se achar que deve um pedágio, entre você mesmo no site da empresa de pedágio ou ligue para o número do seu extrato."
+  },
+  "package-delivered": {
+   "context": "Você comprou algo pela internet e se inscreveu para receber avisos da PostTrack com seu número de rastreamento.",
+   "message": "PostTrack: Sua encomenda 9400 1118 9922 3456 7811 00 foi entregue às 14h14 na sua caixa de correio ou perto dela. Responda STOP para cancelar os avisos.",
+   "signs": [
+    {
+     "title": "Você se inscreveu.",
+     "detail": "Você pediu avisos com seu número de rastreamento, e a mensagem mostra esse número."
+    },
+    {
+     "title": "Só dá uma notícia.",
+     "detail": "Não pede que você corrija, pague ou atualize nada."
+    },
+    {
+     "title": "Você não precisa de link para conferir.",
+     "detail": "Mensagens reais de entrega às vezes trazem um link de rastreamento, mas você nunca é obrigado a usá-lo. Pode conferir a encomenda no aplicativo da empresa."
+    }
+   ],
+   "tip": "Uma mensagem falsa de entrega pode ser muito parecida com esta. A diferença: esta é esperada, mostra seu número de rastreamento e não pede nada. Se tiver dúvida, confira o número no aplicativo da empresa."
+  },
+  "bank-locked": {
+   "context": "Você tem uma conta-corrente no Chase.",
+   "message": "ALERTA Chase: Sua conta está bloqueada por atividade incomum. Verifique sua identidade agora em chase-account-verify.info",
+   "signs": [
+    {
+     "title": "Assusta você.",
+     "detail": "Diz que sua conta está bloqueada para você entrar em pânico."
+    },
+    {
+     "title": "Empurra você para um link.",
+     "detail": "Quer que você \"verifique\" seus dados em um site que ela escolheu."
+    },
+    {
+     "title": "Os bancos não fazem assim.",
+     "detail": "Bancos de verdade não pedem que você entre na conta por um link em uma mensagem."
+    },
+    {
+     "title": "O nome no topo pode ser falsificado.",
+     "detail": "Os golpistas podem mostrar o nome de um banco, às vezes até na mesma conversa das mensagens reais. Ter conta lá não torna a mensagem real. Verifique você mesmo no aplicativo."
+    }
+   ],
+   "tip": "Não toque no link. Ligue para o número no verso do seu cartão, ou abra você mesmo o aplicativo do banco, e pergunte se há algum problema."
+  },
+  "signin-code": {
+   "context": "Você acabou de abrir o aplicativo do seu banco e está entrando na conta.",
+   "message": "Chase: Seu código de acesso é 482913. Ele expira em 10 minutos. Não informe este código a ninguém. Nunca vamos ligar para pedi-lo.",
+   "signs": [
+    {
+     "title": "Você acabou de pedir.",
+     "detail": "Chegou bem na hora em que você estava entrando no aplicativo."
+    },
+    {
+     "title": "Avisa para manter segredo.",
+     "detail": "Códigos reais dizem para nunca compartilhá-los. Já os golpistas pedem que você leia o código para eles."
+    },
+    {
+     "title": "O limite de tempo é normal aqui.",
+     "detail": "Um código que expira é uma proteção para algo que você começou. Não é pressão para fazer outra coisa."
+    }
+   ],
+   "tip": "Digite o código só no aplicativo que você mesmo abriu. Se receber um código que não pediu, não o informe. Alguém pode estar tentando entrar na sua conta.",
+   "nextSteps": [
+    {
+     "label": "Digitar o código no aplicativo do banco",
+     "note": "Você pediu este código ao entrar. O aplicativo que você abriu é o único lugar para ele."
+    },
+    {
+     "label": "Responder com o código para confirmar",
+     "note": "Um banco nunca precisa que você mande um código de volta. Nunca informe um código a ninguém."
+    },
+    {
+     "label": "Ler o código para alguém do banco que ligou",
+     "note": "Um banco de verdade não liga para pedir isso. Quem pede um código está tentando entrar na sua conta."
+    }
+   ]
+  },
+  "pharmacy-pickup": {
+   "message": "CVS Pharmacy: Sua receita está pronta para retirada na nossa loja da Main St. Dúvidas? Ligue para sua loja. Responda STOP para não receber mais.",
+   "signs": [
+    {
+     "title": "Combina com algo que você espera.",
+     "detail": "Você sabe quando tem um remédio para retirar."
+    },
+    {
+     "title": "Não há nada para tocar ou pagar.",
+     "detail": "Sem link, sem pagamento e sem prazo."
+    },
+    {
+     "title": "Manda você a um lugar conhecido.",
+     "detail": "Indica uma loja que você já usa."
+    }
+   ],
+   "tip": "Ligue para a farmácia no número que está no frasco do seu remédio."
+  },
+  "fake-order": {
+   "context": "Você às vezes compra na ShopNow.",
+   "message": "ShopNow: Seu pedido de um notebook de $1,249.99 foi feito e será enviado hoje. Se você não fez esta compra, ligue agora para nossa equipe antifraude: (555) 410-2286.",
+   "signs": [
+    {
+     "title": "Assusta você com dinheiro.",
+     "detail": "Uma compra grande que você não fez serve para causar pânico e fazer você ligar na hora."
+    },
+    {
+     "title": "Dá um número para ligar.",
+     "detail": "O número da mensagem leva ao golpista, que pode pedir os dados do seu cartão ou da sua conta."
+    },
+    {
+     "title": "Você pode verificar sem a mensagem.",
+     "detail": "Pedidos reais aparecem no aplicativo ou site da loja, que você mesmo pode abrir."
+    },
+    {
+     "title": "Comprar lá não a torna real.",
+     "detail": "Os golpistas usam nomes de lojas grandes porque muita gente compra nelas. Confira seus pedidos no aplicativo, não ligando para o número da mensagem."
+    }
+   ],
+   "tip": "Não ligue para o número da mensagem. Abra você mesmo o aplicativo ou site da loja e veja seus pedidos. Se ainda estiver com receio, ligue para o número no verso do seu cartão.",
+   "nextSteps": [
+    {
+     "label": "Ligar para o número e cancelar o pedido",
+     "note": "Esse número leva ao golpista, que vai pedir os dados do seu cartão ou banco."
+    },
+    {
+     "label": "Responder que não fez o pedido",
+     "note": "Responder mostra ao golpista que seu número funciona, e ele vai continuar tentando."
+    },
+    {
+     "label": "Procurar o pedido no aplicativo da ShopNow",
+     "note": "Se o notebook não está nos seus pedidos, ninguém comprou um com a sua conta."
+    }
+   ]
+  },
+  "grandchild-bail": {
+   "message": "Vó, sou eu. Perdi meu celular e estou usando o de um amigo. Estou com problemas e preciso de $900 para a fiança. Por favor, não conta para a mamãe. Você pode comprar cartões-presente da Target e me mandar os números?",
+   "signs": [
+    {
+     "title": "É uma emergência.",
+     "detail": "Uma crise repentina empurra você a agir antes de poder verificar."
+    },
+    {
+     "title": "Pede que você guarde segredo.",
+     "detail": "\"Don't tell Mom\" (não conta para a mamãe) impede você de perguntar a alguém que poderia ajudar."
+    },
+    {
+     "title": "Pede cartões-presente.",
+     "detail": "Pessoas e empresas de verdade nunca pedem cartões-presente para fiança ou contas."
+    }
+   ],
+   "tip": "Não responda nem envie nada. Ligue para seu neto ou outro parente em um número que você já tem."
+  },
+  "daughter-late": {
+   "context": "Sua filha Maya está salva nos contatos do seu celular. Vocês combinaram de jantar hoje à noite.",
+   "message": "Oi, mãe, vou me atrasar uns 20 minutos. Chego na sua casa por volta das 19h20. Quer que eu compre alguma coisa no caminho?",
+   "signs": [
+    {
+     "title": "Não pede nada arriscado.",
+     "detail": "Sem dinheiro, sem cartões-presente, sem segredos e sem número novo. Isso importa mais do que o nome no topo, que pode ser falsificado."
+    },
+    {
+     "title": "Combina com seus planos.",
+     "detail": "Você sabia que ela viria hoje à noite."
+    },
+    {
+     "title": "É fácil verificar.",
+     "detail": "Ligue para a Maya no número que você já tem."
+    }
+   ],
+   "tip": "Se um parente pedir dinheiro por mensagem algum dia, ligue para o número que você já tem antes de fazer qualquer coisa.",
+   "nextSteps": [
+    {
+     "label": "Responder à Maya",
+     "note": "Combina com seus planos e não pede nada arriscado, então uma resposta normal está bem."
+    },
+    {
+     "label": "Ligar para a Maya no número salvo",
+     "note": "Isso sempre funciona. Aqui não era preciso ligar, mas é um bom hábito quando algo parece estranho."
+    },
+    {
+     "label": "Ignorar, caso seja um golpe",
+     "note": "Combina com seus planos e não pede nada arriscado. Ignorar todas as mensagens faz você perder as reais."
+    }
+   ]
+  },
+  "prize-giftcard": {
+   "message": "FreshMart: Parabéns! Você ganhou um cartão-presente de $500 no nosso sorteio de clientes. Resgate em até 48 horas em freshmart-rewards.net. Há uma taxa de envio de $4.95.",
+   "signs": [
+    {
+     "title": "Você ganhou algo de que não participou.",
+     "detail": "Um prêmio do nada é um truque comum. Você entrou em algum sorteio?"
+    },
+    {
+     "title": "Você precisa pagar para receber.",
+     "detail": "Um prêmio de verdade não custa dinheiro. A pequena taxa é o jeito de conseguir o número do seu cartão."
+    },
+    {
+     "title": "Apressa você para um link.",
+     "detail": "\"Within 48 hours\" (em até 48 horas) e um site estranho empurram você a agir antes de verificar."
+    }
+   ],
+   "tip": "Não toque no link nem pague nenhuma taxa. Para saber se uma loja está fazendo uma promoção, veja o site oficial ou pergunte na loja."
+  },
+  "bank-statement": {
+   "message": "Chase: Seu extrato mensal está pronto. Entre no aplicativo do Chase para vê-lo. Nunca vamos pedir sua senha por mensagem.",
+   "signs": [
+    {
+     "title": "É rotina.",
+     "detail": "É um aviso que você recebe todo mês."
+    },
+    {
+     "title": "Manda você ao seu próprio aplicativo.",
+     "detail": "Diz para usar o aplicativo que você já tem. Mesmo quando a mensagem de um banco traz um link, abrir o aplicativo por conta própria é mais seguro."
+    },
+    {
+     "title": "Não pede nada.",
+     "detail": "Nem senha, nem pagamento, nem dados pessoais."
+    }
+   ],
+   "tip": "Abra você mesmo o aplicativo do seu banco ou ligue para o número no verso do seu cartão."
+  },
+  "parcel-fee": {
+   "context": "Você está esperando uma encomenda esta semana.",
+   "message": "ParcelPoint: Tentamos entregar sua encomenda hoje, mas não havia ninguém em casa. É preciso pagar uma taxa de reentrega de $1.99. Agende uma nova entrega aqui: parcelpoint-redelivery.co",
+   "signs": [
+    {
+     "title": "Pede uma pequena taxa.",
+     "detail": "Pedir $1.99 parece inofensivo, mas o objetivo real é o número do seu cartão."
+    },
+    {
+     "title": "O link não é o site da empresa.",
+     "detail": "Empresas de entrega de verdade deixam um aviso ou permitem reagendar no próprio aplicativo."
+    },
+    {
+     "title": "Você não pediu isso.",
+     "detail": "Veio de um endereço de e-mail e não de um número de telefone, e você nunca pediu mensagens a essa empresa."
+    },
+    {
+     "title": "Esperar uma encomenda não a torna real.",
+     "detail": "Mensagens falsas de reentrega vão para muita gente ao mesmo tempo, na esperança de que alguém esteja esperando uma entrega. Cobrar taxa de reentrega por mensagem é um truque comum."
+    }
+   ],
+   "tip": "Não toque no link nem pague. Confira seu número de rastreamento no aplicativo da loja ou da transportadora, ou procure um aviso de papel na sua porta."
+  },
+  "shopnow-delivery": {
+   "context": "Você comprou um par de sapatos na ShopNow há dois dias.",
+   "message": "ShopNow: Seu pedido #4471 ($38.50) saiu para entrega e deve chegar até as 20h de hoje. Para acompanhar, abra o aplicativo da ShopNow ou acesse shopnow.com e escolha Seus pedidos.",
+   "signs": [
+    {
+     "title": "Combina com um pedido real.",
+     "detail": "Você realmente comprou algo nessa loja."
+    },
+    {
+     "title": "Você pode conferir sem a mensagem.",
+     "detail": "Abra você mesmo o aplicativo da ShopNow e procure o pedido #4471. Você nunca precisa usar o endereço de site de uma mensagem."
+    },
+    {
+     "title": "Não pede nada.",
+     "detail": "Sem pagamento, sem taxa e sem dados pessoais."
+    }
+   ],
+   "tip": "Mensagens falsas da ShopNow usam o mesmo nome, mas falam de pedidos que você nunca fez e pedem que você ligue ou toque em algo. Na dúvida, abra o aplicativo por conta própria.",
+   "nextSteps": [
+    {
+     "label": "Responder e perguntar se é real",
+     "note": "Perguntar não verifica nada. Um golpista também diria que sim."
+    },
+    {
+     "label": "Abrir o aplicativo da ShopNow para acompanhar",
+     "note": "Você chega à loja verdadeira, não importa quem mandou a mensagem."
+    },
+    {
+     "label": "Tocar no endereço do site na mensagem",
+     "note": "Este era real. Uma mensagem falsa pode ter a mesma aparência, então usar o aplicativo é o hábito mais seguro."
+    }
+   ]
+  },
+  "wrong-number": {
+   "message": "Oi, Linda! Aqui é o Kevin, do centro comunitário. Nosso almoço de sábado ainda está de pé?",
+   "signs": [
+    {
+     "title": "Uma mensagem simpática de um estranho.",
+     "detail": "Você não conhece nenhum Kevin, e seu nome não é Linda. Parece número errado."
+    },
+    {
+     "title": "Está tentando puxar conversa.",
+     "detail": "Os golpistas mandam mensagens de \"número errado\" para começar a conversar, ganhar confiança aos poucos e depois pedir dinheiro ou investimentos."
+    },
+    {
+     "title": "Responder mostra que seu número funciona.",
+     "detail": "Mesmo uma resposta educada como \"número errado\" pode trazer mais mensagens de golpe."
+    }
+   ],
+   "tip": "Não responda. Apague a mensagem, ou bloqueie e denuncie o número.",
+   "nextSteps": [
+    {
+     "label": "Responder que é número errado",
+     "note": "Parece educado, mas uma resposta é o que o golpista quer. Ela inicia uma conversa."
+    },
+    {
+     "label": "Apagar sem responder",
+     "note": "Você não conhece essa pessoa e não deve resposta a um estranho."
+    },
+    {
+     "label": "Perguntar quem deu seu número",
+     "note": "Qualquer resposta mostra ao golpista que seu número funciona e que talvez você continue conversando."
+    }
+   ]
+  },
+  "bank-purchase": {
+   "context": "Você acabou de fazer compras na GreenGrocer com seu cartão de débito do Chase.",
+   "message": "Chase: Uma compra de $86.12 na GreenGrocer foi feita com seu cartão final 4417. Você não precisa fazer nada. Dúvidas? Ligue para o número no verso do seu cartão.",
+   "signs": [
+    {
+     "title": "Combina com o que você acabou de fazer.",
+     "detail": "Você realmente fez compras nesse valor."
+    },
+    {
+     "title": "Diz que você não precisa fazer nada.",
+     "detail": "Não apressa você nem pede nada."
+    },
+    {
+     "title": "Indica um número que você já tem.",
+     "detail": "O número no verso do seu cartão é confiável."
+    }
+   ],
+   "tip": "Avisos de compra como este ajudam você a descobrir fraudes. Se receber um aviso de algo que não comprou, ligue para o número no verso do seu cartão, não para um número da mensagem.",
+   "nextSteps": [
+    {
+     "label": "Cancelar seu cartão na hora",
+     "note": "Você fez esta compra, então não há nada errado. Se não tivesse feito, ligar para o número do cartão seria o certo."
+    },
+    {
+     "label": "Responder com o número do cartão para confirmar",
+     "note": "Nunca mande o número do cartão por mensagem. A mensagem não pediu, e um banco de verdade não vai pedir."
+    },
+    {
+     "label": "Não fazer nada, já que você fez a compra",
+     "note": "O aviso combina com o que você comprou e diz que não é preciso fazer nada."
+    }
+   ]
+  },
+  "utility-shutoff": {
+   "context": "Você tem uma conta na BrightGrid Energy.",
+   "message": "BrightGrid Energy: ÚLTIMO AVISO. Sua luz será cortada HOJE às 16h por falta de pagamento de $214.50. Para evitar o corte, pague agora com um cartão-presente. Ligue para (555) 380-9142.",
+   "signs": [
+    {
+     "title": "Ameaça você com um prazo para hoje.",
+     "detail": "\"Shut off TODAY\" (cortada HOJE) serve para você entrar em pânico e pagar sem verificar."
+    },
+    {
+     "title": "Quer pagamento com cartão-presente.",
+     "detail": "Empresas de luz de verdade nunca pedem pagamento com cartões-presente."
+    },
+    {
+     "title": "Dá um número próprio para ligar.",
+     "detail": "O número da mensagem leva ao golpista, não à sua empresa de luz."
+    },
+    {
+     "title": "Ser cliente não a torna real.",
+     "detail": "Os golpistas escolhem nomes de grandes empresas porque muita gente tem conta nelas. Uma empresa de verdade não exige cartões-presente."
+    }
+   ],
+   "tip": "Não ligue para o número da mensagem. Veja sua última conta ou o aplicativo da empresa e ligue para o número que está lá para conferir."
+  },
+  "utility-bill": {
+   "context": "Você tem uma conta na BrightGrid Energy e se inscreveu para receber lembretes de conta por mensagem.",
+   "message": "BrightGrid Energy: Sua conta de novembro, de $72.18, está pronta e vence em 20 de novembro. Você pode pagar no aplicativo da BrightGrid, pelo correio ou ligando para o número impresso na sua conta.",
+   "signs": [
+    {
+     "title": "Você se inscreveu.",
+     "detail": "Você pediu lembretes de conta, e o valor parece normal."
+    },
+    {
+     "title": "Dá tempo a você.",
+     "detail": "Faltam semanas para o vencimento. Não há ameaça de corte."
+    },
+    {
+     "title": "Indica lugares em que você já confia.",
+     "detail": "Seu aplicativo ou o número impresso na sua conta, não um link nem um número novo."
+    }
+   ],
+   "tip": "Uma conta falsa da mesma empresa poderia ameaçar cortar sua luz hoje ou pedir cartões-presente. Esta, que é real, dá tempo e manda você ao aplicativo ou à sua conta."
+  },
+  "class-change": {
+   "context": "Você se inscreveu em uma aula de ioga na cadeira no Eastside Community Center.",
+   "message": "Eastside Community Center: Nesta semana, a aula de ioga na cadeira passa para quinta às 10h por causa do feriado. A programação completa de dezembro está em eastsidecc.org. Até lá!",
+   "signs": [
+    {
+     "title": "É sobre algo em que você se inscreveu.",
+     "detail": "Você se inscreveu nesta aula."
+    },
+    {
+     "title": "Só informa.",
+     "detail": "É uma mudança de horário. Cita o site do centro, mas você também pode ligar ou perguntar na recepção."
+    },
+    {
+     "title": "Nada é urgente ou assustador.",
+     "detail": "Não há ameaça, prêmio nem pedido de dados pessoais."
+    },
+    {
+     "title": "Um número comum pode ser normal.",
+     "detail": "Escritórios pequenos e grupos comunitários costumam mandar mensagens de um número comum. Esta combina com uma aula em que você se inscreveu e não pede nada."
+    }
+   ],
+   "tip": "Se tiver dúvida sobre uma mensagem assim, ligue para o centro no número do folheto ou do site dele."
+  },
+  "job-offer": {
+   "message": "Oi, sou a Rachel, da BrightPath Staffing. Temos um trabalho remoto de meio período para você: é só curtir e avaliar produtos na internet e ganhar de $300 a $500 por dia. Responda YES para começar!",
+   "signs": [
+    {
+     "title": "Um trabalho a que você nunca se candidatou.",
+     "detail": "Empregadores de verdade não mandam ofertas de trabalho a estranhos do nada."
+    },
+    {
+     "title": "O pagamento é bom demais para um trabalho fácil.",
+     "detail": "Centenas de dólares por dia por simples cliques é um truque comum, chamado golpe das tarefas."
+    },
+    {
+     "title": "Pede que você responda.",
+     "detail": "Responder inicia uma conversa que costuma terminar com um pedido de dinheiro para \"liberar\" seus ganhos."
+    }
+   ],
+   "tip": "Não responda. Se estiver procurando trabalho, candidate-se pelo site oficial da empresa ou por um site de empregos em que você confia."
+  },
+  "new-number": {
+   "message": "Oi, mãe, sou eu. Meu celular caiu e este é meu número novo. Você pode me ajudar a pagar uma conta hoje? Eu devolvo neste fim de semana.",
+   "signs": [
+    {
+     "title": "Um \"número novo\" sem nome.",
+     "detail": "Não diz quem é. Os golpistas esperam que você mesmo complete com um nome."
+    },
+    {
+     "title": "Pede dinheiro logo.",
+     "detail": "Um número novo junto com um pedido de dinheiro na mesma mensagem é um truque clássico."
+    },
+    {
+     "title": "É urgente.",
+     "detail": "\"Today\" (hoje) empurra você a pagar antes de verificar com seu parente de verdade."
+    }
+   ],
+   "tip": "Não mande dinheiro nem salve o número. Ligue para seu filho ou filha no número que você já tem e pergunte se trocou de celular.",
+   "nextSteps": [
+    {
+     "label": "Fazer uma pergunta que só seu filho ou filha saberia",
+     "note": "Os golpistas acham detalhes da família na internet, então uma resposta certa não é prova. Ligar para o número antigo é."
+    },
+    {
+     "label": "Salvar o número novo com o nome do seu filho ou filha",
+     "note": "Se for um golpista, as próximas mensagens dele apareceriam com o nome do seu filho ou filha."
+    },
+    {
+     "label": "Ligar para seu filho ou filha no número antigo",
+     "note": "Se atender no número antigo, você sabe que a mensagem é falsa."
+    }
+   ]
+  },
+  "son-call": {
+   "message": "Oi, mãe, me liga quando puder. Sem pressa. Quero falar sobre os planos para o Dia de Ação de Graças.",
+   "signs": [
+    {
+     "title": "Você pode verificar ligando para ele.",
+     "detail": "Um nome na tela pode ser falsificado, mas ligar você mesmo para o Daniel, no número salvo, leva até ele."
+    },
+    {
+     "title": "Diz \"sem pressa\".",
+     "detail": "Não há pressão nem emergência."
+    },
+    {
+     "title": "Não pede nada.",
+     "detail": "Sem dinheiro, sem cartões-presente, sem códigos e sem segredos."
+    }
+   ],
+   "tip": "Ligue para o Daniel no número que você tem salvo. Isso funciona mesmo se uma mensagem for falsa, porque você fala com a pessoa real."
+  },
+  "benefits-threat": {
+   "context": "Você tem Medicare.",
+   "message": "U.S. Benefits Office: Seu cartão do Medicare será desativado em 24 horas. Ligue agora para 1-555-207-4410 e confirme seu número do Social Security.",
+   "signs": [
+    {
+     "title": "Finge ser o governo.",
+     "detail": "Órgãos como o Medicare e o Social Security não mandam mensagens inesperadas pedindo informações pessoais."
+    },
+    {
+     "title": "Pede seu número do Social Security.",
+     "detail": "Nunca informe esse número a quem entrou em contato com você primeiro."
+    },
+    {
+     "title": "Ameaça seus benefícios.",
+     "detail": "\"Deactivated in 24 hours\" (desativado em 24 horas) serve para assustar você e fazê-lo ligar rápido."
+    },
+    {
+     "title": "Ter Medicare não a torna real.",
+     "detail": "Os golpistas miram quem tem Medicare porque são muitas pessoas. O Medicare não vai mandar mensagem pedindo seu número do Social Security."
+    }
+   ],
+   "tip": "Não ligue para o número da mensagem. Se estiver com receio, ligue você mesmo para o Medicare: 1-800-MEDICARE (1-800-633-4227)."
+  },
+  "pharmacy-flu": {
+   "context": "Você compra seus remédios na Walgreens e aceitou receber mensagens dela.",
+   "message": "Walgreens: A vacina contra a gripe já está disponível na sua loja da Main St. Venha em qualquer dia, ou marque um horário em walgreens.com ou ligando para a loja. Responda STOP para não receber mais.",
+   "signs": [
+    {
+     "title": "É de uma loja que você usa.",
+     "detail": "Você já recebe mensagens desta farmácia."
+    },
+    {
+     "title": "É só um aviso.",
+     "detail": "Sem pagamento e sem prazo. Você não precisa usar o endereço do site. Pode ir ou ligar."
+    },
+    {
+     "title": "Você decide o que fazer.",
+     "detail": "Pode ir à loja que você conhece, quando quiser."
+    }
+   ],
+   "tip": "Responder STOP a uma loja que você conhece não tem problema. Se tiver dúvida, ligue para a farmácia no número do frasco do seu remédio."
+  },
+  "email-antivirus-renewal": {
+   "context": "Você tem um antivírus no seu computador.",
+   "subject": "Fatura #SP-48213: Sua assinatura foi renovada",
+   "message": "Prezado cliente,\n\nObrigado por renovar o ShieldPro Total Protection por 3 anos. O valor de $399.99 foi cobrado na sua conta hoje.\n\nSe você não autorizou esta cobrança, ligue para nosso setor de reembolso em até 24 horas no número 1-555-310-7746 para cancelar e receber seu dinheiro de volta.\n\nEquipe de cobrança ShieldPro",
+   "signs": [
+    {
+     "title": "Assusta você com uma cobrança.",
+     "detail": "Uma cobrança grande que você não reconhece serve para causar pânico e fazer você ligar na hora."
+    },
+    {
+     "title": "Quer que você ligue para o número dele.",
+     "detail": "O \"setor de reembolso\" é o golpista. Na ligação, ele pode pedir para entrar no seu computador ou seus dados bancários para \"reembolsar\" você."
+    },
+    {
+     "title": "O endereço de e-mail não combina.",
+     "detail": "Uma empresa de verdade não mandaria uma cobrança de um endereço gratuito do Gmail."
+    },
+    {
+     "title": "Ter o programa não o torna real.",
+     "detail": "E-mails falsos de renovação vão para muita gente, e alguns realmente têm um programa de segurança. Confira o extrato do seu cartão, não o número do e-mail."
+    }
+   ],
+   "tip": "Não ligue para o número do e-mail. Confira você mesmo o extrato do banco ou do cartão. Se houver uma cobrança desconhecida, ligue para o número no verso do seu cartão.",
+   "nextSteps": [
+    {
+     "label": "Procurar a cobrança no extrato do cartão",
+     "note": "Se a cobrança não estiver lá, o e-mail a inventou. Se estiver, ligue para o número do seu cartão."
+    },
+    {
+     "label": "Ligar para o setor de reembolso do e-mail",
+     "note": "Esse número leva ao golpista, que vai tentar entrar no seu computador ou na sua conta do banco."
+    },
+    {
+     "label": "Responder e pedir o dinheiro de volta",
+     "note": "Sua resposta vai para o golpista, que vai pedir seus dados bancários para mandar um \"reembolso\"."
+    }
+   ]
+  },
+  "email-account-suspend": {
+   "context": "Você tem uma conta na ShopNow.",
+   "subject": "Ação necessária: Sua conta será suspensa",
+   "message": "Não conseguimos verificar suas informações de pagamento. Para não perder o acesso à sua conta e aos seus pedidos, confirme os dados do seu cartão em até 48 horas.\n\nVerifique agora: shopnow-accounts-verify.com/login\n\nObrigado,\nShopNow Account Services",
+   "signs": [
+    {
+     "title": "Dá um prazo.",
+     "detail": "\"Within 48 hours\" (em até 48 horas) e a perda da conta servem para apressar você."
+    },
+    {
+     "title": "O endereço do site é uma imitação.",
+     "detail": "Tem o nome da ShopNow, mas shopnow-accounts-verify.com não é o site verdadeiro da ShopNow, shopnow.com."
+    },
+    {
+     "title": "Pede os dados do seu cartão.",
+     "detail": "Lojas de verdade não pedem que você confirme o cartão por um link em um e-mail."
+    },
+    {
+     "title": "Ter uma conta não o torna real.",
+     "detail": "Os golpistas imitam lojas grandes porque muita gente tem conta nelas. Entre pelo aplicativo ou digite você mesmo shopnow.com."
+    }
+   ],
+   "tip": "Não clique no link. Abra o aplicativo da ShopNow, ou digite você mesmo shopnow.com, e entre na conta. Se houver um problema real, ele aparecerá lá."
+  },
+  "email-giftcard-favor": {
+   "context": "Você faz uma aula no Eastside Community Center. Linda Park é a diretora do centro.",
+   "subject": "Um favor rápido",
+   "message": "Oi, você está livre? Estou em reuniões o dia todo e não posso atender ligações. Uma pessoa do nosso centro está no hospital e quero mandar um presente. Você poderia comprar 4 cartões-presente da Apple, de $100 cada, e me mandar por e-mail fotos do verso? Eu pago amanhã. Por favor, deixe isso só entre nós por enquanto.\n\nLinda\nEnviado do meu iPhone",
+   "signs": [
+    {
+     "title": "Pede cartões-presente.",
+     "detail": "Nenhum diretor, chefe ou amigo de verdade precisa que você compre cartões-presente e mande os números. Quando alguém tem os números, o dinheiro já se foi."
+    },
+    {
+     "title": "Pede segredo, e você não pode verificar.",
+     "detail": "\"I can't take calls\" (não posso atender ligações) e \"keep this between us\" (deixe isso só entre nós) impedem você de perguntar à verdadeira Linda."
+    },
+    {
+     "title": "O endereço não é do centro.",
+     "detail": "Usa o nome da Linda, mas vem de uma conta gratuita do Gmail que qualquer um pode abrir, não do e-mail do centro."
+    }
+   ],
+   "tip": "Não compre nada nem responda. Ligue para a Linda ou para o centro em um número que você já tem e pergunte se ela realmente mandou isso.",
+   "nextSteps": [
+    {
+     "label": "Responder perguntando se é mesmo a Linda",
+     "note": "Sua resposta vai para quem mandou o e-mail, e essa pessoa vai dizer que sim."
+    },
+    {
+     "label": "Comprar os cartões, já que é por uma boa causa",
+     "note": "Quando alguém tem os números dos cartões, o dinheiro já se foi."
+    },
+    {
+     "label": "Ligar para o centro e falar com a Linda",
+     "note": "Você fala com a verdadeira Linda, usando um número que já tem."
+    }
+   ]
+  },
+  "email-tax-refund": {
+   "subject": "Você tem direito a uma restituição de imposto de $812.40",
+   "message": "Após a última revisão anual dos seus registros fiscais, determinamos que você tem direito a receber uma restituição de imposto de $812.40.\n\nPara recebê-la, envie os números da sua conta e do seu banco pelo formulário seguro abaixo em até 3 dias. Pedidos atrasados serão cancelados.\n\nPeça sua restituição: irs-taxrefund-center.com/claim\n\nInternal Revenue Service",
+   "signs": [
+    {
+     "title": "Finge ser o governo.",
+     "detail": "O IRS (a receita federal dos EUA) não manda e-mail pedindo seus dados bancários, e o site verdadeiro é irs.gov."
+    },
+    {
+     "title": "Oferece dinheiro para conseguir seus dados bancários.",
+     "detail": "A restituição é a isca. O que o golpista quer mesmo é o número da sua conta."
+    },
+    {
+     "title": "Tem um prazo curto.",
+     "detail": "\"Within 3 days\" (em até 3 dias) e \"cancelled\" (cancelados) estão ali para apressar você."
+    }
+   ],
+   "tip": "Não clique no link nem responda. Consulte você mesmo qualquer restituição em irs.gov, ou ligue para o IRS: 1-800-829-1040."
+  },
+  "email-order-shipped": {
+   "context": "Ontem você comprou óculos de leitura na ShopNow.",
+   "subject": "Seu pedido da ShopNow foi enviado",
+   "message": "Olá,\n\nBoas notícias! Seu pedido de 2 óculos de leitura ($24.90) foi enviado e deve chegar na quinta-feira.\n\nPara acompanhar ou alterar o pedido, abra o aplicativo da ShopNow ou entre em shopnow.com e vá até Seus pedidos.\n\nObrigado por comprar conosco,\nShopNow",
+   "signs": [
+    {
+     "title": "Combina com o que você fez.",
+     "detail": "Você realmente comprou óculos de leitura ontem."
+    },
+    {
+     "title": "Você pode conferir sem o e-mail.",
+     "detail": "O pedido vai aparecer no aplicativo da ShopNow. O endereço de quem enviou também parece certo, mas um endereço pode ser falsificado, então não é prova."
+    },
+    {
+     "title": "Não apressa você nem pede nada.",
+     "detail": "Sem prazo e sem pagamento. Diz para você mesmo usar o aplicativo ou o site."
+    }
+   ],
+   "tip": "Na dúvida, não clique em nada no e-mail. Abra o aplicativo da ShopNow, ou digite você mesmo shopnow.com, e veja Seus pedidos."
+  },
+  "email-bank-statement": {
+   "subject": "Seu extrato está pronto",
+   "message": "O extrato mensal do seu cartão final 8205 está pronto.\n\nPara vê-lo, abra o aplicativo do Capital One ou entre em capitalone.com.\n\nPara sua segurança, nunca vamos pedir sua senha, seu PIN ou um código de uso único por e-mail.\n\nCapital One",
+   "signs": [
+    {
+     "title": "É rotina.",
+     "detail": "É um aviso que você recebe todo mês."
+    },
+    {
+     "title": "Manda você ao aplicativo que já usa.",
+     "detail": "Não empurra você para um link especial. Você pode abrir o aplicativo ou digitar o endereço do site."
+    },
+    {
+     "title": "Não pede nada.",
+     "detail": "Nem senha, nem pagamento, nem dados pessoais."
+    }
+   ],
+   "tip": "Abra você mesmo o aplicativo do Capital One ou ligue para o número no verso do seu cartão."
+  },
+  "email-community-newsletter": {
+   "context": "Você faz uma aula no Eastside Community Center e se inscreveu para receber os e-mails dele.",
+   "subject": "Aulas de dezembro e horários de fim de ano",
+   "message": "Olá, vizinhos,\n\nVeja o que vai acontecer em dezembro:\n• Ioga na cadeira: segundas e quartas, 10h\n• Ajuda com computador: quintas, 13h (traga seu celular ou tablet)\n• Almoço de fim de ano: sexta, 18 de dezembro, ao meio-dia ($5 na entrada)\n\nO centro estará fechado em 24 e 25 de dezembro.\n\nAté breve,\nLinda Park, diretora\n\nPara não receber mais estes e-mails, responda UNSUBSCRIBE.",
+   "signs": [
+    {
+     "title": "Você se inscreveu.",
+     "detail": "Você pediu ao centro que lhe mandasse e-mails."
+    },
+    {
+     "title": "Não pede nada.",
+     "detail": "Sem dinheiro, sem senhas e sem link em que precise clicar."
+    },
+    {
+     "title": "Você pode verificar com o centro.",
+     "detail": "O endereço combina com o site do centro, mas um endereço pode ser falsificado. A recepção pode confirmar tudo o que está ali."
+    }
+   ],
+   "tip": "Se algo em um boletim surpreender você, ligue para o centro em um número que já tem."
+  },
+  "email-patient-portal": {
+   "context": "Você teve uma consulta com o Dr. Patel na semana passada e usa o portal do paciente do consultório.",
+   "subject": "Você tem uma nova mensagem",
+   "message": "Você tem uma nova mensagem da sua equipe de saúde no portal do paciente.\n\nPara sua privacidade, não incluímos detalhes de saúde no e-mail. Para ler, entre no portal do paciente do jeito que costuma fazer.\n\nPor favor, não responda a este e-mail.\nConsultório do Dr. Patel",
+   "signs": [
+    {
+     "title": "Combina com algo real.",
+     "detail": "Você viu o Dr. Patel na semana passada, então uma mensagem do consultório faz sentido."
+    },
+    {
+     "title": "Mantém os detalhes em particular.",
+     "detail": "Consultórios de verdade não colocam informações de saúde em um e-mail."
+    },
+    {
+     "title": "Manda você entrar por conta própria.",
+     "detail": "Pede que você use o portal do jeito de sempre, não um link ou formulário novo."
+    }
+   ],
+   "tip": "Entre no portal do jeito que costuma fazer, ou ligue para o consultório no número do seu cartão de consulta.",
+   "nextSteps": [
+    {
+     "label": "Ignorar, caso seja um golpe",
+     "note": "A mensagem pode ser sobre sua saúde. Entrar do jeito de sempre permite verificar com segurança."
+    },
+    {
+     "label": "Entrar no portal do jeito que costuma fazer",
+     "note": "Se houver uma mensagem real, você a verá lá. Não precisa de nada do e-mail."
+    },
+    {
+     "label": "Responder e perguntar o que diz a mensagem",
+     "note": "O e-mail diz para não responder, e e-mail não é um lugar reservado para detalhes de saúde."
+    }
+   ]
+  },
+  "call-grandchild-accident": {
+   "message": "Quem liga: Vó? Sou eu. Me desculpa. Sofri um acidente de carro e a polícia ficou com meu celular. Por favor, não conta para a mamãe e o papai. Eles vão ficar muito bravos.\n\nSegunda voz: Olá, senhora. Sou o advogado que está ajudando seu neto. Ele precisa de $2,000 para a fiança hoje à noite. Um mensageiro vai à sua casa em uma hora buscar o dinheiro vivo. Por favor, não fale disso com ninguém. Pode prejudicar o caso dele.",
+   "signs": [
+    {
+     "title": "É uma emergência.",
+     "detail": "O pânico dificulta pensar, e é isso que quem liga quer."
+    },
+    {
+     "title": "Pede segredo e dinheiro vivo.",
+     "detail": "\"Don't tell Mom\" (não conta para a mamãe) e um mensageiro que busca dinheiro são grandes sinais de alerta. Advogados e tribunais de verdade não mandam ninguém à sua casa buscar dinheiro."
+    },
+    {
+     "title": "A voz pode ser falsificada.",
+     "detail": "Os golpistas podem copiar uma voz com inteligência artificial a partir de um vídeo curto da internet, então uma voz parecida com a de um parente não é prova."
+    }
+   ],
+   "tip": "Desligue. Ligue para seu neto, ou para os pais dele, em um número que você já tem. Muitas famílias combinam uma palavra secreta para perguntar em uma emergência."
+  },
+  "call-bank-code": {
+   "context": "Você tem um cartão de débito do Chase.",
+   "message": "Quem liga: Oi, aqui é o Mark, do departamento antifraude do Chase. Acabamos de barrar uma compra de $950 em uma loja de eletrônicos no seu cartão de débito. Você fez essa compra?\n\nVocê: Não.\n\nQuem liga: Certo, vou bloqueá-la para você. Para confirmar que você é o titular da conta, acabei de mandar um código para seu celular. Por favor, leia esse código para mim.",
+   "signs": [
+    {
+     "title": "O nome na tela pode ser falsificado.",
+     "detail": "Ver \"Chase\" na tela não prova que é o banco ligando."
+    },
+    {
+     "title": "Pede seu código.",
+     "detail": "O Chase nunca vai pedir um código de uso único. O golpista usa esse código para entrar na sua conta."
+    },
+    {
+     "title": "Primeiro assusta você.",
+     "detail": "Uma cobrança grande e falsa preocupa você, e ler o código parece uma forma de ajudar."
+    },
+    {
+     "title": "Ser cliente não a torna real.",
+     "detail": "Os golpistas ligam para pessoas ao acaso usando o nome de um banco. Um banco de verdade não pede que você leia um código."
+    }
+   ],
+   "tip": "Desligue, mesmo que a pessoa pareça séria. Ligue para o número no verso do seu cartão e pergunte se há algum problema.",
+   "nextSteps": [
+    {
+     "label": "Ler o código para quem ligou",
+     "note": "Esse código deixa o golpista entrar na sua conta."
+    },
+    {
+     "label": "Pedir um número para ligar de volta",
+     "note": "O número que derem levaria você ao golpista de novo."
+    },
+    {
+     "label": "Desligar e ligar para o número do seu cartão",
+     "note": "Você fala com o banco verdadeiro, e o golpista não consegue nada."
+    }
+   ]
+  },
+  "call-tech-support": {
+   "context": "Você tem um computador em casa, e ele anda lento.",
+   "message": "Quem liga: Olá, aqui é o David, do departamento de segurança de computadores. Nosso sistema mostra que seu computador tem um vírus perigoso e que hackers podem ver suas informações bancárias. Vá até o computador, e eu ajudo você a instalar um programa gratuito para resolver.",
+   "signs": [
+    {
+     "title": "Você não pediu ajuda.",
+     "detail": "Empresas de tecnologia de verdade não ligam para falar de um vírus no seu computador."
+    },
+    {
+     "title": "Assusta você.",
+     "detail": "\"Hackers can see your bank information\" (hackers podem ver suas informações bancárias) serve para assustar você e fazê-lo obedecer."
+    },
+    {
+     "title": "Quer entrar no seu computador.",
+     "detail": "O \"programa gratuito\" permite que o golpista controle seu computador e veja suas contas."
+    }
+   ],
+   "tip": "Desligue. Nunca deixe quem liga se conectar ao seu computador. Se estiver com receio de um vírus, peça a um parente ou a uma loja de confiança que dê uma olhada."
+  },
+  "call-social-security": {
+   "context": "Você recebe benefícios do Social Security.",
+   "message": "Voz gravada: Esta é uma mensagem urgente da Social Security Administration. Seu número do Social Security foi suspenso por atividade suspeita, e foi emitida uma ordem de prisão contra você. Para falar com um agente e resolver isso hoje, aperte 1 agora.",
+   "signs": [
+    {
+     "title": "Ameaça você.",
+     "detail": "A prisão e o número \"suspenso\" assustam de propósito. Números do Social Security não são suspensos."
+    },
+    {
+     "title": "O nome na tela pode ser falsificado.",
+     "detail": "Aparece Social Security, mas isso não prova nada. O Social Security não liga para ameaçar prender você nem exigir dinheiro."
+    },
+    {
+     "title": "Quer que você aperte 1.",
+     "detail": "Apertar 1 leva a um golpista, que vai pedir seu número ou dinheiro."
+    }
+   ],
+   "tip": "Desligue sem apertar nada. Se estiver com receio, ligue você mesmo para o Social Security: 1-800-772-1213."
+  },
+  "call-pharmacy-ready": {
+   "context": "Você compra seus remédios na Walgreens.",
+   "message": "Voz gravada: Olá, aqui é a Walgreens Pharmacy com uma mensagem para você. Sua receita está pronta para retirada na sua loja da Main Street. O balcão da farmácia fica aberto até as 21h nos dias de semana e até as 18h nos fins de semana. Se tiver dúvidas, fale com o farmacêutico quando vier. Você não precisa fazer nada. Obrigado por escolher a Walgreens.",
+   "signs": [
+    {
+     "title": "Combina com algo que você espera.",
+     "detail": "Você sabe quando tem um remédio para retirar."
+    },
+    {
+     "title": "Não pede nada.",
+     "detail": "Sem pagamento, sem dados pessoais e sem botão para apertar."
+    },
+    {
+     "title": "Não há pressão.",
+     "detail": "Diz que você não precisa fazer nada. Pode buscar quando quiser."
+    }
+   ],
+   "tip": "Se tiver dúvida, ligue para a farmácia no número do frasco do seu remédio."
+  },
+  "call-doctor-confirm": {
+   "context": "Você tem uma consulta com o Dr. Patel na terça-feira às 10h.",
+   "message": "Quem liga: Oi, aqui é a Maria, do consultório do Dr. Patel. Estou ligando para confirmar sua consulta nesta terça às 10h. Traga uma lista dos remédios que você toma e chegue uns dez minutos antes. Se precisar remarcar, ligue para o número do seu cartão de consulta. Até terça!",
+   "signs": [
+    {
+     "title": "Combina com algo real.",
+     "detail": "Você realmente tem uma consulta na terça às 10h."
+    },
+    {
+     "title": "Não pede nenhuma informação.",
+     "detail": "Nem data de nascimento, nem número do plano de saúde, nem pagamento."
+    },
+    {
+     "title": "Indica um número que você já tem.",
+     "detail": "Diz para usar o número do seu cartão de consulta, não um número novo."
+    }
+   ],
+   "tip": "Se tiver dúvida, ligue para o consultório no número do seu cartão de consulta.",
+   "nextSteps": [
+    {
+     "label": "Agradecer e planejar ir",
+     "note": "A ligação combina com sua consulta e não pede nada, então você não precisa fazer mais nada."
+    },
+    {
+     "label": "Informar sua data de nascimento e o número do plano",
+     "note": "Ela não pediu isso. Não dê dados pessoais a quem liga para você."
+    },
+    {
+     "label": "Desligar e faltar à consulta",
+     "note": "Você realmente marcou esta consulta. Se tiver dúvida, ligue para o número do seu cartão de consulta."
+    }
+   ]
+  },
+  "call-bank-alert": {
+   "context": "Você acabou de fazer compras no Corner Market com seu cartão de débito do Chase.",
+   "message": "Voz gravada: Aqui é o Chase, com uma mensagem sobre seu cartão de débito final 4417. Temos uma pergunta sobre uma compra de $54.20 no Corner Market hoje. Não vamos pedir nada nesta ligação. Para responder, desligue e ligue para o número no verso do seu cartão, ou abra o aplicativo do Chase. Obrigado. Até logo.",
+   "signs": [
+    {
+     "title": "Combina com o que você acabou de fazer.",
+     "detail": "Você realmente fez compras no Corner Market."
+    },
+    {
+     "title": "Não pede nada na ligação.",
+     "detail": "Sem códigos, sem senhas e sem botões para apertar."
+    },
+    {
+     "title": "Manda você a um número que já tem.",
+     "detail": "O nome Chase na tela pode ser falsificado. O número no verso do seu cartão não pode ser mudado por quem liga."
+    }
+   ],
+   "tip": "Desligue e ligue para o número no verso do seu cartão. É a atitude certa, seja a ligação real ou falsa.",
+   "nextSteps": [
+    {
+     "label": "Deixar para lá, caso seja um golpe",
+     "note": "Esta tinha uma pergunta real sobre seu cartão. Quando uma mensagem pode ser importante, verifique por conta própria."
+    },
+    {
+     "label": "Ligar para o número do seu cartão",
+     "note": "Você fala com o banco verdadeiro, seja a ligação real ou falsa."
+    },
+    {
+     "label": "Ligar de volta para o número que ligou",
+     "note": "Desta vez era o banco. Um número falsificado teria a mesma aparência, então use o número do seu cartão."
+    }
+   ]
+  },
+  "call-daughter-store": {
+   "message": "Quem liga: Oi, mãe, é a Maya. Estou no supermercado. Você ainda precisa de leite e ovos? Posso deixar aí quando for para casa. Me liga quando puder.",
+   "signs": [
+    {
+     "title": "Não pede nada arriscado.",
+     "detail": "Sem emergência, sem pagamento e sem segredos. Isso importa mais do que o nome na tela ou a voz, porque os dois podem ser falsificados."
+    },
+    {
+     "title": "É uma tarefa do dia a dia.",
+     "detail": "Oferecer-se para levar compras é algo normal para ela."
+    },
+    {
+     "title": "Você pode ligar de volta.",
+     "detail": "Ligar para a Maya no número salvo leva você à verdadeira Maya."
+    }
+   ],
+   "tip": "Se a ligação de um parente parecer estranha, desligue e ligue de volta para o número que você tem salvo."
+  }
+ }
+}

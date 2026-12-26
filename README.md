@@ -4,7 +4,17 @@ I built this free web app so older adults can practice spotting scam texts, emai
 
 I got the idea from watching my parents struggle with technology, and I wanted to make something they could use on their own. It started as my senior project at NYU School of Professional Studies in Fall 2026. The course is over, and I am now building it further on my own.
 
-## Latest update: a new look, with the signs marked on the message
+## Latest update: 13 languages
+
+The app now works in 13 languages. I added French, Portuguese, Russian, Indonesian, Hindi, Arabic, Vietnamese, Tagalog, and Korean to the English, Spanish, Bengali, and Chinese it already had. That covers ten of the most spoken languages in the world, plus three that many families in the U.S. speak at home. Each one has the buttons, the lesson, the feedback, the Learn page, and a translation of every practice message. The practice messages themselves still stay in English.
+
+A row of 13 buttons wouldn't fit, so you now pick your language from a list at the top, and each language is written in its own name. Arabic reads from right to left, so the whole page flips for it, while the English messages still read from left to right.
+
+No fluent speaker has reviewed the nine new translations. The app says so at the top of the page in each of those languages and points people to the English if something is unclear.
+
+Each language is in its own file and only downloads when someone picks it, so the page is lighter for everyone. The new languages use fonts already on the phone or computer.
+
+## Earlier update: a new look, with the signs marked on the message
 
 I redesigned how the whole app looks. The pages are white with bright yellow where it matters most, like a highlighter, and there are new drawings for texts, emails, calls, and each of the eight common scams on the Learn page. Each kind of message has its own color, and the color never tells you if it's safe. The practice messages, the lesson, and the scoring work the same as before.
 
@@ -104,7 +114,7 @@ The results screen now has a "Learn more and get help" section. It tells you to 
 
 Instructions, buttons, feedback, and results can be shown in English, Español, বাংলা (Bengali), or 中文 (Simplified Chinese, added later). The practice messages stay in English on purpose, because that's how real scam texts usually show up, and the app explains this. In Spanish or Bengali, a "Translate this message" button shows a translation under the English. It stays closed until you tap it and never replaces the English, so people still learn what the real message looks like. Links, phone numbers, and company names aren't translated. A note in your language also suggests using your phone's or computer's translation feature for real messages, copying only the words and never tapping links.
 
-The language buttons are written in their own language so anyone can find theirs. The app remembers your choice, and on a first visit it uses your device's language if it's Spanish, Bengali, or Chinese. Bengali uses Bengali numbers and the Noto Sans Bengali font, since the other fonts don't have Bengali letters. The page's language tag changes with the setting and the English messages are tagged as English, so screen readers pronounce both correctly. A native speaker checked the first Bengali translations, and the newer Spanish and Bengali text still needs a final review.
+Each language is listed in its own name so anyone can find theirs. The app remembers your choice, and on a first visit it uses your device's language if the app has it. Bengali uses Bengali numbers and the Noto Sans Bengali font, since the other fonts don't have Bengali letters. The page's language tag changes with the setting and the English messages are tagged as English, so screen readers pronounce both correctly. A native speaker checked the first Bengali translations, and the newer Spanish and Bengali text still needs a final review.
 
 ## Sprint 1
 
@@ -124,18 +134,19 @@ I wrote it in plain HTML, CSS, and JavaScript, with no frameworks and no build s
 | `styles.css` | Layout, colors, text sizes, and the phone and laptop layouts |
 | `theme.js` | Turns dark mode on before the page is drawn, if you chose it before |
 | `app.js` | Loads the scenarios, switches tabs, runs practice and tester sessions, shows feedback, counts results, and reads the Learn page aloud |
-| `scenarios.json` | The practice texts, emails, and calls with their feedback, kept separate from the code. It has two sets of 12 texts (main practice and retry), 8 emails, and 8 calls. Each one has Spanish, Bengali, and Chinese versions of its message, signs, tip, and (for emails) subject |
+| `scenarios.json` | The practice texts, emails, and calls with their feedback, kept separate from the code. It has two sets of 12 texts (main practice and retry), 8 emails, and 8 calls. |
 | `quiz.json` | The two quizzes used in tester sessions |
 | `tools/` | The local web server, the content report, and a script that keeps the English text in `index.html` up to date |
 | `tests/` | Automatic checks for the messages and translations |
-| `translations.json` | Every word the app shows (buttons, instructions, feedback, results) in English, Spanish, Bengali, and Chinese |
+| `translations.json` | Every word the app shows (buttons, instructions, feedback, results) in English |
+| `languages/` | One file for each other language, with the app's words and a translation of every practice message |
 | `atkinson-hyperlegible-next-latin.woff2` | Atkinson Hyperlegible Next, a font made for readers with low vision, used for reading text (license in `OFL-LICENSE.txt`) |
 | `bricolage-grotesque-latin-750.woff2` | Bricolage Grotesque, used for headlines and buttons (license in `BRICOLAGE-OFL-LICENSE.txt`) |
 | `noto-sans-bengali-*.woff2` | Noto Sans Bengali, used only for Bengali letters (license in `NOTO-OFL-LICENSE.txt`) |
 
 ## Adding a scenario
 
-To add a scenario, add an entry to a set's `scenarios` list in `scenarios.json`. It needs an `id`, a `channel` (`text`, `email`, or `call`), `isScam` (true or false), a `category`, `sender`, `time`, `message`, three `signs` (each with a `title` and `detail`), a `tip`, a `highlights` list (the exact words to mark in the message, each with the number of its sign; it can be empty), an optional `context` (the situation the person is in), optional `nextSteps` (three choices, each with a `label`, a `note`, and a `result` of `good`, `weak`, or `risky`), and a `translations` section with `es`, `bn`, and `zh` versions of the message, signs, tip, context, and next steps. Emails also need a `senderAddress` and `subject`. Calls are written with one speaker per paragraph, each starting with a label like `Caller:` or `You:`. The people, phone numbers, and scam websites are all made up. Real company names are only there to show what real and fake messages from them look like.
+To add a scenario, add an entry to a set's `scenarios` list in `scenarios.json`. It needs an `id`, a `channel` (`text`, `email`, or `call`), `isScam` (true or false), a `category`, `sender`, `time`, `message`, three `signs` (each with a `title` and `detail`), a `tip`, a `highlights` list (the exact words to mark in the message, each with the number of its sign; it can be empty), an optional `context` (the situation the person is in), optional `nextSteps` (three choices, each with a `label`, a `note`, and a `result` of `good`, `weak`, or `risky`), and then a translation of the message, signs, tip, context, and next steps under the same `id` in every file in `languages/`. Emails also need a `senderAddress` and `subject`. Calls are written with one speaker per paragraph, each starting with a label like `Caller:` or `You:`. The people, phone numbers, and scam websites are all made up. Real company names are only there to show what real and fake messages from them look like.
 
 ## Privacy and security
 

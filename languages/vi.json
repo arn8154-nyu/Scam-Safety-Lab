@@ -1,0 +1,1180 @@
+{
+ "words": {
+  "langName": "Tiếng Việt",
+  "textSize": "Cỡ chữ",
+  "darkMode": "Chế độ tối",
+  "language": "Ngôn ngữ",
+  "homeTitle": "Tập nhận biết lừa đảo ở một nơi an toàn",
+  "homeLead": "Các tin nhắn và cuộc gọi này đều do chúng tôi đặt ra, nên bấm vào bất cứ đâu ở đây cũng không gây hại cho quý vị. Hãy quyết định mỗi tin là an toàn hay đáng ngờ, rồi xem cần để ý điều gì.",
+  "englishNote": "Tin nhắn, email và cuộc gọi luyện tập đều bằng tiếng Anh, vì ở Hoa Kỳ lừa đảo thường đến bằng tiếng Anh. Quý vị nên làm quen với cách chúng trông và nghe bằng tiếng Anh. Hiện giờ, quý vị có thể dùng nút \"Dịch\" để hiểu. Nếu khó đọc tiếng Anh, hãy dùng tính năng dịch của điện thoại hoặc máy tính, hoặc một ứng dụng hay trang web dịch, để hiểu các tin nhắn thật mình nhận được. Chỉ sao chép phần chữ: đừng bấm vào đường link nào trong tin nhắn.",
+  "start": "Bắt đầu luyện tập",
+  "howSummary": "Cách sử dụng?",
+  "how1": "Đọc một tin nhắn hoặc email, hoặc nghe một cuộc gọi, giống như thật.",
+  "how2": "Chọn {safe} hoặc {suspicious}.",
+  "how3": "Xem những dấu hiệu giúp nhận ra, và nên làm gì nếu nhận được tin tương tự.",
+  "howNote": "Không giới hạn thời gian, và lựa chọn của quý vị không được lưu hay chia sẻ.",
+  "safeOrSuspicious": "An toàn hay đáng ngờ?",
+  "home": "Trang chính",
+  "messageCount": "Tin nhắn {i} / {n}",
+  "chipText": "Tin nhắn",
+  "practiceNote": "Tin nhắn bằng tiếng Anh, đúng như khi đến điện thoại của quý vị.",
+  "question": "Tin nhắn này an toàn hay đáng ngờ?",
+  "looksSafe": "Có vẻ an toàn",
+  "seemsSuspicious": "Có vẻ đáng ngờ",
+  "noTimer": "Cứ từ từ. Không giới hạn thời gian.",
+  "from": "Từ:",
+  "scamRightTitle": "Tốt lắm. Đây là lừa đảo.",
+  "scamRightNote": "",
+  "scamWrongTitle": "Cẩn thận. Đây là lừa đảo.",
+  "scamWrongNote": "Lừa đảo kiểu này có thể trông như thật. Đây là những điều giúp nhận ra.",
+  "safeRightTitle": "Đúng rồi. Tin này an toàn.",
+  "safeRightNote": "",
+  "safeWrongTitle": "Chưa đúng. Tin này an toàn.",
+  "safeWrongNote": "Cẩn thận là thói quen tốt. Đây là cách nhận biết tin này là thật.",
+  "youChose": "Quý vị đã chọn: {choice}",
+  "warningSigns": "Dấu hiệu cảnh báo",
+  "howYouCanTell": "Cách nhận biết",
+  "whatToDo": "Nên làm gì",
+  "stillNotSure": "Vẫn chưa chắc?",
+  "next": "Tiếp theo",
+  "seeResults": "Xem kết quả",
+  "doneTitle": "Tốt lắm. Quý vị đã hoàn thành phần luyện tập.",
+  "scoreTotal": "Quý vị trả lời đúng {right} / {total}",
+  "scamsCaught": "Lừa đảo quý vị đã phát hiện:",
+  "safeRecognized": "Tin an toàn quý vị đã nhận ra:",
+  "ofN": "{a} / {b}",
+  "rememberTitle": "Một điều cần nhớ",
+  "rememberText": "Nếu một tin nhắn hay cuộc gọi hối thúc quý vị, bảo bấm vào đường link, hoặc đòi tiền hay mã số, hãy dừng lại. Tự liên lạc với công ty bằng số điện thoại hoặc trang web mà quý vị đã tin tưởng.",
+  "backHome": "Về trang chính",
+  "loadError": "Không tải được phần luyện tập. Hãy kiểm tra kết nối internet, rồi tải lại trang.",
+  "langLoadError": "Không tải được ngôn ngữ đó. Hãy kiểm tra kết nối internet, rồi chọn lại.",
+  "translateMessage": "Dịch tin nhắn này",
+  "hideTranslation": "Ẩn bản dịch",
+  "translationLabel": "Bản dịch tiếng Việt",
+  "translationNote": "Hãy nhớ: tin nhắn, email hay cuộc gọi thật sẽ đến bằng tiếng Anh. Nếu khó hiểu, hãy dùng tính năng dịch của điện thoại, hoặc một ứng dụng hay trang web dịch. Chỉ sao chép phần chữ và đừng bấm vào đường link nào.",
+  "whyTitle": "Vì sao nên luyện tập?",
+  "why1": "Kẻ lừa đảo gửi tin nhắn, email và gọi điện, giả làm ngân hàng, công ty giao hàng, cơ quan chính phủ hay cả người thân. Họ muốn gạt quý vị gửi tiền hoặc thông tin cá nhân.",
+  "why2": "Chuyện này rất phổ biến. Năm 2024, email là cách kẻ lừa đảo ở Hoa Kỳ dùng nhiều nhất để liên lạc lần đầu, tiếp theo là gọi điện và nhắn tin. Chỉ riêng các vụ lừa đảo bắt đầu bằng tin nhắn đã làm người dân mất 470 triệu đô la.",
+  "why3": "Luyện tập ở đây với các ví dụ đặt ra giúp quý vị nhận thấy dấu hiệu cảnh báo và kiểm tra tin nhắn hay cuộc gọi một cách an toàn trước khi gặp trường hợp thật.",
+  "whySource": "Nguồn: Federal Trade Commission (FTC, Ủy ban Thương mại Liên bang Hoa Kỳ), 2025.",
+  "lessonTitle": "Trước khi bắt đầu: 4 dấu hiệu cảnh báo",
+  "lessonLead": "Tin nhắn, email và cuộc gọi lừa đảo thường có ít nhất một trong các dấu hiệu này. Lần nào cũng hãy để ý.",
+  "sign1Title": "Hối thúc hoặc làm quý vị sợ.",
+  "sign1Text": "\"Hãy làm trong vòng 24 giờ,\" \"Tài khoản của bạn đã bị khóa,\" hoặc \"Con đang gặp rắc rối.\" Kẻ lừa đảo muốn quý vị làm ngay trước khi kịp suy nghĩ.",
+  "sign2Title": "Muốn quý vị bấm vào đường link hoặc gọi một số.",
+  "sign2Text": "Công ty thật thường bảo quý vị dùng ứng dụng của họ hoặc số điện thoại quý vị đã có. Đường link hay số điện thoại trong tin nhắn hoặc email bất ngờ là dấu hiệu nguy hiểm.",
+  "sign3Title": "Quý vị không hề đăng ký.",
+  "sign3Text": "Quý vị có yêu cầu công ty này liên lạc không? Ví dụ, bưu điện Hoa Kỳ (U.S. Postal Service) chỉ nhắn tin về gói hàng nếu quý vị đã đăng ký nhận tin bằng mã theo dõi. Mua hàng trên mạng không làm cho tin nhắn giao hàng thành thật.",
+  "sign4Title": "Đòi thẻ quà tặng, tiền điện tử, chuyển tiền, mã số hoặc giữ bí mật.",
+  "sign4Text": "Kẻ lừa đảo đòi trả bằng thẻ quà tặng, tiền điện tử, chuyển khoản hoặc ứng dụng thanh toán như Zelle, vì tiền đó khó lấy lại. Công ty và cơ quan chính phủ thật không đòi như vậy. Ngân hàng sẽ không hỏi mật khẩu hay mã số của quý vị qua tin nhắn, email hay điện thoại.",
+  "checkTitle": "Cách kiểm tra an toàn",
+  "checkText": "Đừng bấm vào đường link, đừng trả lời, và đừng nói chuyện tiếp. Hãy cúp máy hoặc đóng tin nhắn, rồi tự liên lạc với công ty hay người đó qua ứng dụng, trang web hoặc số điện thoại quý vị đã tin tưởng. Tên người gọi và tên người gửi email có thể bị giả mạo.",
+  "realTitle": "Cũng có tin nhắn thật",
+  "realText": "Lời nhắc hẹn, thông báo của nhà thuốc và bản sao kê ngân hàng thường là thật, dù đến bằng tin nhắn, email hay điện thoại. Thường thì chúng không hối thúc, không đòi điều gì nguy hiểm, và chỉ quý vị đến số điện thoại hoặc ứng dụng quý vị đã có. Một số tin còn có ghi chú \"Tình huống\". Hãy đọc ghi chú trước: nó cho biết điều quý vị đã biết, như cuộc hẹn đã đặt hay ngân hàng đang dùng. Lừa đảo cũng có thể trùng với tình huống của quý vị, nên hãy luôn kiểm tra xem tin nhắn bảo quý vị làm gì.",
+  "lessonStart": "Tôi đã sẵn sàng. Bắt đầu luyện tập.",
+  "reviewSigns": "Xem lại 4 dấu hiệu cảnh báo",
+  "learnTitle": "Tìm hiểu thêm và được giúp đỡ",
+  "learnForward": "Chuyển tiếp tin nhắn lừa đảo đến số 7726 (các số này ghép thành chữ SPAM). Việc này miễn phí và giúp hãng điện thoại chặn các tin tương tự.",
+  "learnReport": "Báo cáo lừa đảo cho FTC tại ReportFraud.ftc.gov (bằng tiếng Anh)",
+  "learnGuide": "Đọc hướng dẫn của FTC về cách nhận ra tin nhắn lừa đảo (bằng tiếng Anh)",
+  "learnHelpline": "Nói chuyện với người giúp: đường dây AARP Fraud Watch Network, 877-908-3360. Miễn phí cho mọi người, thứ Hai đến thứ Sáu, 8 giờ sáng đến 8 giờ tối giờ miền Đông Hoa Kỳ, và có hỗ trợ thông dịch.",
+  "learnCall": "Gọi 877-908-3360",
+  "roundMessageCount": "Vòng {r}, tin nhắn {i} / {n}",
+  "contextLabel": "Tình huống:",
+  "doneTitleRound": "Tốt lắm. Quý vị đã hoàn thành vòng {r}.",
+  "retryNew": "Thử lại với {n} tin nhắn mới",
+  "retryMix": "Luyện tập lại với bộ mới",
+  "chooseTitle": "Quý vị muốn luyện tập phần nào?",
+  "typeTexts": "Tin nhắn",
+  "typeEmails": "Email",
+  "typeCalls": "Cuộc gọi",
+  "typeMix": "Cả ba loại",
+  "countTexts": "{n} tin nhắn",
+  "countEmails": "{n} email",
+  "countCalls": "{n} cuộc gọi",
+  "countMix": "{n} tin nhắn, email và cuộc gọi",
+  "homeTime": "Mỗi phần mất khoảng 10 đến 15 phút.",
+  "brandNote": "Tên các công ty thật như Chase, Capital One, CVS và Walgreens chỉ dùng để cho thấy tin nhắn thật và giả trông ra sao. Ứng dụng này không liên quan đến các công ty đó, và các tin nhắn, cuộc gọi luyện tập đều do chúng tôi đặt ra.",
+  "chipEmail": "Email",
+  "chipCall": "Cuộc gọi",
+  "questionEmail": "Email này an toàn hay đáng ngờ?",
+  "questionCall": "Cuộc gọi này an toàn hay đáng ngờ?",
+  "emailCount": "Email {i} / {n}",
+  "callCount": "Cuộc gọi {i} / {n}",
+  "mixCount": "Bài tập {i} / {n}",
+  "practiceNoteEmail": "Email bằng tiếng Anh, đúng như khi đến với quý vị.",
+  "practiceNoteCall": "Cuộc gọi bằng tiếng Anh, đúng như quý vị sẽ nghe.",
+  "incomingCall": "Cuộc gọi đến",
+  "whatCallerSays": "Quý vị nghe thấy:",
+  "listen": "Nghe cuộc gọi",
+  "stopListening": "Dừng",
+  "listenNote": "Giọng đọc của thiết bị sẽ đọc cuộc gọi bằng tiếng Anh.",
+  "translateCall": "Dịch cuộc gọi này",
+  "retryMixTexts": "Luyện tập lại với nhiều tin nhắn khác nhau",
+  "retrySame": "Luyện tập lại các tin này theo thứ tự mới",
+  "subjectLabel": "Chủ đề:",
+  "contextRecall": "Nhớ lại tình huống:",
+  "tabsLabel": "Các phần",
+  "tabPractice": "Luyện tập",
+  "tabLearn": "Tìm hiểu",
+  "homeLearnLink": "Lần đầu đến đây? Hãy đọc về các kiểu lừa đảo thường gặp trước",
+  "learnPageTitle": "Tìm hiểu về lừa đảo",
+  "learnPageLead": "Cứ đọc từ từ. Đây không phải bài kiểm tra. Khi sẵn sàng, hãy thử áp dụng với các tin nhắn đặt ra trong phần Luyện tập.",
+  "learnListen": "Đọc to phần này",
+  "learnStop": "Dừng đọc",
+  "learnTypesTitle": "Các kiểu lừa đảo thường gặp nên biết",
+  "learnTypesLead": "Kẻ lừa đảo giả làm người quý vị tin tưởng. Đây là một số chiêu thường gặp nhất, qua tin nhắn, email hoặc điện thoại.",
+  "type1Title": "Cảnh báo về ngân hàng và tài khoản",
+  "type1Text": "Tin nhắn nói tài khoản bị khóa hoặc có khoản tiền lạ, rồi bảo quý vị bấm vào đường link, gọi một số, hoặc cho biết mã số. Ngân hàng sẽ không hỏi mật khẩu hay mã số theo cách này.",
+  "type2Title": "Trục trặc giao hàng giả",
+  "type2Text": "Tin nhắn nói gói hàng không giao được và bảo quý vị trả một khoản phí nhỏ hoặc sửa địa chỉ qua đường link. Chiêu này có tác dụng vì nhiều người trong chúng ta mua hàng trên mạng.",
+  "type3Title": "Medicare và bảo hiểm sức khỏe",
+  "type3Text": "Ai đó mời quý vị nhận thẻ Medicare mới, thiết bị y tế miễn phí hoặc tiền hoàn lại, rồi hỏi số Medicare hoặc số Social Security. Medicare sẽ không bất ngờ gọi để hỏi thông tin cá nhân.",
+  "type4Title": "Hỗ trợ kỹ thuật",
+  "type4Text": "Một cửa sổ hiện lên, email hoặc cuộc gọi nói máy tính của quý vị bị nhiễm vi-rút và cho một số để gọi. Họ muốn vào máy tính của quý vị hoặc lấy tiền sửa chữa giả. Công ty công nghệ thật không liên lạc như vậy.",
+  "type5Title": "Cuộc gọi khẩn cấp về người thân",
+  "type5Text": "Người gọi nói cháu hoặc người thân đang gặp rắc rối và cần tiền ngay, rồi bảo quý vị giữ bí mật. Ngay cả giọng nói cũng có thể bị bắt chước bằng trí tuệ nhân tạo (AI). Hãy cúp máy và gọi cho người thân theo số quý vị biết.",
+  "type6Title": "Hóa đơn giả",
+  "type6Text": "Email nói quý vị bị tính tiền cho một đơn hàng hay dịch vụ lạ, và cho một số để hủy. Số đó dẫn đến kẻ lừa đảo, họ sẽ hỏi thông tin thẻ hoặc xin vào máy tính của quý vị.",
+  "learnSignsTitle": "4 dấu hiệu cảnh báo cần để ý",
+  "learnSignsLead": "Hầu hết các vụ lừa đảo có ít nhất một trong các dấu hiệu này. Càng thấy nhiều dấu hiệu, quý vị càng nên cẩn thận.",
+  "learnCheckTitle": "Cách kiểm tra tin nhắn có thật không",
+  "learnCheckLead": "Quý vị không cần phải đoán. Hãy tự kiểm tra, không dùng bất cứ thứ gì trong tin nhắn.",
+  "check1": "Dừng lại. Đừng bấm vào đường link, đừng trả lời, và đừng gọi số trong tin nhắn.",
+  "check2": "Tự tìm cách liên lạc: số ở mặt sau thẻ, trên hóa đơn hoặc bản sao kê, hoặc ứng dụng hay trang web chính thức của công ty.",
+  "check3": "Gọi hoặc đăng nhập bằng cách đó và hỏi xem tin nhắn có thật không.",
+  "check4": "Nếu là chuyện khẩn cấp trong gia đình, hãy gọi thẳng cho người đó, hoặc gọi một người thân khác.",
+  "learnRealNote": "Nhiều tin nhắn là thật, như lời nhắc hẹn, thông báo của nhà thuốc và tin giao hàng quý vị đã đăng ký. Kiểm tra theo cách này cũng giúp quý vị tin được những tin thật.",
+  "learnOopsTitle": "Nếu quý vị đã lỡ bấm, trả lời hoặc trả tiền",
+  "learnOopsLead": "Đừng xấu hổ. Ngày nào cũng có người cẩn thận bị lừa. Hành động nhanh là cơ hội tốt nhất để ngăn thiệt hại.",
+  "oops1Title": "Đã trả bằng thẻ tín dụng hoặc thẻ ghi nợ?",
+  "oops1Text": "Gọi ngay cho ngân hàng hoặc công ty thẻ theo số ở mặt sau thẻ, và yêu cầu chặn hoặc hoàn lại khoản tiền.",
+  "oops2Title": "Đã trả bằng thẻ quà tặng?",
+  "oops2Text": "Gọi công ty phát hành thẻ quà tặng theo số trên thẻ và xin lấy lại tiền. Hãy giữ thẻ và biên lai.",
+  "oops3Title": "Đã gửi tiền bằng chuyển khoản hoặc ứng dụng thanh toán?",
+  "oops3Text": "Liên lạc ngay với công ty (ví dụ Western Union, MoneyGram, hoặc ngân hàng của quý vị nếu dùng Zelle) và yêu cầu hủy giao dịch.",
+  "oops4Title": "Đã cho biết mật khẩu?",
+  "oops4Text": "Hãy đổi mật khẩu đó, và đổi ở mọi nơi khác dùng cùng mật khẩu. Nếu được, hãy bật xác minh hai bước.",
+  "oops5Title": "Đã cho biết số Social Security?",
+  "oops5Text": "Vào IdentityTheft.gov để xem hướng dẫn khắc phục từng bước (bằng tiếng Anh).",
+  "oops5Link": "Mở IdentityTheft.gov",
+  "oops6Title": "Đã để người khác vào máy tính?",
+  "oops6Text": "Cập nhật phần mềm bảo vệ, quét máy, và đổi các mật khẩu.",
+  "oops7Title": "Hãy nói với người quý vị tin tưởng.",
+  "oops7Text": "Nói ra sẽ dễ chịu hơn, và quý vị không phải tự giải quyết một mình.",
+  "learnOopsGuide": "Đọc hướng dẫn của FTC: nên làm gì nếu bị lừa (bằng tiếng Anh)",
+  "learnHelpTitle": "Báo cáo và được giúp đỡ",
+  "learnReadyTitle": "Sẵn sàng luyện tập?",
+  "learnReadyText": "Hãy thử áp dụng với tin nhắn, email và cuộc gọi đặt ra. Bấm vào bất cứ đâu cũng không gây hại.",
+  "learnReadyBtn": "Đến phần Luyện tập",
+  "learnSources": "Nguồn: Federal Trade Commission (FTC), Medicare.gov và AARP.",
+  "type7Title": "Mời đầu tư và tiền điện tử",
+  "type7Text": "Một người quen trên mạng hoặc qua tin nhắn hứa lợi nhuận cao và chắc chắn, thường bằng tiền điện tử, và cho xem một trang web nơi tiền của quý vị có vẻ tăng lên. Khi quý vị muốn rút, họ đòi phí hoặc viện cớ. Đầu tư thật không bao giờ bảo đảm có lời. Hãy nói chuyện với người quý vị tin tưởng trước khi đầu tư.",
+  "type8Title": "Lừa đảo tình cảm",
+  "type8Text": "Một người quen trên mạng, thường qua mạng xã hội hoặc trang hẹn hò, xây dựng quan hệ thân thiết trong nhiều tuần nhưng không bao giờ gặp mặt. Rồi họ cần tiền cho việc khẩn cấp, chuyến đi hoặc đầu tư. Đừng bao giờ gửi tiền cho người quý vị chưa gặp mặt.",
+  "langNote": "Bản dịch tiếng Việt này chưa được người thông thạo tiếng Việt kiểm tra. Nếu có chỗ nào không rõ, hãy theo bản tiếng Anh.",
+  "nextStepTitle": "Quý vị sẽ làm gì tiếp theo?",
+  "stepGoodTitle": "Bước tiếp theo của quý vị là đúng.",
+  "stepWeakTitle": "Có một bước tốt hơn.",
+  "stepRiskyTitle": "Bước tiếp theo này không an toàn.",
+  "doInstead": "Thay vào đó, hãy làm thế này:",
+  "goodSteps": "Các bước nên làm:",
+  "stepsReviewTitle": "Các bước cần nhớ"
+ },
+ "items": {
+  "delivery-hold": {
+   "context": "Vài ngày trước quý vị đặt mua một món quà trên mạng và đang chờ hàng.",
+   "message": "PostTrack Delivery: Gói hàng của quý vị bị giữ lại vì địa chỉ chưa đầy đủ. Hãy cập nhật trong vòng 24 giờ, nếu không hàng sẽ bị trả lại: posttrack-redeliver.info",
+   "signs": [
+    {
+     "title": "Hối thúc quý vị.",
+     "detail": "\"Within 24 hours or it will be returned\" (trong vòng 24 giờ, nếu không sẽ bị trả lại) là để quý vị làm ngay trước khi suy nghĩ."
+    },
+    {
+     "title": "Đường link lạ.",
+     "detail": "Đó không phải trang web thật của công ty giao hàng."
+    },
+    {
+     "title": "Quý vị không hề đăng ký.",
+     "detail": "Công ty giao hàng chỉ nhắn tin về trục trặc nếu quý vị đã đăng ký nhận tin. Việc đang chờ hàng không làm cho tin nhắn thành thật."
+    },
+    {
+     "title": "Đang chờ hàng không có nghĩa là tin thật.",
+     "detail": "Kẻ lừa đảo gửi tin giao hàng giả cho rất nhiều người, vì biết nhiều người đang chờ hàng. Hãy kiểm tra mã theo dõi trong ứng dụng của cửa hàng hoặc công ty giao hàng."
+    }
+   ],
+   "tip": "Đừng bấm vào đường link. Hãy mở ứng dụng của công ty giao hàng, hoặc tự gõ địa chỉ trang web, rồi nhập mã theo dõi ở đó.",
+   "nextSteps": [
+    {
+     "label": "Bấm vào đường link và sửa địa chỉ",
+     "note": "Trang đó sẽ hỏi số thẻ của quý vị."
+    },
+    {
+     "label": "Kiểm tra đơn hàng trong ứng dụng của cửa hàng",
+     "note": "Cửa hàng biết gói hàng thật sự đang ở đâu."
+    },
+    {
+     "label": "Trả lời và hỏi có chuyện gì",
+     "note": "Trả lời cho kẻ lừa đảo biết số của quý vị đang hoạt động."
+    }
+   ]
+  },
+  "doctor-reminder": {
+   "message": "Nhắc hẹn: Quý vị có hẹn với bác sĩ Patel vào thứ Năm, ngày 5 tháng 11, lúc 10:30 sáng. Trả lời C để xác nhận, hoặc gọi phòng khám theo số trên thẻ hẹn của quý vị.",
+   "signs": [
+    {
+     "title": "Quý vị đang chờ tin này.",
+     "detail": "Tin nói về cuộc hẹn quý vị đã đặt."
+    },
+    {
+     "title": "Không đòi điều gì nguy hiểm.",
+     "detail": "Không đòi tiền, mật khẩu hay thông tin cá nhân."
+    },
+    {
+     "title": "Quý vị không cần bấm vào gì cả.",
+     "detail": "Tin chỉ quý vị đến số điện thoại đã có. Dù lời nhắc thật có đường link, quý vị vẫn có thể tự gọi phòng khám."
+    },
+    {
+     "title": "Số điện thoại thường cũng có thể bình thường.",
+     "detail": "Nhiều phòng khám nhắn tin từ số thường. Điều quan trọng là tin khớp với cuộc hẹn và không đòi điều gì nguy hiểm."
+    }
+   ],
+   "tip": "Gọi phòng khám theo số trên thẻ hẹn, không phải số trong tin nhắn."
+  },
+  "toll-unpaid": {
+   "message": "MetroPass Tolls: Quý vị còn nợ phí cầu đường $6.99. Hãy trả trước ngày 6 tháng 11 để tránh tiền phạt $50 và bị giữ bằng lái xe: metropass-tollpay.com",
+   "signs": [
+    {
+     "title": "Hóa đơn nhỏ kèm lời đe dọa lớn.",
+     "detail": "$6.99 nghe dễ trả, còn lời đe dọa về bằng lái là để làm quý vị sợ mà trả cho nhanh."
+    },
+    {
+     "title": "Đường link không chính thức.",
+     "detail": "Đó không phải trang web thật của cơ quan thu phí. Hóa đơn thật bảo quý vị đăng nhập vào tài khoản hoặc dùng số trên bản kê."
+    },
+    {
+     "title": "Tên ở phía trên có thể bị giả mạo.",
+     "detail": "Kẻ lừa đảo có thể làm tin nhắn hiện bất cứ tên nào. Hãy tự hỏi cơ quan thu phí."
+    }
+   ],
+   "tip": "Đừng bấm vào đường link. Nếu nghĩ mình còn nợ phí, hãy tự vào trang web của cơ quan thu phí, hoặc gọi số trên bản kê."
+  },
+  "package-delivered": {
+   "context": "Quý vị đặt hàng trên mạng và đã đăng ký nhận tin của PostTrack bằng mã theo dõi.",
+   "message": "PostTrack: Gói hàng 9400 1118 9922 3456 7811 00 của quý vị đã được giao lúc 2:14 chiều, trong hoặc gần hộp thư. Trả lời STOP để ngừng nhận tin.",
+   "signs": [
+    {
+     "title": "Quý vị đã đăng ký.",
+     "detail": "Quý vị yêu cầu nhận tin bằng mã theo dõi, và tin nhắn có đúng mã đó."
+    },
+    {
+     "title": "Chỉ báo tin.",
+     "detail": "Không bảo quý vị sửa, trả tiền hay cập nhật gì."
+    },
+    {
+     "title": "Quý vị không cần đường link để kiểm tra.",
+     "detail": "Tin giao hàng thật đôi khi có đường link theo dõi, nhưng quý vị không bắt buộc phải dùng. Quý vị có thể tự xem gói hàng trong ứng dụng của công ty."
+    }
+   ],
+   "tip": "Tin giao hàng giả có thể trông rất giống tin này. Khác biệt là: tin này quý vị đang chờ, có mã theo dõi của quý vị và không đòi gì. Nếu không chắc, hãy kiểm tra mã theo dõi trong ứng dụng của công ty."
+  },
+  "bank-locked": {
+   "context": "Quý vị có tài khoản tại Chase.",
+   "message": "CẢNH BÁO của Chase: Tài khoản của quý vị đã bị khóa do hoạt động bất thường. Hãy xác minh danh tính ngay tại chase-account-verify.info",
+   "signs": [
+    {
+     "title": "Làm quý vị sợ.",
+     "detail": "Tin nói tài khoản bị khóa để quý vị hoảng hốt."
+    },
+    {
+     "title": "Đẩy quý vị đến đường link.",
+     "detail": "Tin muốn quý vị \"xác minh\" thông tin trên trang web do họ chọn."
+    },
+    {
+     "title": "Ngân hàng không làm vậy.",
+     "detail": "Ngân hàng thật không bảo quý vị đăng nhập qua đường link trong tin nhắn."
+    },
+    {
+     "title": "Tên ở phía trên có thể bị giả mạo.",
+     "detail": "Kẻ lừa đảo có thể làm tin nhắn hiện tên ngân hàng, có khi nằm chung với các tin thật. Có tài khoản ở đó không làm cho tin thành thật. Hãy tự kiểm tra trong ứng dụng."
+    }
+   ],
+   "tip": "Đừng bấm vào đường link. Hãy gọi số ở mặt sau thẻ ngân hàng, hoặc tự mở ứng dụng ngân hàng, và hỏi xem có vấn đề gì không."
+  },
+  "signin-code": {
+   "context": "Quý vị vừa mở ứng dụng ngân hàng và đang đăng nhập.",
+   "message": "Chase: Mã đăng nhập của quý vị là 482913. Mã hết hạn sau 10 phút. Đừng cho ai biết mã này. Chúng tôi sẽ không bao giờ gọi để hỏi mã.",
+   "signs": [
+    {
+     "title": "Quý vị vừa yêu cầu mã này.",
+     "detail": "Mã đến đúng lúc quý vị đang tự đăng nhập vào ứng dụng."
+    },
+    {
+     "title": "Dặn quý vị giữ kín.",
+     "detail": "Mã thật luôn dặn đừng cho ai biết. Kẻ lừa đảo thì bảo quý vị đọc mã cho họ."
+    },
+    {
+     "title": "Giới hạn thời gian ở đây là bình thường.",
+     "detail": "Mã hết hạn là để bảo vệ việc quý vị tự bắt đầu. Đó không phải là hối thúc quý vị làm việc gì mới."
+    }
+   ],
+   "tip": "Chỉ nhập mã vào ứng dụng quý vị tự mở. Nếu nhận được mã mà mình không yêu cầu, đừng cho ai biết. Có thể ai đó đang tìm cách vào tài khoản của quý vị.",
+   "nextSteps": [
+    {
+     "label": "Nhập mã vào ứng dụng ngân hàng",
+     "note": "Quý vị yêu cầu mã này khi đăng nhập. Chỉ dùng mã trong ứng dụng quý vị đã mở."
+    },
+    {
+     "label": "Nhắn lại mã để xác nhận",
+     "note": "Ngân hàng không bao giờ cần quý vị gửi lại mã. Đừng bao giờ cho ai biết mã."
+    },
+    {
+     "label": "Đọc mã cho người gọi từ ngân hàng",
+     "note": "Ngân hàng thật sẽ không gọi để hỏi mã. Ai hỏi mã là đang tìm cách vào tài khoản của quý vị."
+    }
+   ]
+  },
+  "pharmacy-pickup": {
+   "message": "CVS Pharmacy: Thuốc theo toa của quý vị đã sẵn sàng tại tiệm Main St. Có câu hỏi? Hãy gọi tiệm của quý vị. Trả lời STOP để ngừng nhận tin.",
+   "signs": [
+    {
+     "title": "Khớp với điều quý vị đang chờ.",
+     "detail": "Quý vị biết khi nào mình có thuốc chờ lấy."
+    },
+    {
+     "title": "Không có gì phải bấm hay trả tiền.",
+     "detail": "Không có đường link, không đòi tiền, không có hạn chót."
+    },
+    {
+     "title": "Chỉ quý vị đến nơi quen thuộc.",
+     "detail": "Tin chỉ đến tiệm quý vị vẫn dùng."
+    }
+   ],
+   "tip": "Gọi nhà thuốc theo số trên lọ thuốc của quý vị."
+  },
+  "fake-order": {
+   "context": "Thỉnh thoảng quý vị mua hàng ở ShopNow.",
+   "message": "ShopNow: Đơn hàng máy tính xách tay giá $1,249.99 của quý vị đã được đặt và sẽ gửi đi hôm nay. Nếu quý vị không mua, hãy gọi ngay cho đội chống gian lận theo số (555) 410-2286.",
+   "signs": [
+    {
+     "title": "Làm quý vị sợ mất tiền.",
+     "detail": "Một món hàng lớn quý vị không mua là để quý vị hoảng hốt và gọi ngay."
+    },
+    {
+     "title": "Cho quý vị một số để gọi.",
+     "detail": "Số trong tin nhắn dẫn đến kẻ lừa đảo, họ có thể hỏi thông tin thẻ hoặc tài khoản."
+    },
+    {
+     "title": "Quý vị có thể kiểm tra mà không cần tin nhắn.",
+     "detail": "Đơn hàng thật sẽ hiện trong ứng dụng hoặc trang web của cửa hàng, quý vị có thể tự mở."
+    },
+    {
+     "title": "Có mua ở đó không có nghĩa là tin thật.",
+     "detail": "Kẻ lừa đảo dùng tên cửa hàng lớn vì nhiều người mua ở đó. Hãy xem đơn hàng trong ứng dụng, đừng gọi số trong tin nhắn."
+    }
+   ],
+   "tip": "Đừng gọi số trong tin nhắn. Hãy tự mở ứng dụng hoặc trang web của cửa hàng và xem đơn hàng. Nếu vẫn lo, hãy gọi số ở mặt sau thẻ.",
+   "nextSteps": [
+    {
+     "label": "Gọi số đó để hủy đơn hàng",
+     "note": "Số đó dẫn đến kẻ lừa đảo, họ sẽ hỏi thông tin thẻ hoặc ngân hàng."
+    },
+    {
+     "label": "Trả lời rằng mình không đặt",
+     "note": "Trả lời cho kẻ lừa đảo biết số của quý vị đang hoạt động, và họ sẽ tiếp tục thử."
+    },
+    {
+     "label": "Tìm đơn hàng đó trong ứng dụng ShopNow",
+     "note": "Nếu máy tính không có trong đơn hàng của quý vị, không ai mua nó bằng tài khoản của quý vị."
+    }
+   ]
+  },
+  "grandchild-bail": {
+   "message": "Bà ơi, con đây. Con mất điện thoại nên đang dùng máy của bạn. Con đang gặp rắc rối và cần $900 để đóng tiền bảo lãnh. Bà đừng nói với mẹ nhé. Bà mua thẻ quà tặng Target rồi nhắn số thẻ cho con được không?",
+   "signs": [
+    {
+     "title": "Đây là chuyện khẩn cấp.",
+     "detail": "Chuyện bất ngờ khiến quý vị làm ngay trước khi kịp kiểm tra."
+    },
+    {
+     "title": "Bảo quý vị giữ bí mật.",
+     "detail": "\"Don't tell Mom\" (đừng nói với mẹ) ngăn quý vị hỏi người có thể giúp."
+    },
+    {
+     "title": "Đòi thẻ quà tặng.",
+     "detail": "Người thật và công ty thật không bao giờ đòi thẻ quà tặng để đóng tiền bảo lãnh hay hóa đơn."
+    }
+   ],
+   "tip": "Đừng trả lời hay gửi gì cả. Hãy gọi cho cháu, hoặc người thân khác, theo số quý vị đã có."
+  },
+  "daughter-late": {
+   "context": "Con gái quý vị, Maya, đã được lưu trong danh bạ điện thoại. Tối nay hai người hẹn ăn tối.",
+   "message": "Mẹ ơi, con trễ khoảng 20 phút. Khoảng 7:20 con tới nhà mẹ. Mẹ có cần con mua gì trên đường không?",
+   "signs": [
+    {
+     "title": "Không đòi điều gì nguy hiểm.",
+     "detail": "Không đòi tiền, thẻ quà tặng, giữ bí mật hay dùng số mới. Điều đó quan trọng hơn cái tên ở phía trên, vì tên có thể bị giả mạo."
+    },
+    {
+     "title": "Khớp với dự định của quý vị.",
+     "detail": "Quý vị biết tối nay Maya sẽ đến."
+    },
+    {
+     "title": "Quý vị dễ dàng kiểm tra được.",
+     "detail": "Hãy gọi Maya theo số quý vị đã có."
+    }
+   ],
+   "tip": "Nếu có lúc người thân nhắn tin xin tiền, hãy gọi họ theo số quý vị đã có trước khi làm bất cứ điều gì.",
+   "nextSteps": [
+    {
+     "label": "Trả lời Maya",
+     "note": "Tin khớp với dự định và không đòi điều gì nguy hiểm, nên trả lời bình thường là được."
+    },
+    {
+     "label": "Gọi Maya theo số đã lưu",
+     "note": "Cách này lúc nào cũng tốt. Ở đây không bắt buộc phải gọi, nhưng đó là thói quen tốt khi thấy có gì lạ."
+    },
+    {
+     "label": "Bỏ qua, phòng khi là lừa đảo",
+     "note": "Tin khớp với dự định và không đòi điều gì nguy hiểm. Bỏ qua mọi tin nhắn sẽ làm quý vị lỡ các tin thật."
+    }
+   ]
+  },
+  "prize-giftcard": {
+   "message": "FreshMart: Chúc mừng! Quý vị đã trúng thẻ quà tặng $500 trong đợt rút thăm dành cho khách hàng. Hãy nhận trong vòng 48 giờ tại freshmart-rewards.net. Có phí gửi $4.95.",
+   "signs": [
+    {
+     "title": "Quý vị trúng thứ mình không tham gia.",
+     "detail": "Giải thưởng từ trên trời rơi xuống là chiêu thường gặp. Quý vị có tham gia rút thăm không?"
+    },
+    {
+     "title": "Phải trả tiền mới được nhận.",
+     "detail": "Giải thưởng thật không tốn tiền. Khoản phí nhỏ là cách họ lấy số thẻ của quý vị."
+    },
+    {
+     "title": "Hối thúc quý vị vào đường link.",
+     "detail": "\"Within 48 hours\" (trong vòng 48 giờ) và trang web lạ thúc quý vị làm trước khi kiểm tra."
+    }
+   ],
+   "tip": "Đừng bấm vào đường link hay trả phí. Muốn biết cửa hàng có tổ chức rút thăm không, hãy xem trang web chính thức hoặc hỏi tại cửa hàng."
+  },
+  "bank-statement": {
+   "message": "Chase: Bản sao kê hằng tháng của quý vị đã sẵn sàng. Hãy đăng nhập vào ứng dụng Chase để xem. Chúng tôi sẽ không bao giờ hỏi mật khẩu qua tin nhắn.",
+   "signs": [
+    {
+     "title": "Đây là việc thường lệ.",
+     "detail": "Tháng nào quý vị cũng nhận tin này."
+    },
+    {
+     "title": "Chỉ quý vị đến ứng dụng của mình.",
+     "detail": "Tin bảo quý vị dùng ứng dụng đã có. Dù tin của ngân hàng có đường link, tự mở ứng dụng vẫn là thói quen an toàn hơn."
+    },
+    {
+     "title": "Không đòi gì cả.",
+     "detail": "Không đòi mật khẩu, tiền hay thông tin cá nhân."
+    }
+   ],
+   "tip": "Hãy tự mở ứng dụng ngân hàng, hoặc gọi số ở mặt sau thẻ."
+  },
+  "parcel-fee": {
+   "context": "Quý vị đang chờ một gói hàng trong tuần này.",
+   "message": "ParcelPoint: Hôm nay chúng tôi đến giao hàng nhưng không có ai ở nhà. Cần trả phí giao lại $1.99. Đặt lịch giao mới tại đây: parcelpoint-redelivery.co",
+   "signs": [
+    {
+     "title": "Đòi một khoản phí nhỏ.",
+     "detail": "Đòi $1.99 nghe vô hại, nhưng mục đích thật là số thẻ của quý vị."
+    },
+    {
+     "title": "Đường link không phải trang web của công ty.",
+     "detail": "Công ty giao hàng thật để lại giấy báo hoặc cho quý vị đổi lịch trong ứng dụng của họ."
+    },
+    {
+     "title": "Quý vị không hề đăng ký.",
+     "detail": "Tin đến từ một địa chỉ email chứ không phải số điện thoại, và quý vị chưa từng yêu cầu công ty này nhắn tin."
+    },
+    {
+     "title": "Đang chờ hàng không có nghĩa là tin thật.",
+     "detail": "Tin giao lại giả được gửi cho nhiều người cùng lúc, mong rằng có người đang chờ hàng. Đòi phí giao lại qua tin nhắn là chiêu thường gặp."
+    }
+   ],
+   "tip": "Đừng bấm vào đường link hay trả tiền. Hãy kiểm tra mã theo dõi trong ứng dụng của cửa hàng hoặc công ty giao hàng, hoặc tìm giấy báo ở cửa nhà."
+  },
+  "shopnow-delivery": {
+   "context": "Hai ngày trước quý vị đặt mua một đôi giày ở ShopNow.",
+   "message": "ShopNow: Đơn hàng #4471 ($38.50) của quý vị đang được giao và sẽ đến trước 8 giờ tối nay. Để theo dõi, hãy mở ứng dụng ShopNow hoặc vào shopnow.com và chọn Đơn hàng của bạn.",
+   "signs": [
+    {
+     "title": "Khớp với đơn hàng thật.",
+     "detail": "Quý vị đúng là có đặt hàng ở cửa hàng này."
+    },
+    {
+     "title": "Quý vị có thể kiểm tra mà không cần tin nhắn.",
+     "detail": "Hãy tự mở ứng dụng ShopNow và tìm đơn hàng #4471. Quý vị không bao giờ cần dùng địa chỉ web trong tin nhắn."
+    },
+    {
+     "title": "Không đòi gì cả.",
+     "detail": "Không đòi tiền, phí hay thông tin cá nhân."
+    }
+   ],
+   "tip": "Tin ShopNow giả cũng dùng tên cửa hàng này, nhưng nói về đơn hàng quý vị không đặt và bảo quý vị gọi hoặc bấm vào gì đó. Khi nghi ngờ, hãy tự mở ứng dụng.",
+   "nextSteps": [
+    {
+     "label": "Trả lời và hỏi tin có thật không",
+     "note": "Hỏi như vậy không kiểm tra được gì. Kẻ lừa đảo cũng sẽ nói có."
+    },
+    {
+     "label": "Mở ứng dụng ShopNow để theo dõi",
+     "note": "Quý vị đến đúng cửa hàng thật, dù ai gửi tin nhắn."
+    },
+    {
+     "label": "Bấm vào địa chỉ web trong tin nhắn",
+     "note": "Lần này là thật. Tin giả có thể trông y như vậy, nên dùng ứng dụng là thói quen an toàn hơn."
+    }
+   ]
+  },
+  "wrong-number": {
+   "message": "Chào Linda! Tôi là Kevin ở trung tâm cộng đồng. Thứ Bảy này mình vẫn ăn trưa chứ?",
+   "signs": [
+    {
+     "title": "Tin nhắn thân thiện từ người lạ.",
+     "detail": "Quý vị không quen ai tên Kevin, và quý vị không phải Linda. Có vẻ như nhầm số."
+    },
+    {
+     "title": "Tìm cách bắt chuyện.",
+     "detail": "Kẻ lừa đảo gửi tin \"nhầm số\" để bắt chuyện, từ từ tạo lòng tin, rồi sau đó xin tiền hoặc mời đầu tư."
+    },
+    {
+     "title": "Trả lời cho họ biết số của quý vị đang hoạt động.",
+     "detail": "Ngay cả câu lịch sự \"nhầm số rồi\" cũng có thể kéo theo nhiều tin lừa đảo hơn."
+    }
+   ],
+   "tip": "Đừng trả lời. Hãy xóa tin nhắn, hoặc chặn và báo cáo số đó.",
+   "nextSteps": [
+    {
+     "label": "Trả lời rằng họ nhầm số",
+     "note": "Nghe thì lịch sự, nhưng câu trả lời chính là điều kẻ lừa đảo muốn. Nó mở đầu cuộc trò chuyện."
+    },
+    {
+     "label": "Xóa mà không trả lời",
+     "note": "Quý vị không quen người này, và không cần phải trả lời người lạ."
+    },
+    {
+     "label": "Hỏi ai đã cho số của mình",
+     "note": "Trả lời thế nào cũng cho kẻ lừa đảo biết số đang hoạt động và quý vị có thể nói chuyện tiếp."
+    }
+   ]
+  },
+  "bank-purchase": {
+   "context": "Quý vị vừa mua thực phẩm ở GreenGrocer bằng thẻ ghi nợ Chase.",
+   "message": "Chase: Thẻ có số cuối 4417 của quý vị vừa thanh toán $86.12 tại GreenGrocer. Quý vị không cần làm gì. Có câu hỏi? Hãy gọi số ở mặt sau thẻ.",
+   "signs": [
+    {
+     "title": "Khớp với việc quý vị vừa làm.",
+     "detail": "Quý vị đúng là vừa mua thực phẩm với số tiền đó."
+    },
+    {
+     "title": "Nói quý vị không cần làm gì.",
+     "detail": "Tin không hối thúc hay bảo quý vị làm gì."
+    },
+    {
+     "title": "Chỉ quý vị đến số đã có.",
+     "detail": "Số ở mặt sau thẻ là số quý vị có thể tin."
+    }
+   ],
+   "tip": "Thông báo mua hàng như thế này giúp quý vị phát hiện gian lận. Nếu nhận thông báo về món mình không mua, hãy gọi số ở mặt sau thẻ, không phải số trong tin nhắn.",
+   "nextSteps": [
+    {
+     "label": "Hủy thẻ ngay",
+     "note": "Chính quý vị đã mua, nên không có gì sai. Nếu không phải, gọi số trên thẻ sẽ là việc nên làm."
+    },
+    {
+     "label": "Nhắn lại số thẻ để xác nhận",
+     "note": "Đừng bao giờ nhắn số thẻ. Tin này không hỏi, và ngân hàng thật cũng sẽ không hỏi."
+    },
+    {
+     "label": "Không làm gì, vì chính mình đã mua",
+     "note": "Thông báo khớp với món quý vị mua, và nói quý vị không cần làm gì."
+    }
+   ]
+  },
+  "utility-shutoff": {
+   "context": "Quý vị có tài khoản với BrightGrid Energy.",
+   "message": "BrightGrid Energy: THÔNG BÁO CUỐI CÙNG. Điện nhà quý vị sẽ bị cắt HÔM NAY lúc 4 giờ chiều vì chưa thanh toán $214.50. Để tránh bị cắt, hãy trả ngay bằng thẻ quà tặng. Gọi (555) 380-9142.",
+   "signs": [
+    {
+     "title": "Đe dọa bằng hạn chót hôm nay.",
+     "detail": "\"Shut off TODAY\" (cắt HÔM NAY) là để quý vị hoảng hốt và trả tiền mà không kiểm tra."
+    },
+    {
+     "title": "Đòi trả bằng thẻ quà tặng.",
+     "detail": "Công ty điện thật không bao giờ bảo quý vị trả bằng thẻ quà tặng."
+    },
+    {
+     "title": "Cho quý vị số riêng của họ để gọi.",
+     "detail": "Số trong tin nhắn dẫn đến kẻ lừa đảo, không phải công ty điện."
+    },
+    {
+     "title": "Là khách hàng không có nghĩa là tin thật.",
+     "detail": "Kẻ lừa đảo chọn tên công ty lớn vì nhiều người có tài khoản ở đó. Công ty thật sẽ không đòi thẻ quà tặng."
+    }
+   ],
+   "tip": "Đừng gọi số trong tin nhắn. Hãy xem hóa đơn gần nhất hoặc ứng dụng của công ty, và gọi số ghi ở đó để kiểm tra tài khoản."
+  },
+  "utility-bill": {
+   "context": "Quý vị có tài khoản với BrightGrid Energy và đã đăng ký nhận tin nhắc hóa đơn.",
+   "message": "BrightGrid Energy: Hóa đơn tháng 11 của quý vị, $72.18, đã sẵn sàng và đến hạn ngày 20 tháng 11. Quý vị có thể trả trong ứng dụng BrightGrid, qua thư, hoặc gọi số in trên hóa đơn.",
+   "signs": [
+    {
+     "title": "Quý vị đã đăng ký.",
+     "detail": "Quý vị yêu cầu nhận tin nhắc hóa đơn, và số tiền trông bình thường."
+    },
+    {
+     "title": "Cho quý vị thời gian.",
+     "detail": "Còn vài tuần nữa mới đến hạn. Không có lời đe dọa cắt điện."
+    },
+    {
+     "title": "Chỉ đến những nơi quý vị đã tin tưởng.",
+     "detail": "Ứng dụng của quý vị hoặc số in trên hóa đơn, không phải đường link hay số mới."
+    }
+   ],
+   "tip": "Hóa đơn giả mang tên cùng công ty có thể dọa cắt điện hôm nay hoặc đòi thẻ quà tặng. Tin thật này cho quý vị thời gian và chỉ đến ứng dụng hoặc hóa đơn."
+  },
+  "class-change": {
+   "context": "Quý vị đã ghi danh lớp yoga trên ghế ở Eastside Community Center.",
+   "message": "Eastside Community Center: Tuần này lớp yoga trên ghế dời sang thứ Năm lúc 10 giờ sáng vì ngày lễ. Lịch đầy đủ tháng 12 có trên eastsidecc.org. Hẹn gặp quý vị!",
+   "signs": [
+    {
+     "title": "Nói về lớp quý vị đã tham gia.",
+     "detail": "Quý vị đã ghi danh lớp này."
+    },
+    {
+     "title": "Chỉ cho thông tin.",
+     "detail": "Đây là thay đổi lịch. Tin có nhắc trang web của trung tâm, nhưng quý vị cũng có thể gọi hoặc hỏi tại quầy."
+    },
+    {
+     "title": "Không có gì gấp hay đáng sợ.",
+     "detail": "Không đe dọa, không giải thưởng, không hỏi thông tin cá nhân."
+    },
+    {
+     "title": "Số điện thoại thường cũng có thể bình thường.",
+     "detail": "Văn phòng nhỏ và nhóm cộng đồng thường nhắn tin từ số thường. Tin này khớp với lớp quý vị đã ghi danh và không đòi gì."
+    }
+   ],
+   "tip": "Nếu không chắc về một tin như thế này, hãy gọi trung tâm theo số trên tờ thông tin hoặc trang web của họ."
+  },
+  "job-offer": {
+   "message": "Xin chào, tôi là Rachel ở BrightPath Staffing. Chúng tôi có việc bán thời gian làm tại nhà cho quý vị: chỉ cần bấm thích và đánh giá sản phẩm trên mạng, kiếm $300 đến $500 mỗi ngày. Trả lời YES để bắt đầu!",
+   "signs": [
+    {
+     "title": "Công việc quý vị chưa từng nộp đơn.",
+     "detail": "Nơi tuyển dụng thật không bất ngờ nhắn tin mời người lạ làm việc."
+    },
+    {
+     "title": "Tiền công quá cao cho việc quá dễ.",
+     "detail": "Vài trăm đô la mỗi ngày chỉ để bấm chuột là chiêu thường gặp, gọi là lừa đảo làm nhiệm vụ."
+    },
+    {
+     "title": "Bảo quý vị trả lời.",
+     "detail": "Trả lời sẽ mở đầu cuộc trò chuyện, thường kết thúc bằng việc họ bảo quý vị trả tiền để \"mở khóa\" tiền công."
+    }
+   ],
+   "tip": "Đừng trả lời. Nếu đang tìm việc, hãy nộp đơn qua trang web chính thức của công ty hoặc trang tìm việc quý vị tin tưởng."
+  },
+  "new-number": {
+   "message": "Mẹ ơi, con đây. Con làm rơi điện thoại, đây là số mới của con. Hôm nay mẹ giúp con trả một hóa đơn được không? Cuối tuần này con trả lại mẹ.",
+   "signs": [
+    {
+     "title": "\"Số mới\" mà không có tên.",
+     "detail": "Tin không nói là ai. Kẻ lừa đảo mong quý vị tự nghĩ ra tên."
+    },
+    {
+     "title": "Đòi tiền ngay.",
+     "detail": "Số mới kèm lời xin tiền trong cùng một tin nhắn là chiêu quen thuộc."
+    },
+    {
+     "title": "Gấp gáp.",
+     "detail": "\"Today\" (hôm nay) thúc quý vị trả tiền trước khi hỏi người thân thật."
+    }
+   ],
+   "tip": "Đừng gửi tiền hay lưu số đó. Hãy gọi cho con quý vị theo số đã lưu và hỏi xem có đổi điện thoại không.",
+   "nextSteps": [
+    {
+     "label": "Hỏi một câu chỉ con quý vị biết",
+     "note": "Kẻ lừa đảo có thể tìm chuyện gia đình trên mạng, nên trả lời đúng không phải là bằng chứng. Gọi số cũ mới là bằng chứng."
+    },
+    {
+     "label": "Lưu số mới dưới tên con quý vị",
+     "note": "Nếu đó là kẻ lừa đảo, các tin sau của họ sẽ hiện dưới tên con quý vị."
+    },
+    {
+     "label": "Gọi cho con quý vị theo số cũ",
+     "note": "Nếu con quý vị bắt máy ở số cũ, quý vị biết tin nhắn là giả."
+    }
+   ]
+  },
+  "son-call": {
+   "message": "Mẹ ơi, khi nào rảnh gọi con nhé. Không gấp đâu ạ. Con muốn bàn chuyện lễ Tạ Ơn.",
+   "signs": [
+    {
+     "title": "Quý vị có thể kiểm tra bằng cách gọi.",
+     "detail": "Tên trên màn hình có thể bị giả mạo, nhưng tự gọi Daniel theo số đã lưu sẽ gặp đúng con mình."
+    },
+    {
+     "title": "Tin nói \"không gấp\".",
+     "detail": "Không hối thúc và không có chuyện khẩn cấp."
+    },
+    {
+     "title": "Không đòi gì cả.",
+     "detail": "Không đòi tiền, thẻ quà tặng, mã số hay giữ bí mật."
+    }
+   ],
+   "tip": "Gọi Daniel theo số quý vị đã lưu. Cách này vẫn tốt dù tin nhắn là giả, vì quý vị nói chuyện với đúng người."
+  },
+  "benefits-threat": {
+   "context": "Quý vị có Medicare.",
+   "message": "U.S. Benefits Office: Thẻ Medicare của quý vị sẽ bị vô hiệu trong 24 giờ. Hãy gọi 1-555-207-4410 ngay và xác minh số Social Security.",
+   "signs": [
+    {
+     "title": "Giả làm cơ quan chính phủ.",
+     "detail": "Các cơ quan như Medicare và Social Security không bất ngờ nhắn tin hỏi thông tin cá nhân."
+    },
+    {
+     "title": "Hỏi số Social Security.",
+     "detail": "Đừng bao giờ cho số Social Security cho người chủ động liên lạc với quý vị trước."
+    },
+    {
+     "title": "Đe dọa quyền lợi của quý vị.",
+     "detail": "\"Deactivated in 24 hours\" (vô hiệu trong 24 giờ) là để làm quý vị sợ mà gọi cho nhanh."
+    },
+    {
+     "title": "Có Medicare không có nghĩa là tin thật.",
+     "detail": "Kẻ lừa đảo nhắm vào người có Medicare vì có rất nhiều người. Medicare sẽ không nhắn tin hỏi số Social Security."
+    }
+   ],
+   "tip": "Đừng gọi số trong tin nhắn. Nếu lo, hãy tự gọi Medicare theo số 1-800-MEDICARE (1-800-633-4227)."
+  },
+  "pharmacy-flu": {
+   "context": "Quý vị lấy thuốc ở Walgreens và đã đồng ý nhận tin nhắn của họ.",
+   "message": "Walgreens: Tiệm Main St của quý vị hiện đã có thuốc chích ngừa cúm. Cứ ghé bất cứ ngày nào, hoặc đặt hẹn tại walgreens.com hay gọi tiệm. Trả lời STOP để ngừng nhận tin.",
+   "signs": [
+    {
+     "title": "Tin từ tiệm quý vị vẫn dùng.",
+     "detail": "Quý vị vốn đã nhận tin nhắn từ nhà thuốc này."
+    },
+    {
+     "title": "Chỉ là thông báo.",
+     "detail": "Không đòi tiền, không có hạn chót. Quý vị không cần dùng địa chỉ web. Quý vị có thể đến hoặc gọi."
+    },
+    {
+     "title": "Quý vị tự quyết định.",
+     "detail": "Quý vị có thể đến tiệm quen bất cứ khi nào muốn."
+    }
+   ],
+   "tip": "Trả lời STOP cho cửa hàng quen thì không sao. Nếu không chắc, hãy gọi nhà thuốc theo số trên lọ thuốc."
+  },
+  "email-antivirus-renewal": {
+   "context": "Máy tính của quý vị có phần mềm chống vi-rút.",
+   "subject": "Hóa đơn #SP-48213: Dịch vụ của quý vị đã được gia hạn",
+   "message": "Kính gửi quý khách,\n\nCảm ơn quý khách đã gia hạn ShieldPro Total Protection thêm 3 năm. Hôm nay tài khoản của quý khách đã bị tính $399.99.\n\nNếu quý khách không cho phép khoản này, hãy gọi bộ phận hoàn tiền trong vòng 24 giờ theo số 1-555-310-7746 để hủy và lấy lại tiền.\n\nBộ phận hóa đơn ShieldPro",
+   "signs": [
+    {
+     "title": "Làm quý vị sợ bằng một khoản tiền.",
+     "detail": "Khoản tiền lớn mà quý vị không biết là để quý vị hoảng hốt và gọi ngay."
+    },
+    {
+     "title": "Muốn quý vị gọi số của họ.",
+     "detail": "\"Bộ phận hoàn tiền\" chính là kẻ lừa đảo. Qua điện thoại, họ có thể xin vào máy tính hoặc hỏi thông tin ngân hàng để \"hoàn tiền\"."
+    },
+    {
+     "title": "Địa chỉ email không khớp.",
+     "detail": "Công ty thật không gửi hóa đơn từ địa chỉ Gmail miễn phí."
+    },
+    {
+     "title": "Có phần mềm đó không có nghĩa là email thật.",
+     "detail": "Email gia hạn giả được gửi cho nhiều người, và một số người đúng là có phần mềm bảo vệ. Hãy xem bản sao kê thẻ, đừng gọi số trong email."
+    }
+   ],
+   "tip": "Đừng gọi số trong email. Hãy tự xem bản sao kê ngân hàng hoặc thẻ. Nếu có khoản tiền lạ, hãy gọi số ở mặt sau thẻ.",
+   "nextSteps": [
+    {
+     "label": "Tìm khoản tiền đó trên bản sao kê thẻ",
+     "note": "Nếu không thấy khoản đó, email đã bịa ra. Nếu có, hãy gọi số trên thẻ."
+    },
+    {
+     "label": "Gọi bộ phận hoàn tiền trong email",
+     "note": "Số đó dẫn đến kẻ lừa đảo, họ sẽ tìm cách vào máy tính hoặc tài khoản ngân hàng của quý vị."
+    },
+    {
+     "label": "Trả lời và xin lại tiền",
+     "note": "Câu trả lời đến tay kẻ lừa đảo, họ sẽ hỏi thông tin ngân hàng để gửi \"tiền hoàn\"."
+    }
+   ]
+  },
+  "email-account-suspend": {
+   "context": "Quý vị có tài khoản ở ShopNow.",
+   "subject": "Cần xử lý: Tài khoản của quý vị sẽ bị tạm ngưng",
+   "message": "Chúng tôi không xác minh được thông tin thanh toán của quý vị. Để không mất quyền vào tài khoản và đơn hàng, vui lòng xác nhận thông tin thẻ trong vòng 48 giờ.\n\nXác minh ngay: shopnow-accounts-verify.com/login\n\nCảm ơn,\nShopNow Account Services",
+   "signs": [
+    {
+     "title": "Đặt hạn chót.",
+     "detail": "\"Within 48 hours\" (trong vòng 48 giờ) và việc mất tài khoản là để hối thúc quý vị."
+    },
+    {
+     "title": "Địa chỉ web là đồ nhái.",
+     "detail": "Có tên ShopNow trong đó, nhưng shopnow-accounts-verify.com không phải trang web thật của ShopNow, trang thật là shopnow.com."
+    },
+    {
+     "title": "Hỏi thông tin thẻ.",
+     "detail": "Cửa hàng thật không bảo quý vị xác nhận thẻ qua đường link trong email."
+    },
+    {
+     "title": "Có tài khoản không có nghĩa là email thật.",
+     "detail": "Kẻ lừa đảo nhái các cửa hàng lớn vì nhiều người có tài khoản ở đó. Hãy đăng nhập qua ứng dụng hoặc tự gõ shopnow.com."
+    }
+   ],
+   "tip": "Đừng bấm vào đường link. Hãy mở ứng dụng ShopNow, hoặc tự gõ shopnow.com, rồi đăng nhập. Nếu có vấn đề thật, quý vị sẽ thấy ở đó."
+  },
+  "email-giftcard-favor": {
+   "context": "Quý vị học một lớp ở Eastside Community Center. Linda Park là giám đốc trung tâm.",
+   "subject": "Nhờ một việc nhỏ",
+   "message": "Chào quý vị, quý vị có rảnh không? Tôi họp cả ngày và không nghe điện thoại được. Một thành viên của chúng ta đang nằm viện và tôi muốn gửi quà. Quý vị mua giúp 4 thẻ quà tặng Apple, mỗi thẻ $100, rồi gửi ảnh mặt sau qua email cho tôi được không? Mai tôi trả lại tiền. Tạm thời xin giữ chuyện này giữa hai chúng ta.\n\nLinda\nGửi từ iPhone của tôi",
+   "signs": [
+    {
+     "title": "Đòi thẻ quà tặng.",
+     "detail": "Giám đốc, cấp trên hay bạn bè thật không cần quý vị mua thẻ quà tặng rồi gửi số thẻ. Khi ai đó có số thẻ, tiền coi như mất."
+    },
+    {
+     "title": "Bảo giữ bí mật, và quý vị không kiểm tra được.",
+     "detail": "\"I can't take calls\" (không nghe điện thoại được) và \"keep this between us\" (giữ chuyện này giữa hai chúng ta) ngăn quý vị hỏi Linda thật."
+    },
+    {
+     "title": "Địa chỉ không phải của trung tâm.",
+     "detail": "Email dùng tên Linda, nhưng đến từ một tài khoản Gmail miễn phí ai cũng lập được, không phải email của trung tâm."
+    }
+   ],
+   "tip": "Đừng mua gì hay trả lời. Hãy gọi Linda hoặc trung tâm theo số quý vị đã có, và hỏi xem có đúng là Linda gửi không.",
+   "nextSteps": [
+    {
+     "label": "Trả lời để hỏi có đúng là Linda không",
+     "note": "Câu trả lời đến tay người gửi email, và họ sẽ nói đúng."
+    },
+    {
+     "label": "Mua thẻ, vì đây là việc tốt",
+     "note": "Khi ai đó có số thẻ, tiền coi như mất."
+    },
+    {
+     "label": "Gọi trung tâm và xin gặp Linda",
+     "note": "Quý vị nói chuyện với Linda thật, bằng số quý vị đã có."
+    }
+   ]
+  },
+  "email-tax-refund": {
+   "subject": "Quý vị được hoàn thuế $812.40",
+   "message": "Sau đợt xem xét hồ sơ thuế hằng năm gần nhất, chúng tôi xác định quý vị được hoàn thuế $812.40.\n\nĐể nhận tiền, hãy gửi số tài khoản và số định tuyến ngân hàng qua mẫu đơn an toàn dưới đây trong vòng 3 ngày. Yêu cầu trễ hạn sẽ bị hủy.\n\nNhận tiền hoàn: irs-taxrefund-center.com/claim\n\nInternal Revenue Service",
+   "signs": [
+    {
+     "title": "Giả làm cơ quan chính phủ.",
+     "detail": "IRS (Sở Thuế Hoa Kỳ) không gửi email hỏi thông tin ngân hàng, và trang web thật của họ là irs.gov."
+    },
+    {
+     "title": "Mời tiền để lấy thông tin ngân hàng.",
+     "detail": "Tiền hoàn chỉ là mồi. Thứ kẻ lừa đảo thật sự muốn là số tài khoản ngân hàng."
+    },
+    {
+     "title": "Hạn chót ngắn.",
+     "detail": "\"Within 3 days\" (trong vòng 3 ngày) và \"cancelled\" (bị hủy) là để hối thúc quý vị."
+    }
+   ],
+   "tip": "Đừng bấm vào đường link hay trả lời. Hãy tự kiểm tra tiền hoàn thuế tại irs.gov, hoặc gọi IRS theo số 1-800-829-1040."
+  },
+  "email-order-shipped": {
+   "context": "Hôm qua quý vị đặt mua kính đọc sách ở ShopNow.",
+   "subject": "Đơn hàng ShopNow của quý vị đã được gửi",
+   "message": "Xin chào,\n\nTin vui! Đơn hàng 2 cặp kính đọc sách ($24.90) của quý vị đã được gửi đi và dự kiến đến vào thứ Năm.\n\nĐể theo dõi hoặc thay đổi đơn hàng, hãy mở ứng dụng ShopNow hoặc đăng nhập tại shopnow.com và vào Đơn hàng của bạn.\n\nCảm ơn quý vị đã mua hàng,\nShopNow",
+   "signs": [
+    {
+     "title": "Khớp với việc quý vị đã làm.",
+     "detail": "Hôm qua quý vị đúng là có đặt kính đọc sách."
+    },
+    {
+     "title": "Quý vị có thể kiểm tra mà không cần email.",
+     "detail": "Đơn hàng sẽ hiện trong ứng dụng ShopNow. Địa chỉ người gửi trông cũng đúng, nhưng địa chỉ có thể bị giả mạo, nên đó không phải bằng chứng."
+    },
+    {
+     "title": "Không hối thúc hay đòi gì.",
+     "detail": "Không có hạn chót, không đòi tiền. Email bảo quý vị tự dùng ứng dụng hoặc trang web."
+    }
+   ],
+   "tip": "Khi nghi ngờ, đừng bấm vào gì trong email. Hãy mở ứng dụng ShopNow, hoặc tự gõ shopnow.com, và xem Đơn hàng của bạn."
+  },
+  "email-bank-statement": {
+   "subject": "Bản sao kê của quý vị đã sẵn sàng",
+   "message": "Bản sao kê hằng tháng cho thẻ có số cuối 8205 đã sẵn sàng để xem.\n\nĐể xem, hãy mở ứng dụng Capital One hoặc đăng nhập tại capitalone.com.\n\nVì sự an toàn của quý vị, chúng tôi sẽ không bao giờ hỏi mật khẩu, mã PIN hay mã dùng một lần qua email.\n\nCapital One",
+   "signs": [
+    {
+     "title": "Đây là việc thường lệ.",
+     "detail": "Tháng nào quý vị cũng nhận tin này."
+    },
+    {
+     "title": "Chỉ đến ứng dụng quý vị đang dùng.",
+     "detail": "Email không đẩy quý vị đến đường link đặc biệt nào. Quý vị có thể mở ứng dụng hoặc tự gõ địa chỉ trang web."
+    },
+    {
+     "title": "Không đòi gì cả.",
+     "detail": "Không đòi mật khẩu, tiền hay thông tin cá nhân."
+    }
+   ],
+   "tip": "Hãy tự mở ứng dụng Capital One, hoặc gọi số ở mặt sau thẻ."
+  },
+  "email-community-newsletter": {
+   "context": "Quý vị học một lớp ở Eastside Community Center và đã đăng ký nhận email của trung tâm.",
+   "subject": "Các lớp tháng 12 và giờ mở cửa dịp lễ",
+   "message": "Chào bà con,\n\nĐây là các sinh hoạt trong tháng 12:\n• Yoga trên ghế: thứ Hai và thứ Tư, 10 giờ sáng\n• Giúp về máy tính: thứ Năm, 1 giờ chiều (mang theo điện thoại hoặc máy tính bảng)\n• Bữa trưa mừng lễ: thứ Sáu, ngày 18 tháng 12, 12 giờ trưa ($5 tại cửa)\n\nTrung tâm đóng cửa ngày 24 và 25 tháng 12.\n\nHẹn sớm gặp lại,\nLinda Park, Giám đốc\n\nĐể ngừng nhận email này, hãy trả lời UNSUBSCRIBE.",
+   "signs": [
+    {
+     "title": "Quý vị đã đăng ký.",
+     "detail": "Quý vị yêu cầu trung tâm gửi email cho mình."
+    },
+    {
+     "title": "Không đòi gì cả.",
+     "detail": "Không đòi tiền, mật khẩu, và không có đường link nào phải bấm."
+    },
+    {
+     "title": "Quý vị có thể hỏi trung tâm.",
+     "detail": "Địa chỉ khớp với trang web của trung tâm, nhưng địa chỉ có thể bị giả mạo. Quầy tiếp tân có thể xác nhận mọi điều trong đó."
+    }
+   ],
+   "tip": "Nếu có gì trong bản tin làm quý vị ngạc nhiên, hãy gọi trung tâm theo số quý vị đã có."
+  },
+  "email-patient-portal": {
+   "context": "Tuần trước quý vị khám với bác sĩ Patel và có dùng cổng thông tin bệnh nhân của phòng khám.",
+   "subject": "Quý vị có tin nhắn mới",
+   "message": "Quý vị có tin nhắn mới từ nhóm chăm sóc trong cổng thông tin bệnh nhân.\n\nĐể giữ riêng tư, chúng tôi không ghi chi tiết sức khỏe trong email. Để đọc, hãy đăng nhập vào cổng thông tin bệnh nhân theo cách quý vị vẫn làm.\n\nVui lòng đừng trả lời email này.\nPhòng khám bác sĩ Patel",
+   "signs": [
+    {
+     "title": "Khớp với việc có thật.",
+     "detail": "Tuần trước quý vị gặp bác sĩ Patel, nên có tin từ phòng khám là hợp lý."
+    },
+    {
+     "title": "Giữ kín chi tiết.",
+     "detail": "Phòng khám thật không ghi thông tin sức khỏe trong email."
+    },
+    {
+     "title": "Bảo quý vị tự đăng nhập.",
+     "detail": "Email bảo quý vị dùng cổng thông tin theo cách thường ngày, không phải đường link hay mẫu đơn mới."
+    }
+   ],
+   "tip": "Đăng nhập vào cổng thông tin theo cách quý vị vẫn làm, hoặc gọi phòng khám theo số trên thẻ hẹn.",
+   "nextSteps": [
+    {
+     "label": "Bỏ qua, phòng khi là lừa đảo",
+     "note": "Tin có thể nói về sức khỏe của quý vị. Đăng nhập theo cách thường ngày giúp quý vị kiểm tra an toàn."
+    },
+    {
+     "label": "Đăng nhập vào cổng thông tin theo cách vẫn làm",
+     "note": "Nếu có tin thật, quý vị sẽ thấy ở đó. Quý vị không cần gì từ email này."
+    },
+    {
+     "label": "Trả lời và hỏi tin nhắn nói gì",
+     "note": "Email dặn đừng trả lời, và email không phải nơi riêng tư để nói chuyện sức khỏe."
+    }
+   ]
+  },
+  "call-grandchild-accident": {
+   "message": "Người gọi: Bà ơi? Con đây. Con xin lỗi bà. Con bị tai nạn xe, cảnh sát giữ điện thoại của con rồi. Bà đừng nói với ba mẹ nhé. Ba mẹ sẽ giận lắm.\n\nGiọng thứ hai: Chào bà. Tôi là luật sư đang giúp cháu của bà. Cháu cần $2,000 để đóng tiền bảo lãnh tối nay. Một người giao nhận sẽ đến nhà bà trong một giờ nữa để lấy tiền mặt. Xin đừng nói chuyện này với ai. Việc đó có thể gây hại cho vụ của cháu.",
+   "signs": [
+    {
+     "title": "Đây là chuyện khẩn cấp.",
+     "detail": "Hoảng hốt làm khó suy nghĩ, và đó là điều người gọi muốn."
+    },
+    {
+     "title": "Đòi giữ bí mật và lấy tiền mặt.",
+     "detail": "\"Don't tell Mom\" (đừng nói với mẹ) và người đến lấy tiền mặt là dấu hiệu cảnh báo lớn. Luật sư và tòa án thật không cho người đến nhà lấy tiền mặt."
+    },
+    {
+     "title": "Giọng nói có thể là giả.",
+     "detail": "Kẻ lừa đảo có thể dùng AI để bắt chước giọng nói từ một đoạn video ngắn trên mạng, nên giọng giống người thân không phải là bằng chứng."
+    }
+   ],
+   "tip": "Hãy cúp máy. Gọi cho cháu, hoặc cha mẹ của cháu, theo số quý vị đã có. Nhiều gia đình đặt sẵn một từ bí mật để hỏi khi có chuyện khẩn cấp."
+  },
+  "call-bank-code": {
+   "context": "Quý vị có thẻ ghi nợ Chase.",
+   "message": "Người gọi: Xin chào, tôi là Mark ở bộ phận chống gian lận của Chase. Chúng tôi vừa chặn một giao dịch $950 ở tiệm điện tử bằng thẻ ghi nợ của quý vị. Quý vị có mua món đó không?\n\nQuý vị: Không.\n\nNgười gọi: Được rồi, tôi sẽ chặn cho quý vị. Để chắc chắn quý vị là chủ tài khoản, tôi vừa gửi một mã đến điện thoại của quý vị. Xin đọc mã đó cho tôi.",
+   "signs": [
+    {
+     "title": "Tên người gọi có thể bị giả mạo.",
+     "detail": "Thấy \"Chase\" trên màn hình không chứng minh là ngân hàng gọi."
+    },
+    {
+     "title": "Hỏi mã của quý vị.",
+     "detail": "Chase sẽ không bao giờ hỏi mã dùng một lần. Kẻ lừa đảo dùng mã đó để vào tài khoản của quý vị."
+    },
+    {
+     "title": "Làm quý vị sợ trước.",
+     "detail": "Khoản tiền giả lớn làm quý vị lo, nên đọc mã có vẻ như đang giúp."
+    },
+    {
+     "title": "Là khách hàng không có nghĩa là cuộc gọi thật.",
+     "detail": "Kẻ lừa đảo gọi ngẫu nhiên nhiều người và dùng tên một ngân hàng. Ngân hàng thật sẽ không bảo quý vị đọc mã."
+    }
+   ],
+   "tip": "Hãy cúp máy, dù người gọi nghe như thật. Gọi số ở mặt sau thẻ và hỏi xem có vấn đề gì không.",
+   "nextSteps": [
+    {
+     "label": "Đọc mã cho người gọi",
+     "note": "Mã đó giúp kẻ lừa đảo vào tài khoản của quý vị."
+    },
+    {
+     "label": "Hỏi một số để gọi lại",
+     "note": "Số họ cho cũng sẽ dẫn quý vị đến kẻ lừa đảo."
+    },
+    {
+     "label": "Cúp máy và gọi số trên thẻ",
+     "note": "Quý vị gặp đúng ngân hàng thật, còn kẻ lừa đảo không được gì."
+    }
+   ]
+  },
+  "call-tech-support": {
+   "context": "Nhà quý vị có máy tính, và dạo này máy chạy chậm.",
+   "message": "Người gọi: Xin chào, tôi là David ở bộ phận bảo mật máy tính. Hệ thống của chúng tôi cho thấy máy tính của quý vị bị nhiễm vi-rút nguy hiểm, và tin tặc có thể xem thông tin ngân hàng của quý vị. Mời quý vị đến máy tính, tôi sẽ giúp cài một chương trình miễn phí để sửa.",
+   "signs": [
+    {
+     "title": "Quý vị không nhờ giúp.",
+     "detail": "Công ty công nghệ thật không gọi quý vị về vi-rút trong máy tính."
+    },
+    {
+     "title": "Làm quý vị sợ.",
+     "detail": "\"Hackers can see your bank information\" (tin tặc có thể xem thông tin ngân hàng) là để làm quý vị sợ mà làm theo."
+    },
+    {
+     "title": "Muốn vào máy tính của quý vị.",
+     "detail": "\"Chương trình miễn phí\" cho kẻ lừa đảo điều khiển máy tính và xem các tài khoản của quý vị."
+    }
+   ],
+   "tip": "Hãy cúp máy. Đừng bao giờ để người gọi kết nối vào máy tính. Nếu lo có vi-rút, hãy nhờ người thân hoặc một tiệm quý vị tin tưởng xem giúp."
+  },
+  "call-social-security": {
+   "context": "Quý vị đang nhận trợ cấp Social Security.",
+   "message": "Giọng ghi âm: Đây là tin khẩn từ Social Security Administration. Số Social Security của quý vị đã bị đình chỉ vì hoạt động đáng ngờ, và đã có lệnh bắt giữ quý vị. Để nói chuyện với nhân viên và giải quyết ngay hôm nay, hãy bấm phím 1.",
+   "signs": [
+    {
+     "title": "Đe dọa quý vị.",
+     "detail": "Chuyện bắt giữ và số bị \"đình chỉ\" được cố ý làm cho đáng sợ. Số Social Security không bị đình chỉ."
+    },
+    {
+     "title": "Tên trên màn hình có thể bị giả mạo.",
+     "detail": "Màn hình hiện Social Security, nhưng tên người gọi không chứng minh gì. Social Security sẽ không gọi để dọa bắt hay đòi tiền."
+    },
+    {
+     "title": "Muốn quý vị bấm phím 1.",
+     "detail": "Bấm phím 1 sẽ gặp kẻ lừa đảo, họ sẽ hỏi số của quý vị hoặc đòi tiền."
+    }
+   ],
+   "tip": "Hãy cúp máy, đừng bấm gì cả. Nếu lo, hãy tự gọi Social Security theo số 1-800-772-1213."
+  },
+  "call-pharmacy-ready": {
+   "context": "Quý vị lấy thuốc ở Walgreens.",
+   "message": "Giọng ghi âm: Xin chào, đây là Walgreens Pharmacy có tin nhắn cho quý vị. Thuốc theo toa của quý vị đã sẵn sàng tại tiệm Main Street. Quầy thuốc mở đến 9 giờ tối các ngày trong tuần và đến 6 giờ chiều cuối tuần. Nếu có câu hỏi, hãy hỏi dược sĩ khi quý vị đến. Quý vị không cần làm gì. Cảm ơn quý vị đã chọn Walgreens.",
+   "signs": [
+    {
+     "title": "Khớp với điều quý vị đang chờ.",
+     "detail": "Quý vị biết khi nào mình có thuốc chờ lấy."
+    },
+    {
+     "title": "Không đòi gì cả.",
+     "detail": "Không đòi tiền, thông tin cá nhân, và không phải bấm phím nào."
+    },
+    {
+     "title": "Không hối thúc.",
+     "detail": "Cuộc gọi nói quý vị không cần làm gì. Quý vị có thể đến lấy bất cứ lúc nào."
+    }
+   ],
+   "tip": "Nếu không chắc, hãy gọi nhà thuốc theo số trên lọ thuốc."
+  },
+  "call-doctor-confirm": {
+   "context": "Quý vị có hẹn với bác sĩ Patel vào thứ Ba lúc 10 giờ sáng.",
+   "message": "Người gọi: Xin chào, tôi là Maria ở phòng khám bác sĩ Patel. Tôi gọi để xác nhận cuộc hẹn của quý vị vào thứ Ba này lúc 10 giờ sáng. Xin mang theo danh sách thuốc đang dùng và đến sớm khoảng mười phút. Nếu cần đổi giờ, hãy gọi chúng tôi theo số trên thẻ hẹn. Hẹn gặp quý vị thứ Ba!",
+   "signs": [
+    {
+     "title": "Khớp với việc có thật.",
+     "detail": "Quý vị đúng là có hẹn thứ Ba lúc 10 giờ."
+    },
+    {
+     "title": "Không hỏi thông tin gì.",
+     "detail": "Không hỏi ngày sinh, số bảo hiểm hay đòi tiền."
+    },
+    {
+     "title": "Chỉ quý vị đến số đã có.",
+     "detail": "Cô ấy bảo dùng số trên thẻ hẹn, không phải số mới."
+    }
+   ],
+   "tip": "Nếu không chắc, hãy gọi phòng khám theo số trên thẻ hẹn.",
+   "nextSteps": [
+    {
+     "label": "Cảm ơn và sắp xếp đến khám",
+     "note": "Cuộc gọi khớp với cuộc hẹn và không đòi gì, nên quý vị không cần làm gì thêm."
+    },
+    {
+     "label": "Cho biết ngày sinh và số bảo hiểm",
+     "note": "Cô ấy không hỏi những thứ đó. Đừng cho thông tin cá nhân cho người gọi đến."
+    },
+    {
+     "label": "Cúp máy và bỏ cuộc hẹn",
+     "note": "Quý vị đúng là có đặt cuộc hẹn này. Nếu không chắc, hãy gọi số trên thẻ hẹn."
+    }
+   ]
+  },
+  "call-bank-alert": {
+   "context": "Quý vị vừa mua thực phẩm ở Corner Market bằng thẻ ghi nợ Chase.",
+   "message": "Giọng ghi âm: Đây là Chase, có tin nhắn về thẻ ghi nợ có số cuối 4417 của quý vị. Chúng tôi có câu hỏi về khoản mua $54.20 tại Corner Market hôm nay. Chúng tôi sẽ không hỏi quý vị điều gì trong cuộc gọi này. Để trả lời, hãy cúp máy và gọi số ở mặt sau thẻ, hoặc mở ứng dụng Chase. Cảm ơn. Xin chào.",
+   "signs": [
+    {
+     "title": "Khớp với việc quý vị vừa làm.",
+     "detail": "Quý vị đúng là vừa mua thực phẩm ở Corner Market."
+    },
+    {
+     "title": "Không đòi gì trong cuộc gọi.",
+     "detail": "Không hỏi mã số, mật khẩu, và không phải bấm phím nào."
+    },
+    {
+     "title": "Chỉ quý vị đến số đã có.",
+     "detail": "Tên Chase trên màn hình có thể bị giả mạo. Còn số ở mặt sau thẻ thì người gọi không thể thay đổi."
+    }
+   ],
+   "tip": "Hãy cúp máy và gọi số ở mặt sau thẻ. Đó là việc nên làm dù cuộc gọi là thật hay giả.",
+   "nextSteps": [
+    {
+     "label": "Quên chuyện này đi, phòng khi là lừa đảo",
+     "note": "Lần này có câu hỏi thật về thẻ của quý vị. Khi tin có thể quan trọng, hãy tự kiểm tra."
+    },
+    {
+     "label": "Gọi số trên thẻ",
+     "note": "Quý vị gặp đúng ngân hàng thật, dù cuộc gọi là thật hay giả."
+    },
+    {
+     "label": "Gọi lại số vừa gọi đến",
+     "note": "Lần này đúng là ngân hàng. Số giả mạo cũng trông y như vậy, nên hãy dùng số trên thẻ."
+    }
+   ]
+  },
+  "call-daughter-store": {
+   "message": "Người gọi: Mẹ ơi, con Maya đây. Con đang ở chợ. Mẹ còn cần sữa và trứng không? Trên đường về con ghé đưa mẹ. Khi nào rảnh mẹ gọi con nhé.",
+   "signs": [
+    {
+     "title": "Không đòi điều gì nguy hiểm.",
+     "detail": "Không có chuyện khẩn cấp, không đòi tiền, không giữ bí mật. Điều đó quan trọng hơn cái tên trên màn hình hay giọng nói, vì cả hai đều có thể bị giả mạo."
+    },
+    {
+     "title": "Đây là việc hằng ngày.",
+     "detail": "Maya ngỏ ý mua đồ giúp là chuyện bình thường."
+    },
+    {
+     "title": "Quý vị có thể gọi lại.",
+     "detail": "Gọi Maya theo số đã lưu sẽ gặp đúng Maya."
+    }
+   ],
+   "tip": "Nếu có lúc cuộc gọi của người thân nghe lạ, hãy cúp máy và gọi lại theo số quý vị đã lưu."
+  }
+ }
+}
