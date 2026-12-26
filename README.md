@@ -14,6 +14,8 @@ On the home page, the practice choices now come before "Why practice?" so you ca
 
 I also picked new fonts. Headlines use Bricolage Grotesque, and everything you read uses Atkinson Hyperlegible Next, the newer version of the font I had before. I compared a few options, and one of them made a capital I and a small l look almost the same. That's a problem in an app that teaches people to read web addresses closely.
 
+The app now always opens in its light version, and there is a Dark mode button at the top. Before this, it copied your device's setting, so some people saw a dark page without choosing it. The app remembers your choice on that device.
+
 ## Earlier update: what would you do next?
 
 On about one in three practice messages, the app now asks a second question before the feedback: "What would you do next?" You pick from three choices, like opening the store's app, replying, or tapping the link. I added it because spotting a scam is only half of staying safe. Someone who isn't sure about a message is still fine if their next step is a good one.
@@ -120,6 +122,7 @@ I wrote it in plain HTML, CSS, and JavaScript, with no frameworks and no build s
 |---|---|
 | `index.html` | The page structure: the Practice and Learn tabs, home, Learn page, lesson, practice, feedback, results, and tester screens |
 | `styles.css` | Layout, colors, text sizes, and the phone and laptop layouts |
+| `theme.js` | Turns dark mode on before the page is drawn, if you chose it before |
 | `app.js` | Loads the scenarios, switches tabs, runs practice and tester sessions, shows feedback, counts results, and reads the Learn page aloud |
 | `scenarios.json` | The practice texts, emails, and calls with their feedback, kept separate from the code. It has two sets of 12 texts (main practice and retry), 8 emails, and 8 calls. Each one has Spanish, Bengali, and Chinese versions of its message, signs, tip, and (for emails) subject |
 | `quiz.json` | The two quizzes used in tester sessions |
@@ -136,7 +139,7 @@ To add a scenario, add an entry to a set's `scenarios` list in `scenarios.json`.
 
 ## Privacy and security
 
-There are no accounts, and the app doesn't collect any personal information. Practice answers aren't saved or sent anywhere. The only things stored in the browser are your text size and language settings. In tester sessions only (the `?test` link), each finished session's results are saved under a tester number on that device and never sent anywhere.
+There are no accounts, and the app doesn't collect any personal information. Practice answers aren't saved or sent anywhere. The only things stored in the browser are your text size, language, and dark mode settings. In tester sessions only (the `?test` link), each finished session's results are saved under a tester number on that device and never sent anywhere.
 
 Read aloud uses the browser's own speech, so call text never leaves the device. The fonts are hosted with the app, so the page doesn't make requests to other websites. A Content Security Policy only lets the app's own files load, and scenario text is always shown as plain text, never as HTML, so nothing in the data files can run as code.
 

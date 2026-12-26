@@ -66,16 +66,16 @@
   --font: "Atkinson Hyperlegible Next", "Noto Sans Bengali", Arial, sans-serif;
   --head: "Bricolage Grotesque", "Noto Sans Bengali", Arial, sans-serif;
   --radius: 12px;
+  color-scheme: light;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0F1626; --surface: #182238; --ink: #EEF2FA; --muted: #B9C4DA; --line: #37445F; --bubble: #26334F;
-    --accent: #9DBBFF; --accent-deep: #6E93E8; --on-accent: #0F1626;
-    --right: #86DBAA; --right-bg: #143524; --wrong: #FFC27D; --wrong-bg: #3D2A10; --info-bg: #1B2C50; --focus: #FFB067;
-    --hero: #1D2C52; --hero-ink: #FFFFFF; --panel: #263660;
-    --text-tint: #9FBDEB; --email-tint: #E8AC9D; --call-tint: #8FC4B5; --mix-tint: #E3C76A;
-    color-scheme: dark;
-  }
+/* Dark mode is on only when the person picks it with the button in the header. */
+:root[data-theme="dark"] {
+  --bg: #0F1626; --surface: #182238; --ink: #EEF2FA; --muted: #B9C4DA; --line: #37445F; --bubble: #26334F;
+  --accent: #9DBBFF; --accent-deep: #6E93E8; --on-accent: #0F1626;
+  --right: #86DBAA; --right-bg: #143524; --wrong: #FFC27D; --wrong-bg: #3D2A10; --info-bg: #1B2C50; --focus: #FFB067;
+  --hero: #1D2C52; --hero-ink: #FFFFFF; --panel: #263660;
+  --text-tint: #9FBDEB; --email-tint: #E8AC9D; --call-tint: #8FC4B5; --mix-tint: #E3C76A;
+  color-scheme: dark;
 }
 
 /* Text size: "A+" makes every rem-based size 20% larger. */
@@ -141,10 +141,21 @@ h1:focus, h2:focus { outline: none; }
 .tab-btn[aria-current="page"] { color: var(--accent); border-bottom-color: var(--accent); }
 @media (hover: hover) { .tab-btn:hover { color: var(--ink); background: var(--bubble); } }
 .tab-btn:focus-visible { outline-offset: -3px; }
+.theme-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-width: 44px; min-height: 48px; padding: 0 8px; border: 0; border-radius: 8px; background: none; color: var(--ink);
+  font-family: var(--font); font-size: 1.05rem; cursor: pointer;
+}
+.theme-btn svg { flex: none; }
+.theme-btn[aria-pressed="true"] { background: var(--bubble); font-weight: 700; }
+.theme-btn[aria-pressed="true"] path { fill: currentColor; }
+@media (hover: hover) { .theme-btn:hover { background: var(--bubble); } }
 .controls { flex: 1 1 100%; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px; }
 .langs { display: flex; flex-wrap: wrap; align-items: center; gap: 2px; }
 .textsize { display: flex; align-items: center; gap: 2px; }
-.textsize-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); font-size: 1.05rem; color: var(--muted); }
+.textsize-label { font-size: 1.05rem; color: var(--muted); }
+/* Not enough room for these words on a phone. Screen readers still read them. */
+.textsize-label, .theme-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .lang-btn, .size-btn {
   min-height: 48px; padding: 0 8px; border: 0; border-radius: 8px; background: none; color: var(--ink);
   font-family: var(--font); font-size: 1.05rem; cursor: pointer;
@@ -157,7 +168,7 @@ h1:focus, h2:focus { outline: none; }
 }
 @media (hover: hover) { .lang-btn:hover, .size-btn:hover { background: var(--bubble); } }
 /* Small phones: tighter spacing keeps the header to two rows in every language. */
-@media (max-width: 429px) {
+@media (max-width: 479px) {
   .brand { font-size: 1rem; gap: 6px; max-width: 9.2em; }
   .brand-mark { width: 34px; height: 34px; }
   .topbar-inner { column-gap: 2px; }
@@ -165,6 +176,13 @@ h1:focus, h2:focus { outline: none; }
   .controls, .langs, .textsize { gap: 0; }
   .lang-btn { padding: 0 5px; min-width: 44px; }
   .size-btn { padding: 0 5px; }
+}
+/* The name needs the logo's space here, so the header stays at two rows. */
+@media (max-width: 404px) {
+  .brand-mark { display: none; }
+  .brand { max-width: 6.6em; }
+  .tab-btn { padding: 0 4px; min-width: 44px; }
+  .theme-btn { padding: 0; }
 }
 
 /* Screens */
@@ -218,7 +236,8 @@ h1:focus, h2:focus { outline: none; }
 .home { display: grid; gap: 20px; align-items: center; padding-top: 28px; }
 .home h1 { font-size: 2.35rem; line-height: 1.08; letter-spacing: -0.025em; }
 .home-text { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
-.home-art { position: relative; display: flex; justify-content: center; height: 10.75rem; overflow: hidden; }
+/* Only the bottom edge crops the phone. The drawings may reach past the sides. */
+.home-art { position: relative; display: flex; justify-content: center; height: 10.75rem; clip-path: inset(-40px -40px 0); }
 .home-art > svg { position: absolute; }
 .art-envelope { width: 104px; left: 0; bottom: 14px; rotate: -8deg; }
 .art-handset { width: 92px; right: 0; bottom: 4px; }
@@ -235,6 +254,9 @@ h1:focus, h2:focus { outline: none; }
 }
 .phone-bubble-safe { background: #CFE3FF; align-self: flex-end; border-radius: 16px 16px 4px 16px; }
 .phone-q { margin-top: 8px; text-align: center; font-weight: 700; font-size: 1.05rem; }
+/* Navy outlines would disappear on the dark background. */
+:root[data-theme="dark"] .phone { border-color: #9FB4DD; }
+:root[data-theme="dark"] .art-glass [stroke="#14213D"] { stroke: #9FB4DD; }
 @media (max-width: 899px) { .phone-bubble-safe { display: none; } }
 /* On the narrowest phones the choices matter more than the drawing. */
 @media (max-width: 359px) { .home-art { display: none; } .home { padding-bottom: 28px; } }
@@ -493,8 +515,14 @@ h1:focus, h2:focus { outline: none; }
   .brand { max-width: none; font-size: 1.1rem; gap: 10px; }
   .tabs-inner { gap: 4px; }
   .tab-btn { padding: 0 10px; font-size: 1.15rem; }
-  .textsize-label { position: static; width: auto; height: auto; clip-path: none; margin-right: 6px; }
 }
+/* The words for these settings show wherever the header has room for them. */
+@media (min-width: 700px) and (max-width: 899px), (min-width: 1180px) {
+  .textsize-label, .theme-label { position: static; width: auto; height: auto; clip-path: none; }
+  .textsize-label { margin-right: 6px; }
+}
+/* The Spanish words are longer, and A and A+ are clear without them. */
+@media (min-width: 1180px) { html[lang="es"] .textsize-label { display: none; } }
 
 /* Wider screens: laptop and tablet layout */
 @media (min-width: 900px) {
@@ -504,7 +532,7 @@ h1:focus, h2:focus { outline: none; }
   .actions-end .btn, .actions-center .btn { flex: 0 0 auto; }
   .lead { font-size: 1.4rem; }
 
-  .topbar-inner { padding-block: 0; min-height: 72px; }
+  .topbar-inner { padding-block: 0; min-height: 72px; column-gap: 8px; }
   .controls { flex: 0 1 auto; }
   .tabs { margin-left: 12px; margin-right: auto; }
   .tab-btn { min-height: 72px; padding: 0 14px; }
@@ -564,6 +592,12 @@ h1:focus, h2:focus { outline: none; }
   .done-top { padding-block: 48px; }
   .done .split { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 24px; align-items: stretch; }
   .done .actions-center { justify-content: flex-start; }
+}
+
+/* Smaller laptops: smaller drawings, so they don't cover the words on the phone. */
+@media (min-width: 900px) and (max-width: 1099px) {
+  .art-envelope { width: 120px; left: -24px; }
+  .art-glass { width: 120px; right: -14px; }
 }
 
 /* Tester session (reached only through the ?test link) */

@@ -4,6 +4,7 @@
   "en": {
     "langName": "English",
     "textSize": "Text size",
+    "darkMode": "Dark mode",
     "language": "Language",
     "homeTitle": "Practice spotting scams in a safe place",
     "homeLead": "These messages and calls are made up, so nothing you tap here can hurt you. Decide if each one is safe or suspicious, and see what to look for.",
@@ -239,6 +240,7 @@
   "es": {
     "langName": "Español",
     "textSize": "Tamaño del texto",
+    "darkMode": "Modo oscuro",
     "language": "Idioma",
     "homeTitle": "Practique cómo reconocer estafas en un lugar seguro",
     "homeLead": "Estos mensajes y llamadas son inventados, así que nada de lo que toque aquí puede hacerle daño. Decida si cada uno es seguro o sospechoso, y vea qué señales debe buscar.",
@@ -474,6 +476,7 @@
   "bn": {
     "langName": "বাংলা",
     "textSize": "লেখার আকার",
+    "darkMode": "ডার্ক মোড",
     "language": "ভাষা",
     "homeTitle": "নিরাপদ জায়গায় প্রতারণা চেনার অনুশীলন করুন",
     "homeLead": "এই মেসেজ আর ফোনকলগুলো বানানো, তাই এখানে কিছু চাপলে আপনার কোনো ক্ষতি হবে না। প্রতিটি নিরাপদ নাকি সন্দেহজনক, তা ঠিক করুন, আর কোন লক্ষণগুলো খেয়াল করতে হয় তা দেখুন।",
@@ -709,6 +712,7 @@
   "zh": {
     "langName": "中文",
     "textSize": "字体大小",
+    "darkMode": "深色模式",
     "language": "语言",
     "homeTitle": "在安全的地方练习识别诈骗",
     "homeLead": "这里的信息和电话都是编出来的，所以您点什么都不会有危险。判断每一条是安全的还是可疑的，并看看应该注意什么。",

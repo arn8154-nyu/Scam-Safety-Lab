@@ -7,6 +7,7 @@
 <meta name="description" content="Practice spotting scam texts, emails, and phone calls in a safe place. Free, no account needed. Instructions in English, Spanish, Bengali, and Chinese.">
 <title>Scam-Safety Practice Lab</title>
 <link rel="icon" href="data:,">
+<script src="theme.js"></script>
 <link rel="stylesheet" href="styles.css">
 <script src="app.js" defer></script>
 </head>
@@ -26,6 +27,10 @@
           </button>
         </div>
       </nav>
+      <button type="button" class="theme-btn" id="theme-btn" aria-pressed="false">
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+        <span class="theme-label" data-i18n="darkMode">Dark mode</span>
+      </button>
       <div class="controls">
       <div class="langs" role="group" aria-label="Language" id="lang-group">
         <button type="button" class="lang-btn" data-lang="en" lang="en" aria-pressed="true">English</button>
