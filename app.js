@@ -319,6 +319,15 @@
       });
   }
 
+  // The highlighted phrase can occur anywhere in a translated heading.
+  function highlightHeading(heading, phrase) {
+    var text = heading.textContent;
+    var start = text.indexOf(phrase);
+    if (!phrase || start < 0) { return; }
+    heading.replaceChildren(text.slice(0, start), el("span", "heading-stroke", phrase),
+      text.slice(start + phrase.length));
+  }
+
   // Put the current language's words into every element marked data-i18n,
   // then redraw whatever screen is showing.
   function applyWords() {
@@ -326,6 +335,8 @@
     Array.prototype.forEach.call(document.querySelectorAll("[data-i18n]"), function (el) {
       el.textContent = t(el.getAttribute("data-i18n"));
     });
+    highlightHeading($("home-title"), t("homeTitleHighlight"));
+    highlightHeading($("why-title"), t("whyTitle"));
     // Links whose address changes with the language (Spanish FTC pages, for example).
     Array.prototype.forEach.call(document.querySelectorAll("[data-href]"), function (el) {
       var url = t(el.getAttribute("data-href"));
@@ -460,9 +471,13 @@
     time.className = "message-time";
     time.textContent = scenario.time;
 
-    container.appendChild(from);
-    container.appendChild(bubble);
-    container.appendChild(time);
+    if (container.id === "practice-message") {
+      var contact = el("div", "text-contact");
+      contact.append($("text-avatar").content.cloneNode(true), from);
+      container.append(contact, time, bubble);
+    } else {
+      container.append(from, bubble, time);
+    }
   }
 
   /* ---------- Marking the signs on the message ---------- */
@@ -846,6 +861,7 @@
   function drawPractice() {
     var scenario = scenarios[current];
     $("practice-count").textContent = countLabel(current);
+    $("screen-practice").classList.toggle("text-practice", (scenario.channel || "text") === "text");
     $("practice-fill").style.width = ((current + 1) / scenarios.length * 100) + "%";
     var cw = channelWords(scenario);
     $("practice-chip").textContent = t(cw.chip);

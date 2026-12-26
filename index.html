@@ -16,7 +16,13 @@
 <div class="app">
   <header class="topbar">
     <div class="topbar-row">
-      <p class="brand"><svg class="brand-mark" aria-hidden="true" width="40" height="40" viewBox="0 0 40 40"><rect width="40" height="40" rx="9" fill="#2250D0"/><rect x="8" y="10" width="24" height="5" rx="2.5" fill="#fff"/><rect x="6" y="17.500" width="28" height="7" rx="2" fill="#FFD54F"/><rect x="8" y="27" width="15" height="5" rx="2.500" fill="#fff"/></svg><span>Scam-Safety Practice Lab</span></p>
+      <p class="brand" lang="en" dir="ltr">
+        <svg class="brand-mark" aria-hidden="true" width="38" height="38" viewBox="0 0 30 30">
+          <path fill="#4b43c9" d="M0 5 12 1l3 5 3-5 12 4v22l-12-4-3 5-3-5-12 4z"/>
+          <circle cx="15" cy="12" r="6" fill="#ffb02c"/>
+        </svg>
+        <span><span class="brand-name">Scam-Safety</span> Practice Lab</span>
+      </p>
       <button type="button" class="theme-btn" id="theme-btn" role="switch" aria-checked="false">
         <span data-i18n="darkMode">Dark mode</span>
         <span class="switch" aria-hidden="true"></span>
@@ -276,9 +282,16 @@
       </div>
       <div class="split">
         <div class="split-main">
-          <p class="chip" id="practice-chip">Text message</p>
-          <p class="note" id="practice-note"></p>
-          <div class="context" id="practice-context" hidden></div>
+          <div class="practice-intro">
+            <p class="chip" id="practice-chip">Text message</p>
+            <p class="note" id="practice-note"></p>
+            <div class="context" id="practice-context" hidden></div>
+          </div>
+          <template id="text-avatar">
+            <svg aria-hidden="true" class="text-avatar" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+              <path d="M3 6h23v15H13l-7 6v-6H3Z M9 12h11m-11 4h6"/>
+            </svg>
+          </template>
           <div class="message-card" id="practice-message"></div>
           <div class="listen" id="practice-listen" hidden></div>
           <div class="translate" id="practice-translate" hidden></div>

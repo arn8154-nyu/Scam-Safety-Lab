@@ -17,6 +17,13 @@ const plainFact = (text) => text
   .replace(/\$/g, "");
 const placeholders = (text) => (text.match(/\{\w+\}/g) || []).sort();
 
+test("each homepage highlight matches its translated heading", () => {
+  for (const code of ["en", ...LANGUAGES]) {
+    const words = code === "en" ? english : languages[code].words;
+    assert.ok(words.homeTitleHighlight && words.homeTitle.includes(words.homeTitleHighlight), code);
+  }
+});
+
 test("every practice set and quiz is half scams and half safe", () => {
   const groups = [...practiceSets.map((set) => set.items), quiz.pre, quiz.post];
   for (const items of groups) {
