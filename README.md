@@ -14,7 +14,7 @@ On the home page, the practice choices now come before "Why practice?" so you ca
 
 I also picked new fonts. Headlines use Bricolage Grotesque, and everything you read uses Atkinson Hyperlegible Next, the newer version of the font I had before. I compared a few options, and one of them made a capital I and a small l look almost the same. That's a problem in an app that teaches people to read web addresses closely.
 
-The app now always opens in its light version, and there is a Dark mode button at the top. Before this, it copied your device's setting, so some people saw a dark page without choosing it. The app remembers your choice on that device.
+The app now always opens in its light version, and there is a Dark mode switch at the top. Before this, it copied your device's setting, so some people saw a dark page without choosing it. The app remembers your choice on that device.
 
 ## Earlier update: what would you do next?
 

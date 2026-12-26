@@ -66,6 +66,8 @@
   --font: "Atkinson Hyperlegible Next", "Noto Sans Bengali", Arial, sans-serif;
   --head: "Bricolage Grotesque", "Noto Sans Bengali", Arial, sans-serif;
   --radius: 12px;
+  --switch-off: #6E7A92;   /* 3:1 or better on the page, so the switch is easy to see */
+  --switch-on: #2250D0;
   color-scheme: light;
 }
 /* Dark mode is on only when the person picks it with the button in the header. */
@@ -75,6 +77,7 @@
   --right: #86DBAA; --right-bg: #143524; --wrong: #FFC27D; --wrong-bg: #3D2A10; --info-bg: #1B2C50; --focus: #FFB067;
   --hero: #1D2C52; --hero-ink: #FFFFFF; --panel: #263660;
   --text-tint: #9FBDEB; --email-tint: #E8AC9D; --call-tint: #8FC4B5; --mix-tint: #E3C76A;
+  --switch-on: #4F7BF0;
   color-scheme: dark;
 }
 
@@ -109,81 +112,87 @@ h1:focus, h2:focus { outline: none; }
   box-shadow: 0 0 0 100vmax var(--band, var(--hero)); clip-path: inset(0 -100vmax);
 }
 
-/* Header: name, sections and settings */
+/* Header. Top row: the name and the Dark mode switch. Second row: the two
+   sections, then text size, then languages. On phones languages get a third row. */
 .topbar { background: var(--bg); border-bottom: 1px solid var(--line); }
-.topbar-inner, .wrap {
+.topbar-row, .wrap {
   max-width: 1120px;
   margin: 0 auto;
   padding-left: max(16px, env(safe-area-inset-left, 0px));
   padding-right: max(16px, env(safe-area-inset-right, 0px));
 }
-.topbar-inner {
-  padding-block: 8px;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 4px 6px;
-}
+.topbar-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 16px; }
+.topbar-row:first-child { padding-top: 6px; }
+.topbar-nav { padding-bottom: 6px; }
 .brand {
-  display: flex; align-items: center; gap: 8px; max-width: 9.8em;
+  display: flex; align-items: center; gap: 10px; max-width: 9.8em;
   font-family: var(--head); font-weight: 750; font-size: 1.05rem; line-height: 1.15;
 }
-.brand-mark { flex: none; }
-.tabs { margin-left: auto; }
-.tabs-inner { display: flex; }
+.brand-mark { flex: none; width: 36px; height: 36px; }
+
+/* Dark mode: an on/off switch. The knob's side shows the state, not only the color. */
+.theme-btn {
+  display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0; margin-left: auto;
+  border: 0; background: none; color: var(--ink); font-family: var(--font); font-size: 1.05rem; cursor: pointer;
+}
+.switch { flex: none; position: relative; width: 52px; height: 32px; border-radius: 16px; background: var(--switch-off); transition: background-color 0.15s; }
+.switch::after {
+  content: ""; position: absolute; top: 3px; left: 3px; width: 26px; height: 26px; border-radius: 50%;
+  background: #FFFFFF; transition: translate 0.15s;
+}
+.theme-btn[aria-checked="true"] .switch { background: var(--switch-on); }
+.theme-btn[aria-checked="true"] .switch::after { translate: 20px 0; }
+
+.tabs-inner { display: flex; gap: 4px; margin-left: -10px; }
 .tab-btn {
   display: inline-flex; align-items: center; justify-content: center;
-  min-height: 52px; padding: 0 8px; background: none; color: var(--ink);
+  min-height: 48px; padding: 0 10px; background: none; color: var(--ink);
   border: none; border-bottom: 4px solid transparent;
-  font-family: var(--head); font-size: 1.1rem; font-weight: 750; cursor: pointer;
+  font-family: var(--head); font-size: 1.2rem; font-weight: 750; cursor: pointer;
 }
 .tab-btn[aria-current="page"] { color: var(--accent); border-bottom-color: var(--accent); }
 @media (hover: hover) { .tab-btn:hover { color: var(--ink); background: var(--bubble); } }
 .tab-btn:focus-visible { outline-offset: -3px; }
-.theme-btn {
-  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-  min-width: 44px; min-height: 48px; padding: 0 8px; border: 0; border-radius: 8px; background: none; color: var(--ink);
-  font-family: var(--font); font-size: 1.05rem; cursor: pointer;
-}
-.theme-btn svg { flex: none; }
-.theme-btn[aria-pressed="true"] { background: var(--bubble); font-weight: 700; }
-.theme-btn[aria-pressed="true"] path { fill: currentColor; }
-@media (hover: hover) { .theme-btn:hover { background: var(--bubble); } }
-.controls { flex: 1 1 100%; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px; }
-.langs { display: flex; flex-wrap: wrap; align-items: center; gap: 2px; }
-.textsize { display: flex; align-items: center; gap: 2px; }
-.textsize-label { font-size: 1.05rem; color: var(--muted); }
+
+.textsize { display: flex; align-items: center; gap: 2px; margin-left: auto; }
 /* Not enough room for these words on a phone. Screen readers still read them. */
-.textsize-label, .theme-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.textsize-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); font-size: 1.05rem; color: var(--muted); }
+.langs { flex: 1 1 100%; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; margin-inline: -8px; padding-top: 6px; border-top: 1px solid var(--line); }
 .lang-btn, .size-btn {
-  min-height: 48px; padding: 0 8px; border: 0; border-radius: 8px; background: none; color: var(--ink);
+  min-width: 44px; min-height: 44px; padding: 0 8px; border: 0; border-radius: 8px; background: none; color: var(--ink);
   font-family: var(--font); font-size: 1.05rem; cursor: pointer;
 }
-.size-btn { min-width: 44px; height: 48px; font-size: 1.1rem; font-weight: 700; }
+.size-btn { font-size: 1.1rem; font-weight: 700; }
 .size-btn-large { font-size: 1.35rem; }
 .lang-btn[aria-pressed="true"], .size-btn[aria-pressed="true"] {
   background: var(--bubble); font-weight: 700;
   text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 5px;
 }
 @media (hover: hover) { .lang-btn:hover, .size-btn:hover { background: var(--bubble); } }
-/* Small phones: tighter spacing keeps the header to two rows in every language. */
-@media (max-width: 479px) {
-  .brand { font-size: 1rem; gap: 6px; max-width: 9.2em; }
-  .brand-mark { width: 34px; height: 34px; }
-  .topbar-inner { column-gap: 2px; }
-  .tab-btn { padding: 0 6px; font-size: 1.05rem; }
-  .controls, .langs, .textsize { gap: 0; }
-  .lang-btn { padding: 0 5px; min-width: 44px; }
-  .size-btn { padding: 0 5px; }
+
+@media (min-width: 560px) {
+  .brand { max-width: none; font-size: 1.2rem; }
+  .textsize-label { position: static; width: auto; height: auto; clip-path: none; margin-right: 6px; }
 }
-/* The name needs the logo's space here, so the header stays at two rows. */
-@media (max-width: 404px) {
-  .brand-mark { display: none; }
-  .brand { max-width: 6.6em; }
-  .tab-btn { padding: 0 4px; min-width: 44px; }
-  .theme-btn { padding: 0; }
+@media (min-width: 800px) {
+  .topbar-row:first-child { padding-top: 10px; }
+  .topbar-nav { padding-bottom: 0; }
+  .brand-mark { width: 40px; height: 40px; }
+  .brand { font-size: 1.3rem; }
+  .tab-btn { min-height: 56px; padding: 0 14px; font-size: 1.25rem; }
+  .tabs-inner { margin-left: -14px; }
+  .langs { flex: 0 1 auto; gap: 6px; margin: 0 -8px 0 24px; padding-top: 0; border-top: 0; }
 }
+/* Small phones: a little tighter, so longer languages keep to three rows. */
+@media (max-width: 399px) {
+  .topbar-row { column-gap: 8px; }
+  .brand { gap: 8px; font-size: 1rem; }
+  .brand-mark { width: 32px; height: 32px; }
+  .theme-btn { gap: 8px; }
+  .tab-btn { padding: 0 8px; font-size: 1.1rem; }
+  .tabs-inner { gap: 0; margin-left: -8px; }
+}
+@media (max-width: 349px) { .brand-mark { display: none; } }
 
 /* Screens */
 .wrap { padding-bottom: 48px; }
@@ -510,19 +519,6 @@ h1:focus, h2:focus { outline: none; }
 @media (hover: hover) { .lp-ready .btn-primary:hover { background: #FFE079; } }
 .learnpage > .fineprint { padding-top: 24px; }
 
-@media (min-width: 560px) {
-  .topbar-inner { column-gap: 20px; }
-  .brand { max-width: none; font-size: 1.1rem; gap: 10px; }
-  .tabs-inner { gap: 4px; }
-  .tab-btn { padding: 0 10px; font-size: 1.15rem; }
-}
-/* The words for these settings show wherever the header has room for them. */
-@media (min-width: 700px) and (max-width: 899px), (min-width: 1180px) {
-  .textsize-label, .theme-label { position: static; width: auto; height: auto; clip-path: none; }
-  .textsize-label { margin-right: 6px; }
-}
-/* The Spanish words are longer, and A and A+ are clear without them. */
-@media (min-width: 1180px) { html[lang="es"] .textsize-label { display: none; } }
 
 /* Wider screens: laptop and tablet layout */
 @media (min-width: 900px) {
@@ -531,11 +527,6 @@ h1:focus, h2:focus { outline: none; }
   .screen { padding-top: 36px; }
   .actions-end .btn, .actions-center .btn { flex: 0 0 auto; }
   .lead { font-size: 1.4rem; }
-
-  .topbar-inner { padding-block: 0; min-height: 72px; column-gap: 8px; }
-  .controls { flex: 0 1 auto; }
-  .tabs { margin-left: 12px; margin-right: auto; }
-  .tab-btn { min-height: 72px; padding: 0 14px; }
 
   .home { grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: 48px; padding-top: 0; min-height: 430px; }
   .home h1 { font-size: 3.6rem; line-height: 1.02; }
@@ -654,5 +645,5 @@ html[lang="bn"] .signs li::before { content: counter(sign, bengali); }
 html[lang="bn"] .study-steps { list-style: bengali; }
 
 @media (prefers-reduced-motion: reduce) {
-  .progress-fill { transition: none; }
+  .progress-fill, .switch, .switch::after { transition: none; }
 }

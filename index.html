@@ -15,8 +15,14 @@
 <!-- APP:START -->
 <div class="app">
   <header class="topbar">
-    <div class="topbar-inner">
+    <div class="topbar-row">
       <p class="brand"><svg class="brand-mark" aria-hidden="true" width="40" height="40" viewBox="0 0 40 40"><rect width="40" height="40" rx="9" fill="#2250D0"/><rect x="8" y="10" width="24" height="5" rx="2.5" fill="#fff"/><rect x="6" y="17.500" width="28" height="7" rx="2" fill="#FFD54F"/><rect x="8" y="27" width="15" height="5" rx="2.500" fill="#fff"/></svg><span>Scam-Safety Practice Lab</span></p>
+      <button type="button" class="theme-btn" id="theme-btn" role="switch" aria-checked="false">
+        <span data-i18n="darkMode">Dark mode</span>
+        <span class="switch" aria-hidden="true"></span>
+      </button>
+    </div>
+    <div class="topbar-row topbar-nav">
       <nav class="tabs" id="tabs" aria-label="Sections">
         <div class="tabs-inner">
           <button type="button" class="tab-btn" data-tab="home" aria-current="page">
@@ -27,22 +33,16 @@
           </button>
         </div>
       </nav>
-      <button type="button" class="theme-btn" id="theme-btn" aria-pressed="false">
-        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
-        <span class="theme-label" data-i18n="darkMode">Dark mode</span>
-      </button>
-      <div class="controls">
-      <div class="langs" role="group" aria-label="Language" id="lang-group">
-        <button type="button" class="lang-btn" data-lang="en" lang="en" aria-pressed="true">English</button>
-        <button type="button" class="lang-btn" data-lang="es" lang="es" aria-pressed="false">Español</button>
-        <button type="button" class="lang-btn" data-lang="bn" lang="bn" aria-pressed="false">বাংলা</button>
-        <button type="button" class="lang-btn" data-lang="zh" lang="zh-Hans" aria-pressed="false">中文</button>
-      </div>
       <div class="textsize" role="group" aria-label="Text size" id="size-group">
         <span class="textsize-label" data-i18n="textSize">Text size</span>
         <button type="button" id="size-normal" class="size-btn" data-size="normal" aria-pressed="true">A</button>
         <button type="button" id="size-large" class="size-btn size-btn-large" data-size="large" aria-pressed="false">A+</button>
       </div>
+      <div class="langs" role="group" aria-label="Language" id="lang-group">
+        <button type="button" class="lang-btn" data-lang="en" lang="en" aria-pressed="true">English</button>
+        <button type="button" class="lang-btn" data-lang="es" lang="es" aria-pressed="false">Español</button>
+        <button type="button" class="lang-btn" data-lang="bn" lang="bn" aria-pressed="false">বাংলা</button>
+        <button type="button" class="lang-btn" data-lang="zh" lang="zh-Hans" aria-pressed="false">中文</button>
       </div>
     </div>
   </header>

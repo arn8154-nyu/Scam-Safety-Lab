@@ -217,7 +217,7 @@
   function setTheme(dark) {
     if (dark) { document.documentElement.setAttribute("data-theme", "dark"); }
     else { document.documentElement.removeAttribute("data-theme"); }
-    $("theme-btn").setAttribute("aria-pressed", String(dark));
+    $("theme-btn").setAttribute("aria-checked", String(dark));
     try { localStorage.setItem(THEME_KEY, dark ? "dark" : "light"); } catch (e) { /* storage blocked: fine */ }
   }
 
@@ -1602,7 +1602,7 @@
       btn.addEventListener("click", function () { setLanguage(btn.getAttribute("data-lang"), true); });
     });
 
-    $("theme-btn").setAttribute("aria-pressed", String(isDark()));
+    $("theme-btn").setAttribute("aria-checked", String(isDark()));
     $("theme-btn").addEventListener("click", function () { setTheme(!isDark()); });
     $("size-normal").addEventListener("click", function () { setTextSize("normal"); });
     $("size-large").addEventListener("click", function () { setTextSize("large"); });
