@@ -206,6 +206,9 @@ h1:focus, h2:focus { outline: none; }
 .fineprint { color: var(--muted); font-size: 1rem; }
 .status { margin: 20px 0; color: var(--wrong); font-size: 1.15rem; }
 .status:empty { display: none; }
+/* Hidden at first, then shown after 6 seconds without needing any script. */
+.not-started { height: 0; margin: 0; overflow: hidden; visibility: hidden; animation: not-started 0s 6s forwards; }
+@keyframes not-started { to { height: auto; margin: 20px 0; visibility: visible; } }
 .note { font-size: 1.1rem; color: var(--ink); background: var(--info-bg); border-radius: 8px; padding: 10px 14px; }
 .note:empty { display: none; }
 .tip { background: var(--surface); border: 2px solid var(--line); border-radius: var(--radius); padding: 20px; display: flex; flex-direction: column; gap: 8px; }
@@ -287,6 +290,7 @@ h1:focus, h2:focus { outline: none; }
 .split-main, .split-side { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
 .choice-list { display: flex; flex-direction: column; gap: 14px; }
 #practice-title { font-size: 1.9rem; }
+#step-title, #quiz-title { font-size: 1.6rem; }
 .chip { align-self: flex-start; font-family: var(--head); font-size: 1.5rem; font-weight: 750; line-height: 1.2; letter-spacing: -0.015em; }
 #practice-note { background: none; padding: 0; margin-top: -8px; color: var(--muted); }
 .context {
@@ -366,7 +370,7 @@ h1:focus, h2:focus { outline: none; }
   border-radius: var(--radius); background: var(--right-bg);
 }
 .result.is-wrong { background: var(--wrong-bg); }
-.result h2 { font-size: 1.7rem; }
+.result h1, .result h2 { font-size: 1.7rem; }
 .result-icon { flex-shrink: 0; color: var(--right); }
 .result.is-wrong .result-icon { color: var(--wrong); }
 .result .result-icon-wrong, .result.is-wrong .result-icon-right { display: none; }
@@ -377,7 +381,7 @@ h1:focus, h2:focus { outline: none; }
 #step-result { margin-top: -10px; }
 #signs-title { font-size: 1.6rem; }
 #screen-feedback .tip { background: var(--panel); color: var(--on-panel); border: 0; }
-#screen-feedback .tip h3 { font-size: 1.5rem; }
+#screen-feedback .tip h2 { font-size: 1.5rem; }
 
 /* Answer page: the signs marked on the message */
 .marked { --mark: #FFD54F; }
@@ -386,6 +390,10 @@ h1:focus, h2:focus { outline: none; }
   background: var(--mark); color: #18202B; font-weight: 700; padding: 0 3px; border-radius: 3px;
   -webkit-box-decoration-break: clone; box-decoration-break: clone;
 }
+/* A phrase is marked in two parts so its number stays beside its last letters. */
+.sign-mark-start { padding-right: 0; border-top-right-radius: 0; border-bottom-right-radius: 0; }
+.sign-mark-end { padding-left: 0; border-top-left-radius: 0; border-bottom-left-radius: 0; }
+.sign-keep { white-space: nowrap; }
 .sign-number {
   display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
   min-width: 1.6em; height: 1.6em; border-radius: 50%; margin: 0 2px 0 5px;

@@ -45,6 +45,13 @@
   <main class="wrap">
     <p class="lang-note" id="lang-note" role="note" data-i18n="langNote"></p>
     <p class="status" id="load-status" role="status"></p>
+    <!-- Appears by itself if app.js hasn't started after a few seconds. app.js removes it. -->
+    <div class="status not-started" id="not-started">
+      <p lang="en">The practice didn't load. Check your internet connection, then refresh the page.</p>
+      <p lang="es">La práctica no se cargó. Revise su conexión a internet y vuelva a cargar la página.</p>
+      <p lang="bn">অনুশীলন লোড হয়নি। ইন্টারনেট সংযোগ দেখে পেজটি রিফ্রেশ করুন।</p>
+      <p lang="zh-Hans">练习内容没有加载出来。请检查网络连接，然后刷新页面。</p>
+    </div>
     <!-- Home -->
     <section id="screen-home" class="screen" aria-labelledby="home-title">
       <div class="home">
@@ -249,7 +256,7 @@
           <div class="translate" id="practice-translate" hidden></div>
         </div>
         <div class="split-side">
-          <h2 id="practice-title" tabindex="-1">Is this message safe or suspicious?</h2>
+          <h1 id="practice-title" tabindex="-1">Is this message safe or suspicious?</h1>
           <div class="choice-list">
             <button type="button" class="btn btn-choice" data-answer="safe" data-i18n="looksSafe">Looks safe</button>
             <button type="button" class="btn btn-choice" data-answer="suspicious" data-i18n="seemsSuspicious">Seems suspicious</button>
@@ -270,7 +277,7 @@
       </div>
       <div class="split">
         <div class="split-main">
-          <h2 id="step-title" tabindex="-1" data-i18n="nextStepTitle">What would you do next?</h2>
+          <h1 id="step-title" tabindex="-1" data-i18n="nextStepTitle">What would you do next?</h1>
           <p id="step-choice">You chose: Seems suspicious</p>
           <div class="choice-list" id="step-list"></div>
         </div>
@@ -296,7 +303,7 @@
         <svg class="result-icon result-icon-right" aria-hidden="true" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6"/></svg>
         <svg class="result-icon result-icon-wrong" aria-hidden="true" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 11v6"/><path d="M12 7.5h.01"/></svg>
         <div class="result-text">
-          <h2 id="feedback-title" tabindex="-1">Good catch. This is a scam.</h2>
+          <h1 id="feedback-title" tabindex="-1">Good catch. This is a scam.</h1>
           <p id="feedback-choice">You chose: Seems suspicious</p>
           <p id="feedback-note" class="result-note"></p>
         </div>
@@ -319,10 +326,10 @@
           <div class="translate" id="feedback-translate" hidden></div>
         </div>
         <div class="split-side">
-          <h3 id="signs-title">Warning signs</h3>
+          <h2 id="signs-title">Warning signs</h2>
           <ol class="signs" id="signs-list"></ol>
           <div class="tip">
-            <h3 id="tip-title">What to do instead</h3>
+            <h2 id="tip-title">What to do instead</h2>
             <p id="tip-text"></p>
           </div>
         </div>
@@ -447,7 +454,7 @@
           <div class="translate" id="quiz-translate" hidden></div>
         </div>
         <div class="split-side">
-          <h2 id="quiz-title" tabindex="-1">Is this message safe or suspicious?</h2>
+          <h1 id="quiz-title" tabindex="-1">Is this message safe or suspicious?</h1>
           <div class="choice-list">
             <button type="button" class="btn btn-choice" data-quiz-answer="safe" data-i18n="looksSafe">Looks safe</button>
             <button type="button" class="btn btn-choice" data-quiz-answer="suspicious" data-i18n="seemsSuspicious">Seems suspicious</button>

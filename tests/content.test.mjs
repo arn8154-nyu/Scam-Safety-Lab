@@ -98,6 +98,11 @@ test("index.html holds the current English text", () => {
   }
 });
 
+test("the message for when app.js doesn't load is in every language", () => {
+  const html = read("index.html");
+  for (const code of ["en", ...OTHER_LANGUAGES]) { assert.ok(html.includes(`>${escapeHtml(words[code].loadError)}</p>`), code); }
+});
+
 test("the page keeps its strict security policy", () => {
   const html = read("index.html");
   assert.match(html, /script-src 'self'; style-src 'self'/);

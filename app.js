@@ -418,6 +418,20 @@
     return badge;
   }
 
+  // Marks a phrase and adds its number. The last few letters, the number and
+  // any punctuation right after it are kept on one line. Only a few letters,
+  // so a long web address can still wrap on a small screen.
+  function appendMark(parts, h, after) {
+    var tail = h.text.match(/\S{1,6}$/)[0];
+    var start = h.text.slice(0, h.text.length - tail.length);
+    if (start) { parts.appendChild(el("mark", "sign-mark sign-mark-start", start)); }
+    var keep = el("span", "sign-keep");
+    keep.appendChild(el("mark", "sign-mark" + (start ? " sign-mark-end" : ""), tail));
+    keep.appendChild(signNumber(h.sign));
+    keep.appendChild(document.createTextNode(after));
+    parts.appendChild(keep);
+  }
+
   // The note shows the sign's title. The full reason is in the list below,
   // under the same number.
   function signNote(n, signs) {
@@ -435,12 +449,12 @@
     var at = 0;
     found.forEach(function (h, i) {
       parts.appendChild(document.createTextNode(text.slice(at, h.start)));
-      var mark = el("mark", "sign-mark", h.text);
-      parts.appendChild(mark);
-      parts.appendChild(signNumber(h.sign));
       at = h.start + h.text.length;
+      var after = /^[.,!?;:>)]/.test(text.slice(at)) ? text.charAt(at) : "";
+      appendMark(parts, h, after);
       if (noted.indexOf(h.sign) === -1) { h.note = true; noted.push(h.sign); }
       var end = sentenceEnd(text, at);
+      at += after.length;
       if (found[i + 1] && found[i + 1].start < end) { found[i + 1].before = (h.before || []).concat(h); return; }
       parts.appendChild(document.createTextNode(text.slice(at, end)));
       (h.before || []).concat(h).forEach(function (f) {
@@ -1566,6 +1580,8 @@
   /* ---------- Wiring up the buttons ---------- */
 
   function init() {
+    // The app has started, so the page's own "didn't load" message isn't needed.
+    $("not-started").remove();
     loadTextSize();
     document.querySelector("main").addEventListener("click", ignoreExtraTaps, true);
     lang = startingLanguage();
